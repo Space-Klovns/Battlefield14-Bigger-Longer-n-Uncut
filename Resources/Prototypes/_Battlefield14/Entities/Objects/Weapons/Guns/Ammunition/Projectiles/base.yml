@@ -77,8 +77,6 @@
     minMultiplier: 0.85
   - type: StaminaDamageOnCollide
     damage: 4 # 25 hits to stun lol
-  - type: ArmorPiercing
-    piercingThickness: 1
   - type: Ammo
     muzzleFlash: MuzzleFlashEffectSmall
 
@@ -97,11 +95,8 @@
     damage:
       types:
         Piercing: 25
-#    armorPenetration: 0.1
   - type: StaminaDamageOnCollide
     damage: 7 # ~15 hits to stun
-  - type: ArmorPiercing
-    piercingThickness: 2
 
 - type: entity
   id: BF14BaseBulletRifle
@@ -120,5 +115,3 @@
         Piercing: 30
   - type: StaminaDamageOnCollide
     damage: 8 # ~13 hits to stun
-  - type: ArmorPiercing
-    piercingThickness: 3

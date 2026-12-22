@@ -1,21 +1,4 @@
 - type: entity
-  id: BF14BulletRifle366
-  name: bullet (366)
-  parent: BF14BaseBulletIntermediate
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Projectile
-    damage:
-      types:
-        Piercing: 32
-        Structural: 3
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.15
-        Piercing: 0.15
-        Structural: 0.15
-  - type: StaminaDamageOnCollide
-    damage: 8 # ~13 hits to stun
-
-- type: entity
   id: BF14BulletRifle556x45
   name: bullet (5.56x45)
   parent: BF14BaseBulletIntermediate
@@ -46,11 +29,9 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 27
-        Structural: 3
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.2
-        Piercing: 0.2
-        Structural: 0.2
+        Piercing: 30
+      percentilePenetration:
+        Piercing: 0.15
   - type: StaminaDamageOnCollide
     damage: 8 # ~13 hits to stun
 
@@ -70,9 +51,8 @@
       types:
         Piercing: 30
         Structural: 5
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.3
+      percentilePenetration:
         Piercing: 0.3
-        Structural: 0.3
 
 - type: entity
   id: BF14BulletRifle762x51TracerRed
@@ -104,9 +84,8 @@
       types:
         Piercing: 40
         Structural: 5
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.15
+      percentilePenetration:
         Piercing: 0.15
-        Structural: 0.15
   - type: StaminaDamageOnCollide
     damage: 10 # ~10 hits to stun
 
@@ -121,9 +100,8 @@
       types:
         Piercing: 60
         Structural: 15
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.4
+      percentilePenetration:
         Piercing: 0.4
-        Structural: 0.4
   - type: StaminaDamageOnCollide
     damage: 15 # ~7 hits to stun
 
@@ -138,9 +116,8 @@
       types:
         Piercing: 40
         Structural: 5
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.15
+      percentilePenetration:
         Piercing: 0.15
-        Structural: 0.15
   - type: StaminaDamageOnCollide
     damage: 10 # ~10 hits to stun
 
@@ -201,8 +178,6 @@
         Piercing: 30 # x2 = 60
   - type: StaminaDamageOnCollide
     damage: 7 # ~15 hits to stun, x2 = ~8
-  - type: ArmorPiercing
-    piercingThickness: 2
 
 - type: entity
   id: BF14BulletRifle408CT
@@ -213,16 +188,12 @@
   - type: Projectile
     damage:
       types:
-        Structural: 60
-        Piercing: 80
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.7
-        Structural: 0.7
-        Piercing: 0.7
-    deleteOnCollide: true
+        Structural: 100
+        Piercing: 25
+      percentilePenetration:
+        Piercing: 0.8
   - type: StaminaDamageOnCollide
     damage: 35 # ~3 hits to stun
-  - type: ArmorPiercing
-    piercingThickness: 4
 
 - type: entity
   id: BF14BulletRifle5x114
@@ -235,14 +206,11 @@
       types:
         Structural: 90
         Piercing: 120
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.6
-        Structural: 0.6
+      percentilePenetration:
         Piercing: 0.6
     deleteOnCollide: true
   - type: StaminaDamageOnCollide
     damage: 45 # ~3 hits to stun
-  - type: ArmorPiercing
-    piercingThickness: 5
 
 - type: entity
   id: BF14BulletRifle473x33
@@ -253,6 +221,22 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 22
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.25
-        Piercing: 0.25
+        Piercing: 23
+      percentilePenetration:
+        Piercing: 0.2
+
+- type: entity
+  id: BF14BulletRifle366
+  name: bullet (366)
+  parent: BF14BaseBulletIntermediate
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 32
+        Structural: 3
+      percentilePenetration:
+        Piercing: 0.15
+  - type: StaminaDamageOnCollide
+    damage: 8 # ~13 hits to stun
