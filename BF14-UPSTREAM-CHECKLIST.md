@@ -75,3 +75,21 @@ The BF14-path commit inventory links 177 entries to source PR merge commits; 1,0
 
 The local BF14 commits and Klovnstation's new commits both touched five paths since `d03094285c`: predicted spawning, ray collision, species appearance, damage application, and melee sword prototypes. The first three required conflict resolution. The automatic merges retained the BF14 damage-event replacement and machete tag; their behavior still needs coverage in the full test pass.
 The one merged PR whose merge commit was not present in the fetched history is source #149 (“another setup”); retrieve that commit or PR diff before marking its comparison complete. Source #676 also includes webbing, loadout, vendor, map and unrelated asset paths, so review the actual first-parent diff rather than assigning its title to every changed path.
+
+## Changes after the port's cited source snapshot
+
+The existing submunition port cites source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (source PR #661, 2026-11-16). That commit is an ancestor of the audited source tip. There are 50 reachable commits after it and exactly 20 first-parent source PR merges, #662–#681. This is a useful starting boundary for that port, not proof that every earlier BF14 feature was ported.
+
+- [ ] #662–#663, #670, #681: compare ODP Cassius/Bengalsk maps and MANPADS; no same-path local maps were found in the tree audit.
+- [ ] #664: compare round-start sound collection wiring with the Klovnstation round flow.
+- [ ] #665, #669, #674: compare UMP45 and Saiga 9 definitions, sounds and dependencies against the ported weapons and attachments.
+- [ ] #666, #668, #671–#673, #675, #677: review MG36, G36, AK-12, AK and RPK prototype and sprite changes against the existing AK/rifle port.
+- [ ] #667: inspect the actual diff; the title does not describe the change.
+- [ ] #676: compare the webbing rework, pouches, vendors and loadouts with the existing BF14 belt prototypes and KS14 inventory slots.
+- [ ] #678–#679: review engine-related content fixes for applicability to the Klovnstation-pinned engine; the source engine pointer must not automatically replace the Klovnstation pointer.
+- [ ] #680: inspect the Shuddih Town map/gameplay change and its dependencies.
+
+For per-PR first-parent file counts and links, see `BF14-SOURCE-PRS.csv`; the first-parent diff can include changes beyond the title. Review commit-level changes as well, including the 50 commits in this interval.
+
+`BF14-AFTER-661.csv` inventories the aggregate source tree changes across that boundary: 941 modified, 133 added and 29 deleted paths. Against this merge's index, seven source-tip blobs at the same path are identical, 677 differ, and 390 source-tip paths have no same-path counterpart. These are whole-file comparisons, not evidence that all those differences are unported; source PR #678 alone includes a large engine/content update and the two forks already differed before this boundary.
+`BF14-AFTER-661-COMMITS.csv` separately lists all 50 reachable commits after the cited snapshot, their first-parent changed-path counts and source-tip/local-blob comparisons. Counts overlap across commits and indicate where to review, not whether each patch was applied.
