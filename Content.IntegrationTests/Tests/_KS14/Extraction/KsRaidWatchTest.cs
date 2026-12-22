@@ -152,6 +152,16 @@ public sealed partial class KsRaidWatchTest : GameTest
         return count;
     }
 
+    private async Task<int> CountBuzzLabels(TimeSpan maxRemaining)
+    {
+        var messages = Enumerable.Range(0, (int) Math.Ceiling(maxRemaining.TotalSeconds) + 1)
+            .Select(seconds => BuzzMessage(seconds / 60, seconds % 60))
+            .ToHashSet();
+        var count = 0;
+        await Client.WaitPost(() => count = CEntMan.System<PopupSystem>().WorldLabels.Count(label => messages.Contains(label.Text)));
+        return count;
+    }
+
     private async Task<string> ExamineWatch()
     {
         var text = "";
@@ -232,11 +242,12 @@ public sealed partial class KsRaidWatchTest : GameTest
         });
 
         var end = TimeSpan.Zero;
-        await StartRaid(TimeSpan.FromMinutes(10), _raidMapUid);
+        var raidDuration = TimeSpan.FromMinutes(10);
+        await StartRaid(raidDuration, _raidMapUid);
         await Server.WaitPost(() => end = SEntMan.GetComponent<KsRaidWatchComponent>(_watchUid).EndTime);
 
         await Pair.RunTicksSync(KsRaidTestHelpers.SecondsToTicks(Pair, (float) buzzInterval.TotalSeconds * 1.5f));
-        Assert.That(await CountAllLabels(), Is.Zero, "the control: off the raid map, nothing buzzes however long the wait");
+        Assert.That(await CountBuzzLabels(raidDuration), Is.Zero, "the control: off the raid map, nothing buzzes however long the wait");
 
         // Onto it: it buzzes with whatever time is left, within a few ticks. Every time it could say meanwhile.
         var candidates = new HashSet<string>();
