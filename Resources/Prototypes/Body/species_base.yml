@@ -104,7 +104,7 @@
     soundHit:
       collection: Punch
     angle: 30
-    animation: WeaponArcFist
+    animation: WeaponArcPunch # KS14: WeaponArcFist; a punch shows as one
     attackRate: 1
     damage:
       types:
@@ -147,7 +147,7 @@
   - type: KsGrabbable
   - type: KsFiremanCarrier
   - type: KsThrowMode
-  - type: KsExplosionThrown # explosions send them flying, into whatever is behind them
+  - type: KsThrowableMob # KS14: big forces (explosions, vehicles) send them flying, into whatever is behind them
   # KS14 end
   - type: Speech
     speechSounds: Alto

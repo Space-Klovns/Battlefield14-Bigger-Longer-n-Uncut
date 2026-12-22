@@ -19,6 +19,8 @@ public sealed partial class TestPair
     {
         await base.Cleanup();
         await ResetModifiedPreferences();
+        await ReleaseLeakedClientSprites(); // KS14: every client sprite otherwise lives as long as the pair
+        await ReleaseIdleClientParallelJobs(); // KS14: a pooled job otherwise keeps the last connection's systems
     }
 
     private async Task ResetModifiedPreferences()

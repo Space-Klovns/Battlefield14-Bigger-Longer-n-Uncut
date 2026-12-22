@@ -36,6 +36,8 @@ namespace Content.Shared._KS14.ComplexShove;
 ///         <item>Someone in crit or stamina crit is only pushed.</item>
 ///         <item><see cref="KsShoveAttemptEvent"/> lets something else take the shove, as a grab does to pin its victim.</item>
 ///         <item>Someone already down is kicked onto their side and paralyzed, once until they stand up.</item>
+///         <item>Someone standing who wears or holds something shove immune (<see cref="KsShoveImmuneComponent"/>)
+///             doesn't budge.</item>
 ///         <item>Someone shoved into a <see cref="KsShoveObstacleComponent"/> (a table, another person) is knocked over by it.</item>
 ///         <item>Someone shoved against a wall or anything else solid is knocked down, if an earlier shove staggered
 ///             them; if not, they are pushed and staggered.</item>
@@ -49,6 +51,7 @@ public sealed partial class ComplexShoveSystem : EntitySystem
     [Dependency] private EntityLookupSystem _entityLookupSystem = default!;
     [Dependency] private ISharedAdminLogManager _adminLogger = default!;
     [Dependency] private KsPopupSystem _ksPopupSystem = default!;
+    [Dependency] private KsShoveImmuneSystem _shoveImmuneSystem = default!;
     [Dependency] private MobStateSystem _mobStateSystem = default!;
     [Dependency] private MovementModStatusSystem _movementModStatusSystem = default!;
     [Dependency] private RayCastSystem _rayCastSystem = default!;
@@ -133,7 +136,7 @@ public sealed partial class ComplexShoveSystem : EntitySystem
         if (_standingStateSystem.IsDown(target.AsNullable()))
         {
             // Knocked down again they can't be, but they can still be sent onto a table, or into a closet, behind them.
-            if (TryGetObstacle(shover, target, targetPosition, direction, out var behind) &&
+            if (TryGetObstacle(shover, target, targetPosition, direction, out var behind, ignoreUnderTarget: true) &&
                 TrySendDownedInto(shover, target, targetPosition, behind.Value))
             {
                 obstacle = behind.Value.Owner;
@@ -145,6 +148,15 @@ public sealed partial class ComplexShoveSystem : EntitySystem
                 Push(shover, target, direction, targetDown: true);
 
             return downOutcome;
+        }
+
+        // Armour or a shield keeps someone on their feet. It doesn't help once they're down, which is handled above.
+        if (_shoveImmuneSystem.IsShoveImmune(target))
+        {
+            _ksPopupSystem.PopupUserTargetOthers(target, shover, target, shover.Comp.ImmunePopups, PopupType.Small,
+                ("shover", Identity.Entity(shover, EntityManager)),
+                ("target", Identity.Entity(target, EntityManager)));
+            return KsShoveOutcome.Resisted;
         }
 
         if (TryGetObstacle(shover, target, targetPosition, direction, out var found))
@@ -163,7 +175,8 @@ public sealed partial class ComplexShoveSystem : EntitySystem
              _statusEffectsSystem.HasStatusEffect(target, shover.Comp.StaggerEffect)))
         {
             KnockIntoWall(shover, target, shover.Comp.BlockedKnockdownTime, shover.Comp.BlockedSound,
-                shover.Comp.BlockedPopups, shover.Comp.BlockedResistedPopups);
+                shover.Comp.BlockedPopups, shover.Comp.BlockedResistedPopups,
+                paralyzeTime: shover.Comp.BlockedParalyzeTime);
             return KsShoveOutcome.Blocked;
         }
 
@@ -250,6 +263,20 @@ public sealed partial class ComplexShoveSystem : EntitySystem
         return KsShoveOutcome.Disarmed;
     }
 
+    /// <summary>
+    ///     Paralyzes <paramref name="target"/>, already knocked down, for <paramref name="time"/>, leaving the
+    ///         knockdown to run on after it. It counts as the kick while down: the next shove against a wall makes them
+    ///         drop what they hold, and none paralyzes them again until they have stood up.
+    /// </summary>
+    /// <param name="drop">Whether they drop what they hold now.</param>
+    public void ParalyzeBriefly(EntityUid target, TimeSpan time, bool drop)
+    {
+        if (!_stunSystem.TryUpdateParalyzeDuration(target, time, drop))
+            return;
+
+        EnsureComp<KsShoveParalyzedComponent>(target);
+    }
+
     private void PopupShove(EntityUid shover, EntityUid target, KsAudiencePopups popups, bool announce = true)
     {
         if (!announce)
@@ -306,8 +333,9 @@ public sealed partial class ComplexShoveSystem : EntitySystem
     /// <summary>
     ///     The <see cref="KsShoveObstacleComponent"/> behind <paramref name="target"/>, at the end of the shover's probe.
     /// </summary>
+    /// <param name="ignoreUnderTarget">Skip an obstacle the target is lying on (within <see cref="ComplexShoveComponent.OnObstacleDistance"/>).</param>
     private bool TryGetObstacle(Entity<ComplexShoveComponent> shover, EntityUid target, MapCoordinates targetPosition,
-        Vector2 direction, [NotNullWhen(true)] out Entity<KsShoveObstacleComponent>? obstacle)
+        Vector2 direction, [NotNullWhen(true)] out Entity<KsShoveObstacleComponent>? obstacle, bool ignoreUnderTarget = false)
     {
         obstacle = null;
         _obstacles.Clear();
@@ -321,6 +349,13 @@ public sealed partial class ComplexShoveSystem : EntitySystem
 
             if (candidate.Comp.IgnoredWhileDown && _standingStateSystem.IsDown(candidate.Owner))
                 continue;
+
+            // Someone lying on a table is not behind it: joined tables reach under the probe, and the next one is the obstacle.
+            if (ignoreUnderTarget &&
+                (_transformSystem.GetMapCoordinates(candidate).Position - targetPosition.Position).Length() < shover.Comp.OnObstacleDistance)
+            {
+                continue;
+            }
 
             if (obstacle == null || candidate.Comp.Priority > obstacle.Value.Comp.Priority)
                 obstacle = candidate;
@@ -345,7 +380,12 @@ public sealed partial class ComplexShoveSystem : EntitySystem
         if (CanPlaceOnto(obstacle))
             _climbSystem.Climb(target, source, obstacle, silent: true);
 
-        _stunSystem.TryKnockdown(target, obstacle.Comp.KnockdownTime, drop: false);
+        if (_stunSystem.TryKnockdown(target, obstacle.Comp.KnockdownTime, drop: false) &&
+            obstacle.Comp.ParalyzeTime is { } paralyzeTime)
+        {
+            ParalyzeBriefly(target, paralyzeTime, drop: false);
+        }
+
         if (obstacle.Comp.CollateralKnockdownTime is { } collateralTime)
             _stunSystem.TryKnockdown(obstacle.Owner, collateralTime, drop: false);
 
@@ -418,12 +458,15 @@ public sealed partial class ComplexShoveSystem : EntitySystem
     /// <param name="downedPopups">Shown instead of <paramref name="popups"/> when they were lying down already, as
     ///     someone thrown may be: they can't be said to go down. Without it, <paramref name="popups"/> is shown.</param>
     /// <param name="announce">As for <see cref="KnockIntoObstacle"/>.</param>
+    /// <param name="paralyzeTime">How long the knockdown also paralyzes them for, as <see cref="ParalyzeBriefly"/>.</param>
     public void KnockIntoWall(EntityUid source, EntityUid target, TimeSpan knockdownTime, SoundSpecifier? sound,
         KsAudiencePopups popups, KsAudiencePopups resistedPopups, KsAudiencePopups? downedPopups = null,
-        bool announce = true)
+        bool announce = true, TimeSpan? paralyzeTime = null)
     {
         var wasDown = _standingStateSystem.IsDown(target);
         var knockedDown = _stunSystem.TryKnockdown(target, knockdownTime, drop: false);
+        if (knockedDown && paralyzeTime is { } time)
+            ParalyzeBriefly(target, time, drop: false);
         if (announce)
             _audioSystem.PlayPredicted(sound, target, source, AudioParams.Default.WithVariation(0.05f));
 

@@ -141,6 +141,11 @@ public sealed partial class AHelpUIController : UIController, IOnSystemChanged<B
 
     private void ReceivedBwoink(object? sender, SharedBwoinkSystem.BwoinkTextMessage message)
     {
+        // KS14 start: integrity canary. Must stay the first thing this method does: a patch that skips the method skips the count.
+        if (KsIntegrityCountReceivedBwoink(sender))
+            return;
+        // KS14 end
+
         Log.Info($"@{message.UserId}: {message.Text}");
         var localPlayer = _playerManager.LocalSession;
         if (localPlayer == null)
@@ -586,7 +591,7 @@ public sealed partial /* KS14: keep translation extensions in a separate file */
             Title = Loc.GetString("bwoink-user-title"),
             MinSize = new Vector2(500, 300),
         };
-        Content.Client._KS14.Tgui.KsTguiWindowThemes.SetKsTheme(_window, Content.Shared._KS14.Tgui.KsTguiWindowTheme.Admin); // KS14: tg's "Create Adminhelp" is theme="admin"
+        Content.Client._KS14.Tgui.KsTguiWindowThemes.KsSetTheme(_window, Content.Shared._KS14.Tgui.KsTguiWindowTheme.Admin); // KS14: tg's "Create Adminhelp" is theme="admin"
         _window.OnClose += () => { OnClose?.Invoke(); };
         _window.OnOpen += () => { OnOpen?.Invoke(); };
         _window.Contents.AddChild(_chatPanel);

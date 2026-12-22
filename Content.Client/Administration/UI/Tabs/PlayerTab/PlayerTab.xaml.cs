@@ -113,6 +113,12 @@ public sealed partial class PlayerTab : Control
             OverlayButton.OnPressed -= OverlayButtonPressed;
 
             ListHeader.OnHeaderClicked -= HeaderClicked;
+
+            // KS14 start: the configuration manager outlives this tab, which holds the AdminSystem it was made for
+            _config.UnsubValueChanged(CCVars.AdminPlayerTabRoleSetting, RoleSettingChanged);
+            _config.UnsubValueChanged(CCVars.AdminPlayerTabColorSetting, ColorSettingChanged);
+            _config.UnsubValueChanged(CCVars.AdminPlayerTabSymbolSetting, SymbolSettingChanged);
+            // KS14 end
         }
     }
 
@@ -173,6 +179,7 @@ public sealed partial class PlayerTab : Control
             button.Index % 2 == 0 /* KS14: added arg */);
         button.AddChild(entry);
         button.ToolTip = $"{player.Username}, {player.CharacterName}, {player.IdentityName}, {player.StartingJob}";
+        button.ToolTip += Content.Client._KS14.Integrity.KsIntegrityStatusLook.GetTooltipSuffix(player); // KS14
         button.StyleClasses.Clear();
     }
 
@@ -241,6 +248,7 @@ public sealed partial class PlayerTab : Control
             Header.Job => Compare(x.StartingJob, y.StartingJob),
             Header.RoleType => y.SortWeight - x.SortWeight,
             Header.Playtime => TimeSpan.Compare(x.OverallPlaytime ?? default, y.OverallPlaytime ?? default),
+            Header.KsIntegrity => (int)y.KsIntegrityStatus - (int)x.KsIntegrityStatus, // KS14: worst first
             _ => 1
         };
     }

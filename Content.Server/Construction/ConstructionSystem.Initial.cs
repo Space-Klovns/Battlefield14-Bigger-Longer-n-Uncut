@@ -90,6 +90,10 @@ namespace Content.Server.Construction
             {
                 if (near == user)
                     continue;
+                // KS14 start: part of a body, as an item made into a limb
+                if (CompOrNull<Content.Shared.Body.OrganComponent>(near)?.Body != null)
+                    continue;
+                // KS14 end
                 if (_interactionSystem.InRangeUnobstructed(pos, near, 2f) && _container.IsInSameOrParentContainer(user, near))
                     yield return near;
             }
@@ -474,6 +478,11 @@ namespace Content.Server.Construction
                 _popup.PopupEntity(KsPopupMessage.Create /* KS14: localize popups on the recipient */("construction-system-inside-container"), user, user);
                 return;
             }
+
+            // KS14 start: KsCanStartConstructionEvent, e.g. no building inside crew vehicles
+            if (!KsCanStartConstruction(user, GetCoordinates(ev.Location), constructionPrototype, ev.Ack, args.SenderSession))
+                return;
+            // KS14 end
 
             var startNode = constructionGraph.Nodes[constructionPrototype.StartNode];
             var targetNode = constructionGraph.Nodes[constructionPrototype.TargetNode];

@@ -53,6 +53,13 @@ public sealed partial class ComplexShoveComponent : Component
     public TimeSpan BlockedKnockdownTime = TimeSpan.FromSeconds(3);
 
     /// <summary>
+    ///     How long that knockdown also paralyzes them for. It counts as the kick while down, so the next shove against
+    ///         the wall makes them drop what they hold. Null only knocks them down.
+    /// </summary>
+    [DataField, ViewVariables(VVAccess.ReadWrite)]
+    public TimeSpan? BlockedParalyzeTime = TimeSpan.FromSeconds(0.5);
+
+    /// <summary>
     ///     Whether a wall only knocks down someone already staggered by an earlier shove (<see cref="StaggerEffect"/>).
     ///     The first shove against a wall then only pushes and staggers them, and it takes a second, while the stagger
     ///         lasts, to put them down.
@@ -71,6 +78,13 @@ public sealed partial class ComplexShoveComponent : Component
     /// </summary>
     [DataField]
     public KsAudiencePopups BlockedPopups = new("ks-shove-wall-user", "ks-shove-wall-target", "ks-shove-wall-others");
+
+    /// <summary>
+    ///     Popups when the shoved entity wears or holds something shove immune. Each gets <c>shover</c> and <c>target</c>.
+    /// </summary>
+    [DataField]
+    public KsAudiencePopups ImmunePopups =
+        new("ks-shove-immune-user", "ks-shove-immune-target", "ks-shove-immune-others");
 
     /// <summary>
     ///     Popups when the shoved entity hits a wall but the knockdown doesn't take, such as while weightless.

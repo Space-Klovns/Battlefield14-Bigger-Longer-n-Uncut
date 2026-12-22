@@ -36,7 +36,7 @@ public abstract class Overlay {
 | Call | Notes |
 | --- | --- |
 | `AddOverlay(o)` | One instance per overlay **runtime type** (dictionary keyed by `GetType()`); returns `false` if that type is already present. |
-| `RemoveOverlay(o)` / `RemoveOverlay(Type)` / `RemoveOverlay<T>()` | **Does not call `Dispose()`.** Dispose render targets and unique `ShaderInstance`s yourself (system `Shutdown`, or `DisposeBehavior`). |
+| `RemoveOverlay(o)` / `RemoveOverlay(Type)` / `RemoveOverlay<T>()` | **Does not call `Dispose()`**, so `DisposeBehavior` never runs: its render targets, unique `ShaderInstance`s and unsubscriptions are skipped. To take an overlay away for good, use `KsRemoveAndDisposeOverlay<T>()` (`Content.Client._KS14.Graphics`), which removes it and disposes it. Plain `RemoveOverlay` is only for an overlay you will add again. |
 | `TryGetOverlay<T>(out T?)`, `HasOverlay<T>()` | Safe. |
 | `GetOverlay<T>()` | Throws `KeyNotFoundException` if not registered. |
 | `AllOverlays` | Sorted by ZIndex. |
@@ -220,7 +220,7 @@ World rotation zero faces **south** (0, -1). Two parallel families, easy to mix 
 
 Two patterns, do not mix them in one overlay:
 
-1. **`IoCManager.InjectDependencies(this)` in the ctor.** Global IoC collection: only registered services (`IPrototypeManager`, `IClyde`, `IConfigurationManager`, `IEntityManager`, `IGameTiming`, `IEyeManager`, `IPlayerManager`, ...). Systems and `EntityQuery<T>` are **not** available; fetch with `entManager.System<T>()` / `GetEntityQuery<T>()` (`RoofOverlay`, `TileEmissionOverlay`). Used by the upstream light overlays.
+1. **`IoCManager.InjectDependencies(this)` in the ctor.** Global IoC collection: only registered services (`IPrototypeManager`, `IClyde`, `IConfigurationManager`, `IEntityManager`, `IGameTiming`, `IEyeManager`, `IPlayerManager`, ...). Systems and `EntityQuery<T>` are **not** available; fetch with `entManager.System<T>()` / `GetEntityQuery<T>()` (`RoofOverlay`, `TileEmissionOverlay`). Keeping a system so fetched in a field is safe only if the overlay's own system removes it at shutdown: skill `engine-traps`, *Never leak the old entity world past a reconnect*. Used by the upstream light overlays.
 2. **KS14 `SystemCollectionHookManager`** (preferred for new overlays). Gives the entity-system dependency collection, which also resolves `EntitySystem`s and `EntityQuery<T>`. The overlay declares `[Dependency]` fields (and is `partial`); its ctor does **not** call `IoCManager.InjectDependencies`.
 
 ```csharp
@@ -246,14 +246,14 @@ public sealed partial class EmissiveOverlaySystem : EntitySystem
     public override void Shutdown()
     {
         base.Shutdown();
-        _overlayManager.RemoveOverlay<EmissiveOverlay>();   // add overlay.Dispose() if it owns targets/shaders
+        _overlayManager.KsRemoveAndDisposeOverlay<EmissiveOverlay>();   // not RemoveOverlay: that never disposes it
     }
 }
 ```
 
 `HookAction` runs immediately if the collection exists, otherwise it is queued and fired by the client `KsEntryPoint` on `PlayerJoinedServer`; `Reset()` clears hooks on shutdown. One hook may add several overlays (`KsLaserSightOverlaySystem`). Overlay's base already injects `OverlayManager`: use it, do not declare `IOverlayManager` in the overlay (the system above declares its own because `EntitySystem` has none).
 
-**Lifetime:** CVar and event subscriptions made by an overlay are not auto-removed (no `Subs`). Hold the handler in a field and unsubscribe in `DisposeBehavior`, and dispose the overlay when its owning system shuts down (`RemoveOverlay` will not). Full rationale and code: CONTRIBUTING section 6, "CVars: unsubscribe from anything that does not live as long as the process". Overlays swapped per round otherwise leak with all their targets and buffers.
+**Lifetime:** CVar and event subscriptions made by an overlay are not auto-removed (no `Subs`). Hold the handler in a field and unsubscribe in `DisposeBehavior`, and dispose the overlay when its owning system shuts down, with `KsRemoveAndDisposeOverlay<T>()` (`RemoveOverlay` will not). A system that keeps its overlay in a field and adds it again on a toggle still disposes it in `Shutdown`. Full rationale and code: CONTRIBUTING section 6, "CVars: unsubscribe from anything that does not live as long as the process". Overlays swapped per round otherwise leak with all their targets and buffers.
 
 ## 8. Sandbox
 

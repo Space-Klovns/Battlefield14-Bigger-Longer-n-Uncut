@@ -29,10 +29,21 @@ namespace Content.Server.Engineering.EntitySystems
 
         private async void HandleAfterInteract(EntityUid uid, SpawnAfterInteractComponent component, AfterInteractEvent args)
         {
+            if (args.Handled) return; // KS14: nothing is spawned on a click that something ahead of this handled (the crew vehicle no-build gate)
             if (!args.CanReach && !component.IgnoreDistance)
                 return;
             if (string.IsNullOrEmpty(component.Prototype))
                 return;
+
+            // BF14-BLU start: non-stack placers must also respect the crew vehicle build gate.
+            var noBuild = EntityManager.System<Content.Shared._KS14.CrewVehicle.Interior.KsCrewVehicleNoBuildSystem>();
+            if (noBuild.IsBuildForbidden(args.ClickLocation))
+            {
+                args.Handled = true;
+                noBuild.Refuse(uid, args.User);
+                return;
+            }
+            // BF14-BLU end
 
             var gridUid = _transform.GetGrid(args.ClickLocation);
             if (!TryComp<MapGridComponent>(gridUid, out var grid))

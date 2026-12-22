@@ -10,7 +10,7 @@ namespace Content.Shared._Mono.ArmorPiercing;
 /// <summary>
 /// Handles collision logic for projectiles with ArmorPiercingComponent.
 /// </summary>
-public sealed class ArmorPiercingSystem : EntitySystem
+public sealed partial class ArmorPiercingSystem : EntitySystem // BF14-BLU: partial for dependency injection
 {
     // BF14-BLU start: what the round's path this tick crosses
     [Dependency] private IGameTiming _gameTiming = default!;

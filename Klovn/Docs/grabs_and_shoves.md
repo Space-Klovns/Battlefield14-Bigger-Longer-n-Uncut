@@ -167,8 +167,9 @@ carry). Their icons are tgstation's midnight HUD's `act_throw`/`act_resist`, in
 
 ## Combat mode sounds
 
-Turning combat mode on or off plays tgstation's `ui_togglecombat.ogg` / `ui_toggleoffcombat.ogg`, heard only by the
+Turning combat mode on or off can play a custom sound (based on datafields), heard only by the
 player who toggled it, at tgstation's 25% scaled by the interface volume setting.
+Originally, tgstation's `ui_togglecombat.ogg` / `ui_toggleoffcombat.ogg` were used for this; these were removed because the origin of these sounds is unacceptable. DO NOT RE-ADD THEM.
 
 ## Extending it
 
@@ -428,7 +429,7 @@ nowhere, and loose things are hard bodies that the collision itself already push
 
 **Explosions** are the second user. Stock explosions throw only dynamic bodies, which a mob isn't, so
 `ExplosionSystem.KsThrowMob` (`ExplosionSystem.Klovn.ThrowMobs.cs`, called from `ProcessEntity`) throws any mob with
-`KsExplosionThrownComponent` (on `BaseSpeciesMob`) away from the epicenter and marks it, with no source. Everything
+`KsThrowableMobComponent` (thrown by `KsMobThrowSystem`) (on `BaseSpeciesMob`) away from the epicenter and marks it, with no source. Everything
 is data on the component: `MinThrowForce` (below it the mob stays put), `SpeedPerForce` and `MaxSpeed`,
 `DistancePerForce` and `MaxDistance`, `KnockdownTime` and `Slam`. The force is the explosion's own throw force on the
 mob's tile, ten times the square root of the intensity there, and is zero wherever the explosion throws nothing: a
@@ -533,8 +534,8 @@ per stage is on `KsGrabber`: `floorKnockdownTime`, `reelRate`, `upgradeCooldown`
 Two ways in, both through `TryStartCarry`:
 - **Alt-click**: an `AlternativeVerb` on `KsGrabbable` at priority 10, so it is what alt-click does.
 - **Drag onto yourself**: `CanDropDraggedEvent`/`DragDropDraggedEvent` on the dragged entity. The strip menu listens to
-  the same events, so `KsFiremanCarrySystem` subscribes manually with `before: [typeof(SharedStrippableSystem)]` and
-  marks the event handled when a carry is possible.
+  the same events, so `KsFiremanCarrySystem` subscribes with `before: [typeof(SharedStrippableSystem)]` and marks the
+  event handled when a carry is possible.
 
 A carry is possible (`CanCarry`) when the following hold. No grip is needed: tgstation needs an aggressive grab, this
 server doesn't. Any pull on the victim is stopped when the carry starts.
@@ -548,15 +549,15 @@ called off the moment it stops being possible (they got up, a hand filled), not 
 After `CarryTime` the system:
 - stops the pull
 - adds `KsCarrying`/`KsBeingCarried`
-- spawns a virtual item in **both** carrier hands
+- spawns a virtual item in `HandsNeeded` carrier hands
 - turns off the carried entity's collision
 - **parents the carried entity to the carrier**
 
 The carried can't move or stand, and the carrier is slowed.
 
-**Throwing**: `BeforeThrowEvent` on `KsCarryingComponent` swaps a carry hand's virtual item for the carried and calls
-`KsGrabSystem.ThrowBody`. The drop that follows deletes the hand item, which ends the carry (unparent, collision back
-on) before the throw.
+**Throwing**: `BeforeThrowEvent` on `KsCarryingComponent` swaps a carry hand's virtual item for the carried and remembers
+the throw for `ThrowEvent`, which calls `KsGrabSystem.ThrowBody`. The drop that follows deletes the hand item, which ends
+the carry (unparent, collision back on) before the throw.
 
 Ending is all in one place, `OnCarriedShutdown`: `StopCarrying` only removes `KsBeingCarriedComponent`. Anything that
 removes it or deletes either side cleans up the same way. Triggers:

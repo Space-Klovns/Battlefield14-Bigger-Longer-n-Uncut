@@ -6,9 +6,10 @@
   components:
   - type: Transform
     anchored: false
+  # Over the rider, who sits down in it, except facing north, where the rider is drawn over it (KsLawnmowerDrawDepthSystem).
   - type: Sprite
     sprite: _KS14/Vehicles/Lawnmower/lawnmower.rsi
-    drawdepth: Mobs
+    drawdepth: OverMobs
     layers:
     - state: lawnmower
       map: [ "mower" ]
@@ -18,8 +19,9 @@
       enum.KsLawnmowerVisuals.SafetyDisabled:
         mower:
           True: { state: lawnmoweremag }
+  # Parked; a kinematic controller while ridden (VehicleSystem.Klovn.BodyType.cs).
   - type: Physics
-    bodyType: KinematicController
+    bodyType: Dynamic
   - type: Fixtures
     fixtures:
       fix1:
@@ -55,25 +57,35 @@
     doAfterDelay: 3
   # Smokes from the engine at its front once half broken, until welded back below it.
   - type: KsParticles
-    prototype: KsSmokeBurningSmall
+    prototype: KsLawnmowerEngineSmoke
     emitting: false
     # The sprite sits low in its tile; the engine is a fifth of a tile ahead of that, whichever way it faces.
     offset: 0,-0.05
     rotatingOffset: 0,-0.2
   - type: KsDamagedParticles
     threshold: 75
+  # Clippings, dust and splashes from under the deck (KsGroundEffectSystem).
+  - type: KsGroundEffectEmitter
+    amount: 0.6
   - type: InputMover
   - type: MovementSpeedModifier
     baseWalkSpeed: 2.5
     baseSprintSpeed: 4.5
     baseWeightlessModifier: 0
+  # The mower, not the strap, decides who is drawn over whom: a chair's rule lowers the rider facing north.
   - type: Strap
     position: Stand
     size: 100
     buckleOffset: 0,0.15
+    modifyBuckleDrawDepth: false
     whitelist:
       components:
       - HumanoidProfile
+  - type: Vehicle
+    # The rider sits on top rather than inside: hits on the mower are the mower's.
+    transferDamage: false
+    canAttack: true
+  - type: StrapVehicle
   - type: KsLawnmower
   - type: KsLawnmowerBlades
     mowableTiles:
