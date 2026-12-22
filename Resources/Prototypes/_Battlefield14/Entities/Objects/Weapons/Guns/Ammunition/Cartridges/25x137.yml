@@ -1,0 +1,53 @@
+#region 25x137 APDS
+- type: entity
+  id: BF14Cartridge25x137APDS
+  name: cartridge (25x137mm APDS)
+  parent: BaseCartridge
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge25x137
+    - BF14Cartridge25x137APDS
+  - type: CartridgeAmmo
+    proto: BF14Bullet25x137Penetrator
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/25x40.rsi # temp
+    scale: 1,1
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+  - type: StaticPrice
+    price: 1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 400
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:ExplodeBehavior
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 100
+    intensitySlope: 3
+    totalIntensity: 0.75
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+
+- type: entity
+  id: BF14Cartridge25x137HEIT
+  name: cartridge (25x137mm HEI-T)
+  parent: BF14Cartridge25x137APDS
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge25x137
+    - BF14Cartridge25x137HEIT
+  - type: CartridgeAmmo
+    proto: BF14Bullet25x137HEIT

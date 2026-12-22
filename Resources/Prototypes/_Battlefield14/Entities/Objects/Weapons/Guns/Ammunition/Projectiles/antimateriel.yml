@@ -1,0 +1,182 @@
+#region 17.76mm TRUMPCARD Railgun
+- type: entity
+  id: BF14Bullet1776mmRailgun
+  name: 17.76mm depleted uranium penetrator
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 8000
+        Slash: 250 # bypasses plates
+        Piercing: 6000
+    deleteOnCollide: false
+  - type: StaminaDamageOnCollide
+    damage: 200 # just incase you somehow some way survive
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/trumpcard.rsi
+    layers:
+    - state: icon
+#  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 200
+  - type: PointLight
+    radius: 4
+    color: blue
+    energy: 0.6
+#  - type: RadarBlip
+#    scale: 2.5
+#    requireNoGrid: true
+#    shape: triangle
+#    radarColor: "#ffffff"
+  - type: ImmovableRod
+
+#- type: entity
+#  categories: [ HideSpawnMenu ]
+#  parent: BaseBullet
+#  id: BF14Bullet1776mmRailgunArmingDistance1
+#  name: 17.76mm depleted uranium penetrator
+#  components:
+#  - type: Sprite
+#    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/ballistic.rsi
+#    layers:
+#    - state: grenade
+#  - type: Projectile
+#    damage:
+#      types:
+#        Structural: 0
+#    deleteOnCollide: false
+#  - type: KsSubmunitionProjectile
+#    submunitionPrototype: Bullet1776mmRailgunArmingDistance2
+#    distanceDelay: 50
+#    submunitionDelay: 0
+#    submunitionCount: 1
+#    spreadAngle: 0
+#    velocityMultiplier: 100 # yeah, this is fucking weird, for some reason the muzzle velocity on ODP Cassius' railgun was super inconsistent, so this was to try and minimize that; remove if no longer necessary
+#
+#- type: entity
+#  categories: [ HideSpawnMenu ]
+#  parent: BaseBullet
+#  id: BF14Bullet1776mmRailgunArmingDistance2
+#  name: 17.76mm depleted uranium penetrator
+#  components:
+#  - type: Sprite
+#    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/ballistic.rsi
+#    layers:
+#    - state: grenade
+#  - type: Projectile
+#    damage:
+#      types:
+#        Structural: 0
+#    deleteOnCollide: false
+#  - type: KsSubmunitionProjectile
+#    submunitionPrototype: Bullet1776mmRailgun
+#    distanceDelay: 50
+#    submunitionDelay: 0
+#    submunitionCount: 1
+#    spreadAngle: 0
+#    velocityMultiplier: 10
+
+#region 12.7mm M5 Browning
+- type: entity
+  id: BF14Bullet127x99
+  name: 12.7x99mm projectile
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 100
+        Structural: 25
+      percentilePenetration:
+        Piercing: 0.8
+  - type: StaminaDamageOnCollide
+    damage: 40 # ~3 hits to stun
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/ballistic.rsi
+    layers:
+    - state: antimateriel
+#  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 10
+  - type: PointLight
+    radius: 2.5
+    color: orange
+    energy: 0.4
+#  - type: RadarBlip
+#    scale: 1
+#    requireNoGrid: true
+#    shape: triangle
+#    radarColor: "#FF6600"
+
+- type: entity
+  id: BF14Bullet127x99APIT
+  name: 12.7x99mm API-I projectile
+  parent: [BaseBulletIncendiary , BF14Bullet127x99]
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 100
+        Structural: 25
+        Heat: 15
+      percentilePenetration:
+        Piercing: 0.8
+        Structural: 0.8
+        Heat: 0.9
+
+#region .408 CheyTac
+
+- type: entity
+  id: BF14BulletRifle408CT
+  name: bullet (.408 CT)
+  parent: BF14BaseBulletRifle
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 100
+        Structural: 25
+      percentilePenetration:
+        Piercing: 0.8
+  - type: StaminaDamageOnCollide
+    damage: 35 # ~3 hits to stun
+
+#region K-145 "Kord-N" 12.7mm
+- type: entity
+  id: BF14Bullet127x108
+  name: 12.7x108mm projectile
+  parent: BF14Bullet127x99
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 100
+        Structural: 25
+      percentilePenetration:
+        Piercing: 0.8
+  - type: StaminaDamageOnCollide
+    damage: 40 # ~3 hits to stun
+
+#region 14.5x114mm
+- type: entity
+  id: BF14BulletRifle145x114
+  name: bullet (14.5x114mm)
+  parent: BF14BaseBulletRifle
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 120
+        Structural: 40
+      percentilePenetration:
+        Piercing: 0.8
+    deleteOnCollide: true
+  - type: StaminaDamageOnCollide
+    damage: 45 # ~3 hits to stun

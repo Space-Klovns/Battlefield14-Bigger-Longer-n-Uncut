@@ -624,7 +624,7 @@
           collection: MetalSlam
     - trigger:
         !type:DamageTrigger
-        damage: 400
+        damage: 500 # BF14 +100 health
       behaviors:
       - !type:PlaySoundBehavior
         sound:
@@ -1021,7 +1021,7 @@
           collection: MetalSlam
     - trigger:
         !type:DamageTrigger
-        damage: 200
+        damage: 300 # BF14 +100 health
       behaviors:
       - !type:PlaySoundBehavior
         sound:

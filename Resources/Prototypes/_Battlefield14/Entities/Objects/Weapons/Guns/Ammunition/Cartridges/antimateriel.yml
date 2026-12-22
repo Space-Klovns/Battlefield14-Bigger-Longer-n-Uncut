@@ -1,0 +1,132 @@
+#region 17.76mm TRUMPCARD Railgun
+
+- type: entity
+  id: BF14Cartridge1776mmRailgun
+  name: 17.76mm depleted uranium penetrator
+  parent: BaseCartridge
+  suffix: trumpcard
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge1776mmRailgun
+  - type: Item
+    size: Ginormous
+  - type: CartridgeAmmo
+    deleteOnSpawn: true
+    proto: Bullet1776mmRailgun
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Misc/trumpcard.rsi
+    scale: 1,1
+    layers:
+    - state: icon
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+#  - type: SpentAmmoVisuals
+  - type: StaticPrice
+    price: 1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 500
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+  - type: MultiHandedItem
+  - type: ClothingSpeedModifier
+    walkModifier: 0.5
+    sprintModifier: 0.5
+  - type: HeldSpeedModifier
+
+#region 12.7mm M5 Browning
+- type: entity
+  id: BF14Cartridge127x99
+  name: cartridge (12.7x99mm)
+  parent: BaseCartridge
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge127x99
+  - type: CartridgeAmmo
+    proto: BF14Bullet127x99
+    muzzleFlash: BF14MuzzleFlashEffectLargeRifle
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Ammunition/Casings/large_casing.rsi
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+  - type: StaticPrice
+    price: 1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:ExplodeBehavior
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 0.5
+    intensitySlope: 3
+    totalIntensity: 0.5
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+
+- type: entity
+  id: BF14Cartridge127x99APIT
+  name: cartridge (12.7x99mm API-T)
+  parent: BF14Cartridge127x99
+  components:
+  - type: CartridgeAmmo
+    proto: BF14Bullet127x99APIT
+
+#region K-145 "Kord-N" 12.7mm
+- type: entity
+  id: BF14Cartridge127x108KordN
+  name: cartridge (12.7x108mm)
+  parent: BaseCartridge
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge127x108
+  - type: CartridgeAmmo
+    deleteOnSpawn: true
+    proto: BF14Bullet127x108
+    muzzleFlash: BF14MuzzleFlashEffectLargeRifle
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/12.7x108.rsi
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+  - type: StaticPrice
+    price: 1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:ExplodeBehavior
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 100
+    intensitySlope: 3
+    totalIntensity: 0.5
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic

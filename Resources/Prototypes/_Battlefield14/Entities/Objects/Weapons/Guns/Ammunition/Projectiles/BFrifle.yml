@@ -180,39 +180,6 @@
     damage: 7 # ~15 hits to stun, x2 = ~8
 
 - type: entity
-  id: BF14BulletRifle408CT
-  name: bullet (.408 CT)
-  parent: BF14BaseBulletRifle
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Projectile
-    damage:
-      types:
-        Structural: 100
-        Piercing: 25
-      percentilePenetration:
-        Piercing: 0.8
-  - type: StaminaDamageOnCollide
-    damage: 35 # ~3 hits to stun
-
-- type: entity
-  id: BF14BulletRifle5x114
-  name: bullet (14.5x114mm)
-  parent: BF14BaseBulletRifle
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Projectile
-    damage:
-      types:
-        Structural: 90
-        Piercing: 120
-      percentilePenetration:
-        Piercing: 0.6
-    deleteOnCollide: true
-  - type: StaminaDamageOnCollide
-    damage: 45 # ~3 hits to stun
-
-- type: entity
   id: BF14BulletRifle473x33
   name: bullet (4.73x33)
   parent: BF14BaseBulletIntermediate
