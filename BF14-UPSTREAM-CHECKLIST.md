@@ -1,4 +1,4 @@
-﻿# Battlefield14 upstream integration checklist
+# Battlefield14 upstream integration checklist
 
 Snapshot: Klovnstation master `1e0ac1f46b396b639fc43d6f1599ed10a8ec49e9`; Battlefield14 main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`. Existing BF14-BLU base: `d03094285c`; pre-merge head: `73ff9e004f`. Upstream integration is a merge to retain the port PR history.
 
@@ -51,7 +51,7 @@ The companion `BF14-SOURCE-PRS.csv` lists all 681 source PRs returned by GitHub,
 
 Git blob comparison further separates the 3,238 same-path files: 2,612 have identical content and 626 differ. All 349 same-path audio files are identical; 2,263 of 2,760 same-path texture files are identical; all 126 same-path prototype files differ. The CSV includes both object IDs so these comparisons can be reproduced without assuming that modified prototype content is equivalent.
 
-The PR inventory now compares first-parent changed paths for 661 merged PRs against both source-tip and local-index blobs; 19 PRs are unmerged and one merged PR had no accessible diff. It compares current files, not historical PR patch equivalence, and cannot identify renamed/adapted implementations. Examples:
+The PR inventory now compares first-parent changed paths for all 662 merged PRs against both source-tip and local-index blobs; 19 PRs are unmerged. It compares current files, not historical PR patch equivalence, and cannot identify renamed/adapted implementations. Examples:
 
 - Source #676 webbing: of 30 changed paths, 2 differ locally, 27 have no same-path local file, and one no longer exists at source tip; inspect the inventory-slot adaptation before porting.
 - Source #659 grenade sprites: 45 identical, 12 different and 56 absent at the same local path; compare the ported grenade prototypes and sprite states.
@@ -93,3 +93,5 @@ For per-PR first-parent file counts and links, see `BF14-SOURCE-PRS.csv`; the fi
 
 `BF14-AFTER-661.csv` inventories the aggregate source tree changes across that boundary: 941 modified, 133 added and 29 deleted paths. Against this merge's index, seven source-tip blobs at the same path are identical, 677 differ, and 390 source-tip paths have no same-path counterpart. These are whole-file comparisons, not evidence that all those differences are unported; source PR #678 alone includes a large engine/content update and the two forks already differed before this boundary.
 `BF14-AFTER-661-COMMITS.csv` separately lists all 50 reachable commits after the cited snapshot, their first-parent changed-path counts and source-tip/local-blob comparisons. Counts overlap across commits and indicate where to review, not whether each patch was applied.
+
+A local prototype search finds an AK-12 base and variants in `Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Rifles/ak.yml`, so source #671–#673 need a version/sprite comparison, not a blanket “missing” classification. The same search found no `UMP45` or `Saiga 9` text under the BF14 prototype tree or ES gun-attachment code; check for differently named equivalents before planning #665/#669/#674 ports.
