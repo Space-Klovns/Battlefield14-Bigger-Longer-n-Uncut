@@ -1,9 +1,9 @@
 commit,date,subject,changed_paths,identical_at_tip,different_at_tip,no_same_path,deleted_at_tip,status
 12cc6629d25b9a067df2d8b5bdc45aa08f1819dc,2026-12-11,Merge pull request #681 from PunishedJoe/bro,3,0,0,3,0,semantic review required
 c84e8468f1b31ecefa6962699ebe234516a51cfc,2026-12-11,ODP touchup,3,0,0,3,0,semantic review required
-f0840ee90c882bd15a095a0a267d254253ac9eaa,2026-12-05,Merge pull request #680 from PunishedJoe/bro,18,0,7,11,0,semantic review required
+f0840ee90c882bd15a095a0a267d254253ac9eaa,2026-12-05,Merge pull request #680 from PunishedJoe/bro,18,7,7,4,0,semantic review required
 c853935735d533874eb2bebe8fcaf42061286e90,2026-12-05,Fixed SWAT officers and squad leaders having the wrong PDAs,2,0,0,2,0,semantic review required
-f744bcb28c3a4f9e3cd32837076c6ff762bd7104,2026-12-05,Less SWAT on shuddih town AK74 casket magazine Spare 9x39 amo,16,0,7,9,0,semantic review required
+f744bcb28c3a4f9e3cd32837076c6ff762bd7104,2026-12-05,Less SWAT on shuddih town AK74 casket magazine Spare 9x39 amo,16,7,7,2,0,semantic review required
 d7da9e1c6cb4d284350baf77487371acecb88d80,2026-12-05,Merge pull request #679 from nabegator220/update/robust-toolbox-v297.0.1,30,0,14,14,2,semantic review required
 2ea49ef67968856b1f33614f9317087dbbcd3156,2026-12-04,fix poop,30,0,14,14,2,semantic review required
 ec70c02e45cfb5057c54ce09c953779745883b67,2026-12-05,Merge pull request #678 from nabegator220/update/robust-toolbox-v297.0.1,750,7,515,225,3,semantic review required
@@ -15,18 +15,18 @@ ceb127ca2eac13ebe4fba81cc5c02148023ba08b,2026-12-05,G36C sprite improvement TDM 
 ba8d10995ebdbd40c4b40b27f838c047935ccec7,2026-12-04,Merge pull request #676 from PunishedJoe/bro,30,0,2,27,1,semantic review required
 be62fa97f8b6314da4af1739fbbd90e77795d31a,2026-12-04,locale,2,0,0,2,0,semantic review required
 6fa34daa00051ee5b294555609491975364c4b02,2026-12-04,Webbing rework Belt boxes no longer list their caliber in their name,19,0,2,16,1,semantic review required
-66d1d21ecde6d8b97ff9b657d06cf6ad0a867daa,2026-12-04,Merge pull request #675 from PunishedJoe/bro,24,0,12,12,0,semantic review required
-f1de041163435949a8b278140a394f78efc4ae8c,2026-12-04,RPK 2016 sprite update corn vest spawner,14,0,12,2,0,semantic review required
-0faa3b6885badea12e410e621ee7dd0572f2be5e,2026-12-04,Merge pull request #674 from PunishedJoe/bro,43,0,6,37,0,semantic review required
-e21ebf2e043ccf9c3b7bbbd26152f735f7bd35cf,2026-12-04,Saiga 9 FSB get packaged plates and mass scanners Inhands for modded AKS74u and FSB AK105,33,0,6,27,0,semantic review required
-2c1c362847e9a09fbd07bea37d9a9b78ed90c442,2026-12-03,Merge pull request #673 from PunishedJoe/bro,63,0,40,17,6,semantic review required
-542454e56a814953bf381b2d7da8f131e84881c5,2026-12-03,icons,10,0,9,0,1,semantic review required
+66d1d21ecde6d8b97ff9b657d06cf6ad0a867daa,2026-12-04,Merge pull request #675 from PunishedJoe/bro,24,11,1,12,0,semantic review required
+f1de041163435949a8b278140a394f78efc4ae8c,2026-12-04,RPK 2016 sprite update corn vest spawner,14,11,1,2,0,semantic review required
+0faa3b6885badea12e410e621ee7dd0572f2be5e,2026-12-04,Merge pull request #674 from PunishedJoe/bro,43,15,6,22,0,semantic review required
+e21ebf2e043ccf9c3b7bbbd26152f735f7bd35cf,2026-12-04,Saiga 9 FSB get packaged plates and mass scanners Inhands for modded AKS74u and FSB AK105,33,15,6,12,0,semantic review required
+2c1c362847e9a09fbd07bea37d9a9b78ed90c442,2026-12-03,Merge pull request #673 from PunishedJoe/bro,63,40,2,15,6,semantic review required
+542454e56a814953bf381b2d7da8f131e84881c5,2026-12-03,icons,10,9,0,0,1,semantic review required
 cdaf2d8c38665dfefaaf6d1186cf22017caa8b59,2026-12-03,AKS-74u FSB,2,0,1,1,0,semantic review required
-c19de5603bcf423c4436dbfa9ff23f857d3a2203,2026-12-03,AK sprite refactor Added AK105,43,0,32,6,5,semantic review required
-9867a15ce066a703850746a7a82c4a4fbf266cc9,2026-12-03,Merge pull request #672 from PunishedJoe/bro,47,0,24,19,4,semantic review required
-1e19123f6dfc571b92e4e348f89a593800ca71ce,2026-12-03,AK12 resprite again AK12SK > AK12K Adds AK15,37,0,24,9,4,semantic review required
-080af530a7c45e036d3cb6fba07189c6368ac18f,2026-12-03,Merge pull request #671 from PunishedJoe/bro,20,0,1,19,0,semantic review required
-f75fe0787f9cad23769a3a6458eddfe3bc5ab462,2026-12-03,AK-12 prototype,10,0,1,9,0,semantic review required
+c19de5603bcf423c4436dbfa9ff23f857d3a2203,2026-12-03,AK sprite refactor Added AK105,43,32,2,4,5,semantic review required
+9867a15ce066a703850746a7a82c4a4fbf266cc9,2026-12-03,Merge pull request #672 from PunishedJoe/bro,47,30,1,12,4,semantic review required
+1e19123f6dfc571b92e4e348f89a593800ca71ce,2026-12-03,AK12 resprite again AK12SK > AK12K Adds AK15,37,30,1,2,4,semantic review required
+080af530a7c45e036d3cb6fba07189c6368ac18f,2026-12-03,Merge pull request #671 from PunishedJoe/bro,20,5,1,14,0,semantic review required
+f75fe0787f9cad23769a3a6458eddfe3bc5ab462,2026-12-03,AK-12 prototype,10,5,1,4,0,semantic review required
 7f638cb244dc0860da1e9069f13f3805dab98d2d,2026-11-30,Merge pull request #670 from PunishedJoe/bro,15,0,4,11,0,semantic review required
 9dae7099a97c74ddaf6deb6992cee7d246257e14,2026-11-30,MANPADS on ODP Cassius,5,0,4,1,0,semantic review required
 6a66a897e6cfdd4379e002957aa06c39ffb90e12,2026-11-29,Merge pull request #669 from PunishedJoe/bro,24,0,2,22,0,semantic review required
@@ -35,8 +35,8 @@ a5fd92593e6457e80c6201b910f12e416618c0a2,2026-11-29,UMP45 sounds cruelsoft for U
 1b1982ff43d763d4cfc30ae50c20e1f24e98e3d4,2026-11-29,G36K sprite update webbing now depends on jumpsuit,15,0,13,0,2,semantic review required
 b0932cfd2912d78ce97a4a8439e08063f9304f1d,2026-11-28,Merge pull request #667 from WillyBillyGilly/funnythingoalgo,10,0,0,10,0,semantic review required
 8947f255025916b4598ed7481188e5e79d969a2b,2026-11-27,the thing,10,0,0,10,0,semantic review required
-9969b028a5482fcfbb4a434d7ea6e2c8159eeae5,2026-11-27,Merge pull request #666 from PunishedJoe/bro,32,0,13,13,6,semantic review required
-e537c301406f4efa7841b919258995ae6936a763,2026-11-27,Updates MG36 sprites Adds desert combat gloves Combat gloves no longer have five percent stamresist,32,0,13,13,6,semantic review required
+9969b028a5482fcfbb4a434d7ea6e2c8159eeae5,2026-11-27,Merge pull request #666 from PunishedJoe/bro,32,10,14,2,6,semantic review required
+e537c301406f4efa7841b919258995ae6936a763,2026-11-27,Updates MG36 sprites Adds desert combat gloves Combat gloves no longer have five percent stamresist,32,10,14,2,6,semantic review required
 b6d419635a7ce38357ce00cfdec7ddeb272d2613,2026-11-27,Merge pull request #665 from PunishedJoe/bro,44,0,5,38,1,semantic review required
 8b6dd327806f95c9c4f8b5c3fe2af3df9a62800e,2026-11-27,Now in map loot,1,0,0,1,0,semantic review required
 cb32a706ed3f04c289d9415e6a59c6748260b45a,2026-11-27,cruelsoft,8,0,1,7,0,semantic review required

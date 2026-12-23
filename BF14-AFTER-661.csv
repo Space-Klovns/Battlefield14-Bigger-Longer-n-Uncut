@@ -750,7 +750,7 @@ M,Resources/Prototypes/_Battlefield14/Actions/spells.yml,75089f96bfadede56af14ef
 M,Resources/Prototypes/_Battlefield14/Catalog/Fills/Items/weapon_cases.yml,3ed931e14182f16879822dc3cc72f160fa7e0d69,,no same path
 A,Resources/Prototypes/_Battlefield14/Catalog/Fills/Items/webbing.yml,87ca4e4f1cde8d4325374274b6be1c7156e7b425,,no same path
 M,Resources/Prototypes/_Battlefield14/Entities/Clothing/Armband/armbands.yml,209fdc4307fd384a6cfca7bbad5e85c410e2d41d,,no same path
-A,Resources/Prototypes/_Battlefield14/Entities/Clothing/Hands/gloves.yml,5a7fbdc82ba7a479df20be245189ea2b11c78d8a,,no same path
+A,Resources/Prototypes/_Battlefield14/Entities/Clothing/Hands/gloves.yml,5a7fbdc82ba7a479df20be245189ea2b11c78d8a,879ad617fb13ef215b1640f705f66f8ed394a217,different
 M,Resources/Prototypes/_Battlefield14/Entities/Clothing/Head/soft.yml,21cab26f86c3d1306c9995de5faed0d43f287970,bd63aa43f91f3b07a40f44d998a36a8bca31fcb8,different
 M,Resources/Prototypes/_Battlefield14/Entities/Clothing/OuterClothing/misc.yml,b973257c9eb84e08d628bfe727b527996399a58f,5ee88de38b98b064f86e5b9338ed7a310be9f832,different
 A,Resources/Prototypes/_Battlefield14/Entities/Clothing/Webbing/webbing.yml,60a31e901b5262d54a6652189cf546f80bdf1b4a,,no same path
@@ -763,12 +763,12 @@ M,Resources/Prototypes/_Battlefield14/Entities/Objects/Misc/pouches.yml,f3298244
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Boxes/rifle.yml,dacc9ad769bca8c1270457f9bebae3600d94a625,ec23a23f8d317ec81020be79c1d2e95dd2bc7d53,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Cartridges/BFrifle.yml,01a1bd7a94cfc65fddefd600ed7f1bd8a659d0ae,e08cbed02811ce9d8b5fdb232174edfda873e464,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Magazines/Beltboxes.yml,c624b08357f1a8c72c44927a6513905fb8dfd860,da9cb9c2519af7dc214d671780df81f8f683ecfb,different
-M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK.yml,9be43237eac94ea987e2de980b3302032a49a52d,2bdee1024528d8637117de59b2434d2628370eb6,different
+M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK.yml,9be43237eac94ea987e2de980b3302032a49a52d,2c55182e5c2012aee90019f8db1183266043da26,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Magazines/SMG.yml,8d5a943177934d1a9577c46b646b98fca283fe17,6a03e879fc28ed6d95676d33fd2ced818d197747,different
-M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Rifles/ak.yml,a906021c94e4b36c72236bb89ea567a7abbc2000,d45565bcd633d6f60067f6e8c5c62da9577cf5cb,different
+M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Rifles/ak.yml,a906021c94e4b36c72236bb89ea567a7abbc2000,43a5bb32d8096f3a76e5c202251d16df0429b6d1,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Rifles/rifles.yml,b3b5c3014b02beb75a37a93243be8c4c7c97b8d5,f7b2adc213dfdb55c424bf297a65a381e3ceb6f7,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/SMGs/submachineguns.yml,78463cb1c2ee06f3a43b40e43606225634732ae9,82b3fb51183e0cb7a0ab41f865d32a4a107811c7,different
-M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/SupportWeapons/AutomaticRifles.yml,38e1dcc55e5cc01849123cec3170d06018e52153,b044adc557072bb2437c5f5138b16f7327185610,different
+M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/SupportWeapons/AutomaticRifles.yml,38e1dcc55e5cc01849123cec3170d06018e52153,d38ef676579344601fbf4a8aba5e3e4ffb39e8df,different
 M,Resources/Prototypes/_Battlefield14/Entities/Structures/Flags/flagpole.yml,e6cc50e76e079bee54a5e309f81b63d67ae1f1d6,,no same path
 M,Resources/Prototypes/_Battlefield14/Entities/Structures/lighting/ground_lighting.yml,29163379a89bb53ad30e7261d5d25ecb59225c8a,,no same path
 M,Resources/Prototypes/_Battlefield14/Loadouts/guns.yml,cc07820ee483243f9f10578e7c799e4db32dab12,,no same path
@@ -806,7 +806,7 @@ M,Resources/Prototypes/_Battlefield14/WarVendors/USSF.yml,8492d6638044a8b31329a4
 M,Resources/Prototypes/_Battlefield14/WarVendors/VDV.yml,c9a04c83b84df64d9b0455165df818729da6618f,,no same path
 M,Resources/Prototypes/_Battlefield14/WarVendors/shared.yml,0e3849b323fd2c6e6d1a7153ccc64de69597d0af,,no same path
 M,Resources/Prototypes/_Battlefield14/companies.yml,27a7c61634df121451a79bd4db60d269c34d1d80,,no same path
-M,Resources/Prototypes/_Battlefield14/tags.yml,8b5d31bd48be5b07f4481770bb86a5d6291d2fe3,df245f88ce79514b29c5d20ae56cb6699c7baeff,different
+M,Resources/Prototypes/_Battlefield14/tags.yml,8b5d31bd48be5b07f4481770bb86a5d6291d2fe3,016ae212c6a165e4331c951d00c8fa45907ad570,different
 M,Resources/Prototypes/_Mono/Entities/Structures/Machines/base_lathe.yml,0ff5294ac1c2c2ede05f0c4fabe3b9c9ebf4f162,,no same path
 M,Resources/Prototypes/_Mono/Entities/Structures/Machines/disk_printer.yml,c7a5644ef62203b8e1ae47461d539ff6138b0f4f,,no same path
 M,Resources/Prototypes/_Mono/Entities/Structures/Machines/frames/Frames2x1.yml,bd127dc3b8b5f1ec683bcbcc0413fa8575a2125d,,no same path
@@ -838,21 +838,21 @@ M,Resources/Textures/Objects/Weapons/Melee/shields.rsi/meta.json,e9adeffe3d91cd0
 M,Resources/Textures/Structures/Machines/parts.rsi/meta.json,0856b881e43ae71d35ac7e8f38e4bb7065d31f88,32a2173c08ad5eb2165a7cfcbfe751fa6b1d7852,different
 M,Resources/Textures/Structures/Specific/anomaly.rsi/meta.json,1b3e2403011920a39c9ae732c395dd7f8fceb78e,9337c5277fd493c3bb15071883d5a18877c18ac2,different
 M,Resources/Textures/Tiles/Planet/dirt.rsi/meta.json,ecfd257b07d1c1f958374140b141a3d20d67ef70,dc93307bc3f84f3e1f8dc906271a08b26551bad9,different
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/equipped-HAND.png,2e83d9b19056e96934137495d56c153ea504979b,,no same path
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/icon.png,6a463b6f7d1e49a78aee46531ea5ffbaaa6a83fd,,no same path
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/inhand-left.png,771dd8ddac646b838a559104aea763f953e85b68,,no same path
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/inhand-right.png,90f3e2d7a7db5897328fd11d63f30631e8a9b460,,no same path
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/meta.json,e92a4c35ca5351986681999d413f9ebc8bd214f8,,no same path
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/equipped-HAND.png,2e83d9b19056e96934137495d56c153ea504979b,2e83d9b19056e96934137495d56c153ea504979b,identical
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/icon.png,6a463b6f7d1e49a78aee46531ea5ffbaaa6a83fd,6a463b6f7d1e49a78aee46531ea5ffbaaa6a83fd,identical
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/inhand-left.png,771dd8ddac646b838a559104aea763f953e85b68,771dd8ddac646b838a559104aea763f953e85b68,identical
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/inhand-right.png,90f3e2d7a7db5897328fd11d63f30631e8a9b460,90f3e2d7a7db5897328fd11d63f30631e8a9b460,identical
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.rsi/meta.json,e92a4c35ca5351986681999d413f9ebc8bd214f8,e92a4c35ca5351986681999d413f9ebc8bd214f8,identical
 D,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.yml/equipped-HAND.png,,,deleted at source tip
 D,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.yml/icon.png,,,deleted at source tip
 D,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.yml/inhand-left.png,,,deleted at source tip
 D,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.yml/inhand-right.png,,,deleted at source tip
 D,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combat.yml/meta.json,,,deleted at source tip
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/equipped-HAND.png,df44d8c6946c3ecb5e04b142a4ac0ec3cd438893,,no same path
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/icon.png,ce4ac1eb7de84ac4d60414225976e022129352d5,,no same path
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/inhand-left.png,579661b59194749a809dd66e05b2d66929b79ba2,,no same path
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/inhand-right.png,5080314efc42a10643cc0e3aa1b430e07968a81b,,no same path
-A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/meta.json,e92a4c35ca5351986681999d413f9ebc8bd214f8,,no same path
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/equipped-HAND.png,df44d8c6946c3ecb5e04b142a4ac0ec3cd438893,df44d8c6946c3ecb5e04b142a4ac0ec3cd438893,identical
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/icon.png,ce4ac1eb7de84ac4d60414225976e022129352d5,ce4ac1eb7de84ac4d60414225976e022129352d5,identical
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/inhand-left.png,579661b59194749a809dd66e05b2d66929b79ba2,579661b59194749a809dd66e05b2d66929b79ba2,identical
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/inhand-right.png,5080314efc42a10643cc0e3aa1b430e07968a81b,5080314efc42a10643cc0e3aa1b430e07968a81b,identical
+A,Resources/Textures/_Battlefield14/Clothing/Hands/Gloves/combatdesert.rsi/meta.json,e92a4c35ca5351986681999d413f9ebc8bd214f8,e92a4c35ca5351986681999d413f9ebc8bd214f8,identical
 A,Resources/Textures/_Battlefield14/Clothing/Head/Soft/cruelsoft.rsi/equipped-HELMET.png,980b34abcc4b20e799314ce6e2d80929ea124244,,no same path
 A,Resources/Textures/_Battlefield14/Clothing/Head/Soft/cruelsoft.rsi/icon.png,197f7cb9bd2b18854a39db9872986dce9fdc05df,,no same path
 A,Resources/Textures/_Battlefield14/Clothing/Head/Soft/cruelsoft.rsi/inhand-left.png,547eb863c3df18feea0656ca3b5dc9baf8f01fc5,,no same path
@@ -878,13 +878,13 @@ A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pi
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-7.png,f2bf06d3a750e22522270610b6166c1cf5230379,,no same path
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/meta.json,55500bccb5294afca8bdaee47a77bb39c5f425ac,,no same path
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK12.rsi/meta.json,90a3fcf0913f3dae2fda592858942256e9275542,9c0c25dde21634ec9b4874efbe69629a7e86ee82,different
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/base.png,b28a291438353c70ce20ed880f10a216b5506940,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/icon.png,95ea26883c0ced34ae4d0c139f3af0d35dd68f13,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/inhand-left.png,003f0edf7d9fad4155161011c7cd85caa805cdfa,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/inhand-right.png,e652fa2af0128cb87fca64fd34269a0e0f76f64b,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/mag-1.png,9ea360572b96eb288064d8b56e6811e324606c2c,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/mag-2.png,f0d4ef57b318132e5a800ab23ebfe0e594a736cd,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/meta.json,854b25165b4db215de8de5cc578ab5583b5123ed,,no same path
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/base.png,b28a291438353c70ce20ed880f10a216b5506940,b28a291438353c70ce20ed880f10a216b5506940,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/icon.png,95ea26883c0ced34ae4d0c139f3af0d35dd68f13,95ea26883c0ced34ae4d0c139f3af0d35dd68f13,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/inhand-left.png,003f0edf7d9fad4155161011c7cd85caa805cdfa,003f0edf7d9fad4155161011c7cd85caa805cdfa,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/inhand-right.png,e652fa2af0128cb87fca64fd34269a0e0f76f64b,e652fa2af0128cb87fca64fd34269a0e0f76f64b,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/mag-1.png,9ea360572b96eb288064d8b56e6811e324606c2c,9ea360572b96eb288064d8b56e6811e324606c2c,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/mag-2.png,f0d4ef57b318132e5a800ab23ebfe0e594a736cd,f0d4ef57b318132e5a800ab23ebfe0e594a736cd,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/meta.json,854b25165b4db215de8de5cc578ab5583b5123ed,854b25165b4db215de8de5cc578ab5583b5123ed,identical
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/RPK74black.rsi/inhand-left.png,003f0edf7d9fad4155161011c7cd85caa805cdfa,4b5db62f5b7501807a65bdc8b47b953a66a7a5e4,different
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/RPK74black.rsi/inhand-right.png,e652fa2af0128cb87fca64fd34269a0e0f76f64b,b58a67dabde717e453fa3cb58e8b6d1c1e39fb27,different
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/RPK74black.rsi/meta.json,854b25165b4db215de8de5cc578ab5583b5123ed,f0b0f8559845bf57a261b891fb4f4255561febce,different
@@ -905,114 +905,114 @@ M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.r
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/meta.json,a932c9d0428873de4a45c4e4cf7654495490ecb2,62119a8be9b01ec67e8dd29d905a32d989a0a176,different
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/wielded-inhand-left.png,38c09e07f33a3610a7b77a705990c95e30798a33,bb932488f7b369f255d1545e377a1c5370829881,different
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/wielded-inhand-right.png,97ecbaab622cc47df7bdd4533bfc6432aadaa153,b0ad71a61e2056c8d3df5afa0a08b775ad29c926,different
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/equipped-BACKPACK.png,31f31c8fdd9c1ee73b54b5896d805b973832384c,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/equipped-SUITSTORAGE.png,57af51f90d593e84a525e1ff1809960460296546,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/inhand-left.png,34134c1243b870a4d17be2a299d6c780ad8fdcfe,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/inhand-right.png,ab8905fbba319e2f1fa2ee04050b09e890feb1cb,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/meta.json,a932c9d0428873de4a45c4e4cf7654495490ecb2,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/wielded-inhand-left.png,0c94f0fa904259b8e96df0a7d55d8d8d926514be,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/wielded-inhand-right.png,b8ed9d1072d8f66bcdf1e09b811caf9bab542be4,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/equipped-BACKPACK.png,393b413bf6d2e56500648f8d682e9d0a875aee24,551a982d08f38ccf7d1b029e262c3a8cbb83ec83,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/equipped-SUITSTORAGE.png,b7c35f107817b14976ff13dc0fc308ed349f0d39,d870ce8cc996442d2821cb159ed3ed1dec5e498f,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/inhand-left.png,3983340c8aa2a4ec23c22296d650004759e57e61,acfb001c4b17c3223082602e120323e74c08fb78,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/inhand-right.png,6edae329d2d6860b08d30517a3e40c6428143b75,738e08aadb3249c1856a5948ec7b78680bb4b26c,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/wielded-inhand-left.png,e8d1031458261d4672c60f61a551169b59ce44ea,0f2a32ed75c1e2137a498dfa6e1406a9b6e0184a,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/wielded-inhand-right.png,8d0ddb7856cb61beaa83a0fa552f721fbfcad270,7727b83edac2d902b6316ae263875f2ce6f63913,different
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/base.png,24f1f10978880af9ac5f20f164093a8ff820a144,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/bolt-open.png,009421b3561a7d2e551ff8bb7a5df35a2cdaea83,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/icon.png,84e51b6359d616e06c9556aed6891310fe591c37,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/mag-0.png,f319728ac96e0828e4d82ce9d113deed5a017bf4,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/meta.json,140f2449ade20e3f47b2905cb76640501805bb27,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/equipped-BACKPACK.png,39d2eee8dbf11609a1c6b628e173435138d589d6,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/equipped-OUTERCLOTHING.png,e8e7ff1815d59790239a461e919417c9400be8eb,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/equipped-SUITSTORAGE.png,0cc033e16abb2253d7e0d49e37619f15943729c1,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/inhand-left.png,4a82049e649c968e8bcd8af054a326e8065b342f,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/inhand-right.png,ef3646782baeeee0aa0c69238348683a3724e279,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/meta.json,13005391004a356b0959496d6b48bcb3f35d5a5e,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/wielded-inhand-left.png,861d3d6782474f34a7edbdf878cb16090a838884,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/wielded-inhand-right.png,3f64d958c8e09e0d8a811fd1d0bc527620f2e2bc,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/base.png,a37346328b3ebb73e2ecfbbdce0a4d720fd70ff4,ba0db0e5d70cd5ca63d9572199eaef289a9fa94f,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/bolt-open.png,7809eb3ab0cdbd67c19f43e820ae0edb75e8269f,4466725d56e1e59c263cef8f5b8b57f62e421e99,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/collimator.png,1ddaa1182883cfb9df1c482635726e7ef1483f6f,6012010d10d29da187e67a06ba743d005c8b8562,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/equipped-BACKPACK.png,0ede887035ff7cbc187217ef0a98e7ceaa73b465,e916acb9be086cf80dea787b1c554755a212d56a,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/equipped-SUITSTORAGE.png,b777c38821cc8f6e34341bf89c98c384eed04c19,52a067edbddad6dfefe427ea434efbfaa577951b,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/icon.png,4eb7cd155a46a501791d511b16ddb3c3a48e2dd3,19c36c68a15076e2150c8c520b4fa6a0b5abca8f,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/inhand-left.png,2041595a976b9ffc6bd508243e9100b99e244e61,b2779bddfa5f9a6243d989b6af146508976367fa,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/inhand-right.png,15c066b74a14199e418f7e15abf249308e327e0e,80530dcd4ab7a925ff21629b90f5e4139f982009,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/mag-0.png,18d4f5ff766c3b6873ca868026cffed10bd358a4,cef4c8ffa69b1d6fabcbcee639470461be2b80dc,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/wielded-inhand-left.png,6a238a3e8ffca75a5436125fef3853d0b8f65fed,9680a32b402a63dac93b24e5420cdf9dc0c4d1a9,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/wielded-inhand-right.png,eeb42c2a1aa7d48c0674f010dfb604231d97d593,79fdf647d532897ebe52cf63a4310851944477d2,different
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-ak100carbine.png,ad48d511e46b6a7cfdd3aabfe6a1c9ff6c82857f,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-ak12.png,3ddad765fe9bf295d737d8db1c7bc50bb40a1316,d354c4883981a9ee63ff5d2311938e34defe1a90,different
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-ak12k.png,6b6ba4a340b2eabd9e2010209fe65c28307bfa5b,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-ak74.png,67759c61d6363a187f0ef60d397b336ed84a6c51,61a709cd10d96dd92a1bd198c2411c7627016ef5,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-akm.png,6a527aadaf8ad3c25da3e4134f07b5cced4c4e44,00fa6978b9e99c4858ff01452c46f50971b26ed8,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-aks74u.png,7c8886471b682bad02e9299455c96a423ca7b43e,61e1dede27adf7d2dfaed2e9e172cbc05221c88e,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-rpk74.png,6c85971bc9ffdfd20dbc780c1003747d01c1f85e,9cd12953584d2107ed77b75a4907ffe0b4bdb7ad,different
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/base-ak12.png,360bc4c27d0ac85414b2c612ae9cd7efa8864a99,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/base.png,cb5aebb981cf1ee86a8830a435144db455adffeb,b706723bf238d9eac3c0c6188f1e941f1453026f,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/bolt-open.png,afc6a0cedfd1495b64b5a72a55768cb0a03b41fc,5ca13fefd45f5d612d223887576b325571c70d7d,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/collimator-1p87.png,3637f9666b9fb6f8cae463e7708c3388ecff8eac,a79e884557b93d5d3d2e06b6390c6d39ff19146e,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/collimator-1p87black.png,,b100b09bdeac31973d87f96e330cc710349a4460,deleted at source tip
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/foregrip-cag.png,7ecc9368eeaf14344b0399701d0258659e431197,4a77108ee027f54a9e33c3c2250e2a2306cac7fb,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/foregrip-polymer.png,8ea068866c8a4f8e870046b267aa6984d6f9f09b,f6ccde3fc6f1bab3d855e520c191b65c98bea452,different
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/foregrip-polymeralt.png,b6018148f1c3984c40376d9b7778e39ddb1c35d8,,no same path
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/foregrip-polymerblack.png,,01e1d272a5f85e4143c25110a1cfeb937b6bcfd5,deleted at source tip
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-UUK.png,,0a8a3fc1853dcee170a3154529bc6ca384640b15,deleted at source tip
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak12.png,,58a44539d2d05af0bce81ff126550914dab444aa,deleted at source tip
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak12m.png,51cb419ed4d7a7b552753973e5a3e576876aea98,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak203.png,fea5250e41191bfce0ee9d9337ba53a4e3bb69f3,06a5dc018cacb9163b761f01081165e6b1c340e2,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak74.png,76445b19900fb8c778bb7cf021764a65b51f5e05,db1249ff8c75f37d4afbbdf0c328c9543730d7fb,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak74black.png,dccb228f6d8867c49db3a6ee48c88f0b8a11536e,92c1506981e98f77c5577720bea68ee2edee3af2,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-UUK.png,,9156c35851031df32581b5bc79016c7fe1d57edb,deleted at source tip
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-ak12.png,062f72beec469fe402b86160c22b51fcdf84865b,0e917952a357ca538f5a354ac1b3e9d5d36746f6,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-ak203.png,6c518598ccb065f32f9012a3c11e0d773ed40c17,2963c5d3bf66c57a1a399fe03d7ddc16ba9bb607,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-ak74.png,0b53df23cdd7a6894839d2df53abd33f9a7a3ce2,f2cef22a5fb359acb9afa6389c3de41615bb815b,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-ak74black.png,83875a368f219e3f727e119f6a261270c0927f90,e9f1e70fe6b77397367bf8c319c4ba530364e2e9,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-cag.png,c6f8e4a210b48e3946864536d48b2815ee3bb942,3bc2639bec43d5b5517e8d2e38d0743adead4eaa,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-mpi.png,cad5dcc6b54a9f2c910d90646fe69f1d901e86e6,73e18cd9dc9b92a0c52f80bae1df621445e39a44,different
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-rpk74black.png,ad4364fca81431d1a7723527bcef9dea6a6693ea,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak103.png,40d539983b79155274b5b4eef45f0375d2654467,28cb1b981316c242ea755e087bd6524f6ac13de3,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak12.png,8cbfc8055d4402d67968912cb55670d56b7706e1,b192ab81429f2c311961c77281305089899c163b,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak203.png,5f2f870d117b586d7a782e4ec390bef561b10d10,954394d801582aa3df2ccc328e8f1c7ba4960f34,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak74.png,9450ebf27497b08317057dbf02eec131ad4119f8,af39cadaa9f0f162ec1d288514f2d262ca103750,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak74m.png,feabb556811865191b17e6b130c05f6855118df9,648049d2d9000bed9d67a4621b6928634e70f0fb,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-aks74u.png,69806a3edbe4e041ed4346f75ad633ec989e0a07,078a94a7eb765dc165ec73e9fd786285d5351e82,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-cag.png,d2b95339ddf76ca3722ad17e846a4027181486f5,f7b58d39f9364837913c6aec885ffff53f8962f0,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-rpk74m.png,176f763d1ea65dd3aa29677184bee30821332aeb,afb50f0b2ccb3650eb288e1dc70435aa806458f8,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/ironsight-ak74.png,,b23910f6bc6665707814fd9838f0679b335d0af3,deleted at source tip
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/ironsight-aks74u.png,,0d69b7f9d3f2c66dd642b13ab239108efb4cc282,deleted at source tip
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak101-0.png,ae73d0e501928f8545333b2024fe958f8613672f,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-0.png,23b797350f1d6f707c8e44e9725064f6ee0c7b01,31865bdaf4e14547a5e61b124434e3fddc092208,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-1.png,6e00e58068911b77de8de9ecdda47dddd2b7568a,fbba40e42910e1a6ff2ff0dbe7d3edc7e7cafefb,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-2.png,e69f10a6755c6c52fa33d3b366f0902870bb5571,fe193002641ecb1e5e7924d4c873264afeda699b,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-3.png,45467c0743ef5b2a249e999f52e3a0b840f33b31,11a61034d93e734a149e40d9827947a71f510e25,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-4.png,cfc1b2450fd101f1dc33b08a2a37ad923d48d3e0,9e786af5ba2c86e4a66ecbbb519fb1ac724d45a4,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak74-0.png,056da008ae03a40caf62a057ea55c9cc6a83630b,b7f11a2600bc4209f98fd9c3776a486c8dbbafaa,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak74black-0.png,280205ea52695f3aa0fcf0828c37b5db63e17ea7,9f9e49a67b5b0fc3cd1fb70397018e980c1cd10a,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-cag-0.png,88e5a45509c42c76a11d1994b2c6b3dc684d05c1,592bbef3989c13447a740c7e94c99511e4fb3f89,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-rpk-0.png,3d5606469c856e692d6e80600b4552072d71f949,9476650279f6b12eba40d6ca8761a0012b5eebe9,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-rpk74-0.png,5337d270ec1ab088df26bd3aa3a1b9ca16dc83be,0b88d5bd81ef257ebfc70d0ccedd5da9d63cea8b,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-rpk74black-0.png,aab862a73857b60ff7f2c47fc5a26331add3a58a,c4412ea7eb196e59dba78d6ef30d69d551f87b6d,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/magnifier.png,3f48983d4cddd1be9411aa6acbf1289e74301e8c,5b8d518e138330bb0d3c88ad1ea8cf8a5275ae9f,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/meta.json,4770f62cf7a98caff7385df2daea7c59ca74b878,4120631604e8ea02828384a4fcd1b57a3c0c7a62,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/scope-lpvo-cag.png,7e9f4bcd79ca53e979b2ed8f394fb261398ed703,d9fe65e0fdf3a695725f56bfb13d50c9740da9af,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-UUK.png,,36cf11ee92b9b8e24e266af2a6e235f00985dd05,deleted at source tip
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak12.png,adeb501e56c2e7f5d3091346473168a264d1cf63,07305b95c3466799e3e4f538f75ac85a133cbb00,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak12k.png,,a437b65d9af2c0255ab75361d762a560ea4c95ff,deleted at source tip
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak12m.png,c910d4122608ebd2fd2e157bf59c75be3457b2e8,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak12malt.png,d135a20acfa909bc1165626009e4297fa98aec0e,,no same path
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak203.png,6164c094e8b2130e14b00d3fe1a6e7a94eae3199,0ca2e7febc2d56895911eaf56fba8b211e974b02,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak74.png,44f23a4b23f084c07f1f9680e673d2bfae7a923e,a91ebc376f129dd7a1928cace013feb3d0f50b98,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak74black.png,9135372029fdf6d72d6f18049e9e1a19eaea9b8a,a63cfc7ee042bf6544bb4a933f1f422c4525c38f,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-akm.png,17085c20e76c4299fb481a30ee09b13070e3e49a,68b73eb08d9247a55c3879e2de64435160d9ae09,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-folding.png,6a3dd80b78a2b9e397c3c191c16253897774a836,9b4fe9fca538e91bd6da3966ed6eacaf0e6b6144,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-mpikm.png,8a79e8c5cd1a89c69acce42d058da6e1c0e24e20,0144e190bc828021284fb7c8bedad04968cdad17,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-mpikms.png,420e5c4b0a17a12869f19dfa2aa4e2f3dbaaa4de,b673fd0c81063220269bfb49dffb388c28c66379,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-rpk74.png,a908e4afbc9bdbd48eb925d8629e5def5cf86d58,66a717d6b7724e520039933bf74e12cb62cea894,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-rpk74black.png,b150f25b7ecf26b4e2eda34170b4be42a570e485,2550a41c276c2ea23ba6be3afbac9ddbbee84b36,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-underfolding.png,1eac6f17efd964b5c3d770194496b67b051aa51a,252f31b2e8e65a799404f017e9a91613bb39205c,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/supp.png,2698a0e862fabed40fa1a49a3dc02064aead5e62,99208bb2527c6dbd90fe8dd2e56c7bbbcd94ea0f,different
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/equipped-BACKPACK.png,31f31c8fdd9c1ee73b54b5896d805b973832384c,31f31c8fdd9c1ee73b54b5896d805b973832384c,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/equipped-SUITSTORAGE.png,57af51f90d593e84a525e1ff1809960460296546,57af51f90d593e84a525e1ff1809960460296546,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/inhand-left.png,34134c1243b870a4d17be2a299d6c780ad8fdcfe,34134c1243b870a4d17be2a299d6c780ad8fdcfe,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/inhand-right.png,ab8905fbba319e2f1fa2ee04050b09e890feb1cb,ab8905fbba319e2f1fa2ee04050b09e890feb1cb,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/meta.json,a932c9d0428873de4a45c4e4cf7654495490ecb2,a932c9d0428873de4a45c4e4cf7654495490ecb2,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/wielded-inhand-left.png,0c94f0fa904259b8e96df0a7d55d8d8d926514be,0c94f0fa904259b8e96df0a7d55d8d8d926514be,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/wielded-inhand-right.png,b8ed9d1072d8f66bcdf1e09b811caf9bab542be4,b8ed9d1072d8f66bcdf1e09b811caf9bab542be4,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/equipped-BACKPACK.png,393b413bf6d2e56500648f8d682e9d0a875aee24,393b413bf6d2e56500648f8d682e9d0a875aee24,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/equipped-SUITSTORAGE.png,b7c35f107817b14976ff13dc0fc308ed349f0d39,b7c35f107817b14976ff13dc0fc308ed349f0d39,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/inhand-left.png,3983340c8aa2a4ec23c22296d650004759e57e61,3983340c8aa2a4ec23c22296d650004759e57e61,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/inhand-right.png,6edae329d2d6860b08d30517a3e40c6428143b75,6edae329d2d6860b08d30517a3e40c6428143b75,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/wielded-inhand-left.png,e8d1031458261d4672c60f61a551169b59ce44ea,e8d1031458261d4672c60f61a551169b59ce44ea,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi/wielded-inhand-right.png,8d0ddb7856cb61beaa83a0fa552f721fbfcad270,8d0ddb7856cb61beaa83a0fa552f721fbfcad270,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/base.png,24f1f10978880af9ac5f20f164093a8ff820a144,24f1f10978880af9ac5f20f164093a8ff820a144,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/bolt-open.png,009421b3561a7d2e551ff8bb7a5df35a2cdaea83,009421b3561a7d2e551ff8bb7a5df35a2cdaea83,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/icon.png,84e51b6359d616e06c9556aed6891310fe591c37,84e51b6359d616e06c9556aed6891310fe591c37,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/mag-0.png,f319728ac96e0828e4d82ce9d113deed5a017bf4,f319728ac96e0828e4d82ce9d113deed5a017bf4,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi/meta.json,140f2449ade20e3f47b2905cb76640501805bb27,140f2449ade20e3f47b2905cb76640501805bb27,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/equipped-BACKPACK.png,39d2eee8dbf11609a1c6b628e173435138d589d6,39d2eee8dbf11609a1c6b628e173435138d589d6,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/equipped-OUTERCLOTHING.png,e8e7ff1815d59790239a461e919417c9400be8eb,e8e7ff1815d59790239a461e919417c9400be8eb,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/equipped-SUITSTORAGE.png,0cc033e16abb2253d7e0d49e37619f15943729c1,0cc033e16abb2253d7e0d49e37619f15943729c1,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/inhand-left.png,4a82049e649c968e8bcd8af054a326e8065b342f,4a82049e649c968e8bcd8af054a326e8065b342f,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/inhand-right.png,ef3646782baeeee0aa0c69238348683a3724e279,ef3646782baeeee0aa0c69238348683a3724e279,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/meta.json,13005391004a356b0959496d6b48bcb3f35d5a5e,13005391004a356b0959496d6b48bcb3f35d5a5e,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/wielded-inhand-left.png,861d3d6782474f34a7edbdf878cb16090a838884,861d3d6782474f34a7edbdf878cb16090a838884,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi/wielded-inhand-right.png,3f64d958c8e09e0d8a811fd1d0bc527620f2e2bc,3f64d958c8e09e0d8a811fd1d0bc527620f2e2bc,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/base.png,a37346328b3ebb73e2ecfbbdce0a4d720fd70ff4,a37346328b3ebb73e2ecfbbdce0a4d720fd70ff4,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/bolt-open.png,7809eb3ab0cdbd67c19f43e820ae0edb75e8269f,7809eb3ab0cdbd67c19f43e820ae0edb75e8269f,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/collimator.png,1ddaa1182883cfb9df1c482635726e7ef1483f6f,1ddaa1182883cfb9df1c482635726e7ef1483f6f,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/equipped-BACKPACK.png,0ede887035ff7cbc187217ef0a98e7ceaa73b465,0ede887035ff7cbc187217ef0a98e7ceaa73b465,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/equipped-SUITSTORAGE.png,b777c38821cc8f6e34341bf89c98c384eed04c19,b777c38821cc8f6e34341bf89c98c384eed04c19,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/icon.png,4eb7cd155a46a501791d511b16ddb3c3a48e2dd3,4eb7cd155a46a501791d511b16ddb3c3a48e2dd3,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/inhand-left.png,2041595a976b9ffc6bd508243e9100b99e244e61,2041595a976b9ffc6bd508243e9100b99e244e61,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/inhand-right.png,15c066b74a14199e418f7e15abf249308e327e0e,15c066b74a14199e418f7e15abf249308e327e0e,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/mag-0.png,18d4f5ff766c3b6873ca868026cffed10bd358a4,18d4f5ff766c3b6873ca868026cffed10bd358a4,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/wielded-inhand-left.png,6a238a3e8ffca75a5436125fef3853d0b8f65fed,6a238a3e8ffca75a5436125fef3853d0b8f65fed,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/RPK2016.rsi/wielded-inhand-right.png,eeb42c2a1aa7d48c0674f010dfb604231d97d593,eeb42c2a1aa7d48c0674f010dfb604231d97d593,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-ak100carbine.png,ad48d511e46b6a7cfdd3aabfe6a1c9ff6c82857f,ad48d511e46b6a7cfdd3aabfe6a1c9ff6c82857f,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-ak12.png,3ddad765fe9bf295d737d8db1c7bc50bb40a1316,3ddad765fe9bf295d737d8db1c7bc50bb40a1316,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-ak12k.png,6b6ba4a340b2eabd9e2010209fe65c28307bfa5b,6b6ba4a340b2eabd9e2010209fe65c28307bfa5b,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-ak74.png,67759c61d6363a187f0ef60d397b336ed84a6c51,67759c61d6363a187f0ef60d397b336ed84a6c51,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-akm.png,6a527aadaf8ad3c25da3e4134f07b5cced4c4e44,6a527aadaf8ad3c25da3e4134f07b5cced4c4e44,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-aks74u.png,7c8886471b682bad02e9299455c96a423ca7b43e,7c8886471b682bad02e9299455c96a423ca7b43e,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/barrel-rpk74.png,6c85971bc9ffdfd20dbc780c1003747d01c1f85e,6c85971bc9ffdfd20dbc780c1003747d01c1f85e,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/base-ak12.png,360bc4c27d0ac85414b2c612ae9cd7efa8864a99,360bc4c27d0ac85414b2c612ae9cd7efa8864a99,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/base.png,cb5aebb981cf1ee86a8830a435144db455adffeb,cb5aebb981cf1ee86a8830a435144db455adffeb,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/bolt-open.png,afc6a0cedfd1495b64b5a72a55768cb0a03b41fc,afc6a0cedfd1495b64b5a72a55768cb0a03b41fc,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/collimator-1p87.png,3637f9666b9fb6f8cae463e7708c3388ecff8eac,3637f9666b9fb6f8cae463e7708c3388ecff8eac,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/collimator-1p87black.png,,,deleted at source tip
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/foregrip-cag.png,7ecc9368eeaf14344b0399701d0258659e431197,7ecc9368eeaf14344b0399701d0258659e431197,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/foregrip-polymer.png,8ea068866c8a4f8e870046b267aa6984d6f9f09b,8ea068866c8a4f8e870046b267aa6984d6f9f09b,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/foregrip-polymeralt.png,b6018148f1c3984c40376d9b7778e39ddb1c35d8,b6018148f1c3984c40376d9b7778e39ddb1c35d8,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/foregrip-polymerblack.png,,,deleted at source tip
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-UUK.png,,,deleted at source tip
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak12.png,,,deleted at source tip
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak12m.png,51cb419ed4d7a7b552753973e5a3e576876aea98,51cb419ed4d7a7b552753973e5a3e576876aea98,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak203.png,fea5250e41191bfce0ee9d9337ba53a4e3bb69f3,fea5250e41191bfce0ee9d9337ba53a4e3bb69f3,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak74.png,76445b19900fb8c778bb7cf021764a65b51f5e05,76445b19900fb8c778bb7cf021764a65b51f5e05,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/grip-ak74black.png,dccb228f6d8867c49db3a6ee48c88f0b8a11536e,dccb228f6d8867c49db3a6ee48c88f0b8a11536e,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-UUK.png,,,deleted at source tip
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-ak12.png,062f72beec469fe402b86160c22b51fcdf84865b,062f72beec469fe402b86160c22b51fcdf84865b,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-ak203.png,6c518598ccb065f32f9012a3c11e0d773ed40c17,6c518598ccb065f32f9012a3c11e0d773ed40c17,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-ak74.png,0b53df23cdd7a6894839d2df53abd33f9a7a3ce2,0b53df23cdd7a6894839d2df53abd33f9a7a3ce2,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-ak74black.png,83875a368f219e3f727e119f6a261270c0927f90,83875a368f219e3f727e119f6a261270c0927f90,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-cag.png,c6f8e4a210b48e3946864536d48b2815ee3bb942,c6f8e4a210b48e3946864536d48b2815ee3bb942,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-mpi.png,cad5dcc6b54a9f2c910d90646fe69f1d901e86e6,cad5dcc6b54a9f2c910d90646fe69f1d901e86e6,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/handguard-rpk74black.png,ad4364fca81431d1a7723527bcef9dea6a6693ea,ad4364fca81431d1a7723527bcef9dea6a6693ea,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak103.png,40d539983b79155274b5b4eef45f0375d2654467,40d539983b79155274b5b4eef45f0375d2654467,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak12.png,8cbfc8055d4402d67968912cb55670d56b7706e1,8cbfc8055d4402d67968912cb55670d56b7706e1,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak203.png,5f2f870d117b586d7a782e4ec390bef561b10d10,5f2f870d117b586d7a782e4ec390bef561b10d10,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak74.png,9450ebf27497b08317057dbf02eec131ad4119f8,9450ebf27497b08317057dbf02eec131ad4119f8,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-ak74m.png,feabb556811865191b17e6b130c05f6855118df9,feabb556811865191b17e6b130c05f6855118df9,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-aks74u.png,69806a3edbe4e041ed4346f75ad633ec989e0a07,69806a3edbe4e041ed4346f75ad633ec989e0a07,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-cag.png,d2b95339ddf76ca3722ad17e846a4027181486f5,d2b95339ddf76ca3722ad17e846a4027181486f5,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/icon-rpk74m.png,176f763d1ea65dd3aa29677184bee30821332aeb,176f763d1ea65dd3aa29677184bee30821332aeb,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/ironsight-ak74.png,,,deleted at source tip
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/ironsight-aks74u.png,,,deleted at source tip
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak101-0.png,ae73d0e501928f8545333b2024fe958f8613672f,ae73d0e501928f8545333b2024fe958f8613672f,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-0.png,23b797350f1d6f707c8e44e9725064f6ee0c7b01,23b797350f1d6f707c8e44e9725064f6ee0c7b01,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-1.png,6e00e58068911b77de8de9ecdda47dddd2b7568a,6e00e58068911b77de8de9ecdda47dddd2b7568a,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-2.png,e69f10a6755c6c52fa33d3b366f0902870bb5571,e69f10a6755c6c52fa33d3b366f0902870bb5571,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-3.png,45467c0743ef5b2a249e999f52e3a0b840f33b31,45467c0743ef5b2a249e999f52e3a0b840f33b31,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak12-4.png,cfc1b2450fd101f1dc33b08a2a37ad923d48d3e0,cfc1b2450fd101f1dc33b08a2a37ad923d48d3e0,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak74-0.png,056da008ae03a40caf62a057ea55c9cc6a83630b,056da008ae03a40caf62a057ea55c9cc6a83630b,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-ak74black-0.png,280205ea52695f3aa0fcf0828c37b5db63e17ea7,280205ea52695f3aa0fcf0828c37b5db63e17ea7,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-cag-0.png,88e5a45509c42c76a11d1994b2c6b3dc684d05c1,88e5a45509c42c76a11d1994b2c6b3dc684d05c1,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-rpk-0.png,3d5606469c856e692d6e80600b4552072d71f949,3d5606469c856e692d6e80600b4552072d71f949,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-rpk74-0.png,5337d270ec1ab088df26bd3aa3a1b9ca16dc83be,5337d270ec1ab088df26bd3aa3a1b9ca16dc83be,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/mag-rpk74black-0.png,aab862a73857b60ff7f2c47fc5a26331add3a58a,aab862a73857b60ff7f2c47fc5a26331add3a58a,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/magnifier.png,3f48983d4cddd1be9411aa6acbf1289e74301e8c,3f48983d4cddd1be9411aa6acbf1289e74301e8c,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/meta.json,4770f62cf7a98caff7385df2daea7c59ca74b878,4770f62cf7a98caff7385df2daea7c59ca74b878,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/scope-lpvo-cag.png,7e9f4bcd79ca53e979b2ed8f394fb261398ed703,7e9f4bcd79ca53e979b2ed8f394fb261398ed703,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-UUK.png,,,deleted at source tip
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak12.png,adeb501e56c2e7f5d3091346473168a264d1cf63,adeb501e56c2e7f5d3091346473168a264d1cf63,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak12k.png,,,deleted at source tip
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak12m.png,c910d4122608ebd2fd2e157bf59c75be3457b2e8,c910d4122608ebd2fd2e157bf59c75be3457b2e8,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak12malt.png,d135a20acfa909bc1165626009e4297fa98aec0e,d135a20acfa909bc1165626009e4297fa98aec0e,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak203.png,6164c094e8b2130e14b00d3fe1a6e7a94eae3199,6164c094e8b2130e14b00d3fe1a6e7a94eae3199,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak74.png,44f23a4b23f084c07f1f9680e673d2bfae7a923e,44f23a4b23f084c07f1f9680e673d2bfae7a923e,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-ak74black.png,9135372029fdf6d72d6f18049e9e1a19eaea9b8a,9135372029fdf6d72d6f18049e9e1a19eaea9b8a,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-akm.png,17085c20e76c4299fb481a30ee09b13070e3e49a,17085c20e76c4299fb481a30ee09b13070e3e49a,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-folding.png,6a3dd80b78a2b9e397c3c191c16253897774a836,6a3dd80b78a2b9e397c3c191c16253897774a836,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-mpikm.png,8a79e8c5cd1a89c69acce42d058da6e1c0e24e20,8a79e8c5cd1a89c69acce42d058da6e1c0e24e20,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-mpikms.png,420e5c4b0a17a12869f19dfa2aa4e2f3dbaaa4de,420e5c4b0a17a12869f19dfa2aa4e2f3dbaaa4de,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-rpk74.png,a908e4afbc9bdbd48eb925d8629e5def5cf86d58,a908e4afbc9bdbd48eb925d8629e5def5cf86d58,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-rpk74black.png,b150f25b7ecf26b4e2eda34170b4be42a570e485,b150f25b7ecf26b4e2eda34170b4be42a570e485,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-underfolding.png,1eac6f17efd964b5c3d770194496b67b051aa51a,1eac6f17efd964b5c3d770194496b67b051aa51a,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/supp.png,2698a0e862fabed40fa1a49a3dc02064aead5e62,2698a0e862fabed40fa1a49a3dc02064aead5e62,identical
 D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/alt-2-mag-0.png,,9e07e34cb8668ea2c00498c3d0463d323464339a,deleted at source tip
 D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/alt-mag-0.png,,2bc049e94d391c7ca58f09266b5fba12a2109a97,deleted at source tip
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/base.png,c604be9ec147b9a745df2d0bb595f5ae5ba92022,9d4d824356b151aae31ae903f62eb6f08315d094,different

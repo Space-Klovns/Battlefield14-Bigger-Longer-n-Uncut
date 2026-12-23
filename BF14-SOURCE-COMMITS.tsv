@@ -9,17 +9,17 @@ ceb127ca2eac13ebe4fba81cc5c02148023ba08b	2026-12-05	G36C sprite improvement TDM 
 ba8d10995ebdbd40c4b40b27f838c047935ccec7	2026-12-04	Merge pull request #676 from PunishedJoe/bro	676	30 changed paths; current source paths: 0 identical, 2 different, 27 absent locally, 1 absent from source tip; semantic review needed
 be62fa97f8b6314da4af1739fbbd90e77795d31a	2026-12-04	locale		non-PR or unmatched commit; inspect changes
 6fa34daa00051ee5b294555609491975364c4b02	2026-12-04	Webbing rework Belt boxes no longer list their caliber in their name		non-PR or unmatched commit; inspect changes
-66d1d21ecde6d8b97ff9b657d06cf6ad0a867daa	2026-12-04	Merge pull request #675 from PunishedJoe/bro	675	24 changed paths; current source paths: 0 identical, 12 different, 12 absent locally, 0 absent from source tip; semantic review needed
+66d1d21ecde6d8b97ff9b657d06cf6ad0a867daa	2026-12-04	Merge pull request #675 from PunishedJoe/bro	675	24 changed paths; current source paths: 11 identical, 1 different, 12 absent locally, 0 absent from source tip; semantic review needed
 f1de041163435949a8b278140a394f78efc4ae8c	2026-12-04	RPK 2016 sprite update corn vest spawner		non-PR or unmatched commit; inspect changes
-0faa3b6885badea12e410e621ee7dd0572f2be5e	2026-12-04	Merge pull request #674 from PunishedJoe/bro	674	43 changed paths; current source paths: 0 identical, 6 different, 37 absent locally, 0 absent from source tip; semantic review needed
+0faa3b6885badea12e410e621ee7dd0572f2be5e	2026-12-04	Merge pull request #674 from PunishedJoe/bro	674	43 changed paths; current source paths: 15 identical, 6 different, 22 absent locally, 0 absent from source tip; semantic review needed
 e21ebf2e043ccf9c3b7bbbd26152f735f7bd35cf	2026-12-04	Saiga 9 FSB get packaged plates and mass scanners Inhands for modded AKS74u and FSB AK105		non-PR or unmatched commit; inspect changes
-2c1c362847e9a09fbd07bea37d9a9b78ed90c442	2026-12-03	Merge pull request #673 from PunishedJoe/bro	673	63 changed paths; current source paths: 0 identical, 40 different, 17 absent locally, 6 absent from source tip; semantic review needed
+2c1c362847e9a09fbd07bea37d9a9b78ed90c442	2026-12-03	Merge pull request #673 from PunishedJoe/bro	673	63 changed paths; current source paths: 40 identical, 2 different, 15 absent locally, 6 absent from source tip; semantic review needed
 542454e56a814953bf381b2d7da8f131e84881c5	2026-12-03	icons		non-PR or unmatched commit; inspect changes
 cdaf2d8c38665dfefaaf6d1186cf22017caa8b59	2026-12-03	AKS-74u FSB		non-PR or unmatched commit; inspect changes
 c19de5603bcf423c4436dbfa9ff23f857d3a2203	2026-12-03	AK sprite refactor Added AK105		non-PR or unmatched commit; inspect changes
-9867a15ce066a703850746a7a82c4a4fbf266cc9	2026-12-03	Merge pull request #672 from PunishedJoe/bro	672	47 changed paths; current source paths: 0 identical, 24 different, 19 absent locally, 4 absent from source tip; semantic review needed
+9867a15ce066a703850746a7a82c4a4fbf266cc9	2026-12-03	Merge pull request #672 from PunishedJoe/bro	672	47 changed paths; current source paths: 30 identical, 1 different, 12 absent locally, 4 absent from source tip; semantic review needed
 1e19123f6dfc571b92e4e348f89a593800ca71ce	2026-12-03	AK12 resprite again AK12SK > AK12K Adds AK15		non-PR or unmatched commit; inspect changes
-080af530a7c45e036d3cb6fba07189c6368ac18f	2026-12-03	Merge pull request #671 from PunishedJoe/bro	671	20 changed paths; current source paths: 0 identical, 1 different, 19 absent locally, 0 absent from source tip; semantic review needed
+080af530a7c45e036d3cb6fba07189c6368ac18f	2026-12-03	Merge pull request #671 from PunishedJoe/bro	671	20 changed paths; current source paths: 5 identical, 1 different, 14 absent locally, 0 absent from source tip; semantic review needed
 f75fe0787f9cad23769a3a6458eddfe3bc5ab462	2026-12-03	AK-12 prototype		non-PR or unmatched commit; inspect changes
 7f638cb244dc0860da1e9069f13f3805dab98d2d	2026-11-30	Merge pull request #670 from PunishedJoe/bro	670	15 changed paths; current source paths: 0 identical, 4 different, 11 absent locally, 0 absent from source tip; semantic review needed
 9dae7099a97c74ddaf6deb6992cee7d246257e14	2026-11-30	MANPADS on ODP Cassius		non-PR or unmatched commit; inspect changes
@@ -86,7 +86,7 @@ e20bf949d98c1ff328aa1dc6716742b2dd063ec6	2026-10-16	adds flare effect for illumi
 ce42b853c97de21590892c8f26814ea18f1397ea	2026-10-16	paraflare works btw		non-PR or unmatched commit; inspect changes
 49f40c58828e940370bf68a022f60f702130d249	2026-10-16	capital A		non-PR or unmatched commit; inspect changes
 67f6cb35e9f26e532ed6076702c1da9d2d0e75bc	2026-10-16	RGM-40 Kastet and extra VOG-25s		non-PR or unmatched commit; inspect changes
-f3b8eaae98ac90012289c5d885807eaec34aaeb7	2026-10-14	Merge pull request #632 from PunishedJoe/black-hand	632	59 changed paths; current source paths: 17 identical, 8 different, 23 absent locally, 11 absent from source tip; semantic review needed
+f3b8eaae98ac90012289c5d885807eaec34aaeb7	2026-10-14	Merge pull request #632 from PunishedJoe/black-hand	632	59 changed paths; current source paths: 21 identical, 4 different, 23 absent locally, 11 absent from source tip; semantic review needed
 5200e05c7c57e198041d2b601c0d1193fcf93bd1	2026-10-14	AKM and proper AKMS inhands Adds AKM rifle Improves inhands/worn for the AKMS Fixed the 1887 not being in the US lootpool		non-PR or unmatched commit; inspect changes
 b9ef90d45b7a15471a9a727bcb88a2ae396b63b9	2026-10-12	Merge branch 'PunishedJoe:main' into Watches		non-PR or unmatched commit; inspect changes
 5cfbff6004b7e11549da2c6c12933ada3496263b	2026-10-12	Merge pull request #631 from WillyBillyGilly/tdm-map-fix	631	54 changed paths; current source paths: 2 identical, 19 different, 33 absent locally, 0 absent from source tip; semantic review needed
@@ -126,7 +126,7 @@ ecf11227f6e811cd35c05b87a6898d564d4c4edf	2026-10-05	Adds FAL and adds TDM back		
 91b69516fdfcb001272c907b1743a8135dc526e3	2026-10-05	improves yml quality		non-PR or unmatched commit; inspect changes
 759413e6ac4f8eda451cf38f0d00856df870d053	2026-10-05	Merge branch 'black-hand' of https://github.com/PunishedJoe/Battlefield14 into black-hand		non-PR or unmatched commit; inspect changes
 50241d539667d9fe845350433c722be0b2b3eb21	2026-10-05	M4A1 ACOG inhands and M590 bayonet		non-PR or unmatched commit; inspect changes
-673232ac2fe8dd3828e768e581e19b2a73e8a4a5	2026-10-05	Merge pull request #608 from WillyBillyGilly/KOTH-and-new-map	608	227 changed paths; current source paths: 40 identical, 36 different, 149 absent locally, 2 absent from source tip; semantic review needed
+673232ac2fe8dd3828e768e581e19b2a73e8a4a5	2026-10-05	Merge pull request #608 from WillyBillyGilly/KOTH-and-new-map	608	227 changed paths; current source paths: 62 identical, 32 different, 131 absent locally, 2 absent from source tip; semantic review needed
 f6ec1bbcd5146984bc3149bbd7a3350d72fca0f7	2026-10-05	a bit less slowdown cause 20 was a bit much and less points needed for KOTH win		non-PR or unmatched commit; inspect changes
 56094721968e186cebe8bde6f114e3c4d93758de	2026-10-05	oopsie guns intead of mags		non-PR or unmatched commit; inspect changes
 83c6d8964ece00eefd6db6c46538c511de61f5ca	2026-10-05	oopsie epic leftover from ideaslop		non-PR or unmatched commit; inspect changes
@@ -175,9 +175,9 @@ dfc32d17d701ae094b47b256c3c86001a1baa540	2026-09-23	Merge pull request #590 from
 c0ef61b129cb49fc15f0983079f3a198e7aa8599	2026-09-23	2 less max swat on waco Selta/gru 90 no longer drop their flashlight if you equip an IFF item Flipknife buff from 21 damage to 28 Military flashlights fit on aux suit storage Fixed atmos on hijacked Slight mapping touchup on waco New balaclava icons Fixed weaponlights on the MP5/10 and SR-2 udav Jetskis should no longer spam the console with errors		non-PR or unmatched commit; inspect changes
 181a0e2555bdc337a635a5c78b6cccdfda0dfdeb	2026-09-23	"Revert ""Revert ""Rockettag №2"""""		non-PR or unmatched commit; inspect changes
 3ee2c8ac91fb0ea136b68b71250eb5e2fba7b273	2026-09-23	"Revert ""Rockettag №2"""		non-PR or unmatched commit; inspect changes
-f7df546eec635242272a9e3f3bb9040b2b7afc3e	2026-09-23	Merge pull request #582 from WillyBillyGilly/GOYFIDX	582	91 changed paths; current source paths: 43 identical, 14 different, 28 absent locally, 6 absent from source tip; semantic review needed
+f7df546eec635242272a9e3f3bb9040b2b7afc3e	2026-09-23	Merge pull request #582 from WillyBillyGilly/GOYFIDX	582	91 changed paths; current source paths: 44 identical, 13 different, 28 absent locally, 6 absent from source tip; semantic review needed
 993e1f5bb0979c929ed6d5b29d0f8815bef5ec2f	2026-09-22	internal 9mm box rename and TMP sprite update		non-PR or unmatched commit; inspect changes
-771d4ba66656a2f597fc0063670e9e56980fe7dd	2026-09-22	Merge pull request #584 from PunishedJoe/black-hand	584	54 changed paths; current source paths: 29 identical, 11 different, 12 absent locally, 2 absent from source tip; semantic review needed
+771d4ba66656a2f597fc0063670e9e56980fe7dd	2026-09-22	Merge pull request #584 from PunishedJoe/black-hand	584	54 changed paths; current source paths: 30 identical, 10 different, 12 absent locally, 2 absent from source tip; semantic review needed
 a871a00a308a08151534f99ce9314b458d5b94cd	2026-09-22	suppressed version		non-PR or unmatched commit; inspect changes
 1d398ac59289042fa9a132d4dd72e6fef60f2aa0	2026-09-22	New SV-98 inhands, MP9, smiley shirt New inhands/worn for the SV-98 Adds the MP9 and variants GRU/Delta 90 now have IFF loadouts Adds smiley face shirt		non-PR or unmatched commit; inspect changes
 541effdd9984a0825ece0a694ea135183d2ea921	2026-09-22	Merge pull request #583 from PunishedJoe/black-hand	583	34 changed paths; current source paths: 13 identical, 6 different, 11 absent locally, 4 absent from source tip; semantic review needed
@@ -191,9 +191,9 @@ cad93f8f6e9c92d07e6f2e69a39886a2f4bb80c4	2026-09-21	Purchasable G22A2 and open b
 82ec3f4099c1b522246c4a151f1149a49befcda8	2026-09-21	M32A1 MGL		non-PR or unmatched commit; inspect changes
 573bcd596d79a6739c82022359eb3930c769ee17	2026-09-21	Merge pull request #579 from PunishedJoe/black-hand	579	16 changed paths; current source paths: 0 identical, 2 different, 14 absent locally, 0 absent from source tip; semantic review needed
 058e8941abe4c51de1186de6f93bf57233277b16	2026-09-21	Ticket increase and map updates Increases conquest max tickets to 1500 Adds six M16A2 APM mines on red side for cedar creek TDM Fixes some power and light issues on death asteroid Moves the corn vest on shuddih town Adds two packed shotgun traps to shuddih town Improved extendable ladder's extended description		non-PR or unmatched commit; inspect changes
-f00d903ff8901dc3423c2d123dbf85c27ad435f2	2026-09-21	Merge pull request #578 from PunishedJoe/black-hand	578	26 changed paths; current source paths: 7 identical, 9 different, 10 absent locally, 0 absent from source tip; semantic review needed
+f00d903ff8901dc3423c2d123dbf85c27ad435f2	2026-09-21	Merge pull request #578 from PunishedJoe/black-hand	578	26 changed paths; current source paths: 9 identical, 7 different, 10 absent locally, 0 absent from source tip; semantic review needed
 f3d5cede86bbd317a12679a39833df59867820c4	2026-09-21	Adds AK-103 and rebalances Rebalances AKMs and automatic rifles		non-PR or unmatched commit; inspect changes
-c73cd514375a6283ed7bf323d5a4ad2101c64cff	2026-09-21	Merge pull request #577 from PunishedJoe/black-hand	577	69 changed paths; current source paths: 39 identical, 19 different, 8 absent locally, 3 absent from source tip; semantic review needed
+c73cd514375a6283ed7bf323d5a4ad2101c64cff	2026-09-21	Merge pull request #577 from PunishedJoe/black-hand	577	69 changed paths; current source paths: 42 identical, 16 different, 8 absent locally, 3 absent from source tip; semantic review needed
 4a497cbe44c4ae1e977d6d76ce0e5100910ad189	2026-09-21	AK magazine sprite update Adds RPK which is unobtainable The RGF war vendor now has a bunch of makarovs		non-PR or unmatched commit; inspect changes
 6f29e1a23860d79215c2359ff300115d415390a0	2026-09-20	Merge branch 'PunishedJoe:main' into Watches		non-PR or unmatched commit; inspect changes
 6ff16a9ecf90cef618414be8aea1a11ff65ce468	2026-09-20	Merge pull request #575 from ceftriaxon-iv/rockettag	575	20 changed paths; current source paths: 0 identical, 2 different, 18 absent locally, 0 absent from source tip; semantic review needed
@@ -229,7 +229,7 @@ bd8c933204d5e22758269ff3de4337368e583e0b	2026-09-17	Merge pull request #566 from
 b54a5864a59e5fcb625449d4acf57cf2a855a44e	2026-09-17	RPO-A shmel		non-PR or unmatched commit; inspect changes
 6d6a32c48e18210e0a5e47f501c7013e1e7659a7	2026-09-16	Merge pull request #564 from PunishedJoe/black-hand	564	28 changed paths; current source paths: 6 identical, 6 different, 14 absent locally, 2 absent from source tip; semantic review needed
 946769cff44460d69a05218cfd3d724493bc90c2	2026-09-16	Every marine a rifleman! USMC riflemen, medics, and SLs now start with M27s Suppressed rifles now have 15 tile max sound range		non-PR or unmatched commit; inspect changes
-6ad20b88168ddd90cb948862a5b2568e23ce1718	2026-09-16	Merge pull request #560 from WillyBillyGilly/Gassy	560	226 changed paths; current source paths: 103 identical, 31 different, 90 absent locally, 2 absent from source tip; semantic review needed
+6ad20b88168ddd90cb948862a5b2568e23ce1718	2026-09-16	Merge pull request #560 from WillyBillyGilly/Gassy	560	226 changed paths; current source paths: 104 identical, 31 different, 89 absent locally, 2 absent from source tip; semantic review needed
 3917c5b96e67335f525bcb11439020df10ef410c	2026-09-15	RWK in timed spawners		non-PR or unmatched commit; inspect changes
 6e6d64d32b2520b6dc118a320bd3f86dbb414f58	2026-09-15	AR15 sprite refactor		non-PR or unmatched commit; inspect changes
 05790da963ce5ac04f5697ce955a2b40ea35fcd6	2026-09-15	Adds lee enfield M38 DMR now available to USMC Increased amount of available M27 IARs in USMC war vendor to 5 from 3		non-PR or unmatched commit; inspect changes
@@ -322,7 +322,7 @@ c169f683677da486a55a83d01d98fd24bef2db79	2026-08-20	Redoes AKS-74u recoil Adds m
 c2a7feae2745fb1afd79efaccdf18acc6ca081bf	2026-08-18	improved TM62 and M16A2 mine sprites		non-PR or unmatched commit; inspect changes
 83e9066b8e442be5b2f158cbdc63ab1446b7c6d5	2026-08-18	Merge pull request #497 from PunishedJoe/black-hand	497	22 changed paths; current source paths: 0 identical, 1 different, 21 absent locally, 0 absent from source tip; semantic review needed
 74b95e89b60450f87ab1a13c6305aec4cdc89890	2026-08-18	skull balaclava ding dong ditch background carl gustav case tweak		non-PR or unmatched commit; inspect changes
-c4b99f30559b334b1528b56033af41f655a6c4cc	2026-08-17	Merge pull request #496 from PunishedJoe/black-hand	496	41 changed paths; current source paths: 0 identical, 5 different, 36 absent locally, 0 absent from source tip; semantic review needed
+c4b99f30559b334b1528b56033af41f655a6c4cc	2026-08-17	Merge pull request #496 from PunishedJoe/black-hand	496	41 changed paths; current source paths: 10 identical, 5 different, 26 absent locally, 0 absent from source tip; semantic review needed
 34ebafc20978b04fe69b6622ef74ac16f2f687ca	2026-08-17	Adds carl gustav PLTs can now buy spare shells for their launchers		non-PR or unmatched commit; inspect changes
 a4f3b3152665ae43bdc91e0ab367ebd84aec5854	2026-08-16	Merge pull request #495 from PunishedJoe/black-hand	495	11 changed paths; current source paths: 0 identical, 4 different, 7 absent locally, 0 absent from source tip; semantic review needed
 bd206c44241b03a803c04dc424ff34a03e01adc1	2026-08-16	exposion sprite changes nerfs m202 flash explosion		non-PR or unmatched commit; inspect changes
@@ -367,7 +367,7 @@ a6bb269ebc1856a9fcf386af5060c18c7b563ba4	2026-08-09	short fix		non-PR or unmatch
 cb7a6ad8d9d7fd267789492c770ad2e75747a663	2026-08-09	medic and scout		non-PR or unmatched commit; inspect changes
 6ecc05f4ec9982608f189f2ddba23260ba5620c9	2026-08-08	initial		non-PR or unmatched commit; inspect changes
 f11b1c124471a0a660306798e88e097b0eb2660d	2026-08-09	russian ground forces		non-PR or unmatched commit; inspect changes
-b85f67b36a8e51d8b0819d01ad5a4ace3077835d	2026-08-08	Merge pull request #454 from ivomink/cosmeticshit	454	426 changed paths; current source paths: 73 identical, 53 different, 261 absent locally, 39 absent from source tip; semantic review needed
+b85f67b36a8e51d8b0819d01ad5a4ace3077835d	2026-08-08	Merge pull request #454 from ivomink/cosmeticshit	454	426 changed paths; current source paths: 160 identical, 45 different, 182 absent locally, 39 absent from source tip; semantic review needed
 fe78eb823a7ec47534ff8a9029e11d99566fcda8	2026-08-08	Merge pull request #477 from PunishedJoe/black-hand	477	21 changed paths; current source paths: 0 identical, 1 different, 5 absent locally, 15 absent from source tip; semantic review needed
 578bbf36aa8f8d9c9865e153a563c7e7d1e525e7	2026-08-08	OMON PDA fixes Gives OMON a helmet Helmets are now normal size Fixed the wrong armour/softsuit being in the VDV war vendors		non-PR or unmatched commit; inspect changes
 d84266d044aa94b99274c57e15e86b2bcff8a436	2026-08-08	added jukebox entries		non-PR or unmatched commit; inspect changes
@@ -376,7 +376,7 @@ d84266d044aa94b99274c57e15e86b2bcff8a436	2026-08-08	added jukebox entries		non-P
 a6d2372f45293bfa44054a306a63584792b2a8a0	2026-08-07	goyim ass fix but it should work		non-PR or unmatched commit; inspect changes
 cd1a5735cede105c4ebb5ef02a96f8f1b5adf557	2026-08-07	fix2		non-PR or unmatched commit; inspect changes
 af931b6115554bfe00729192c905971ca412191e	2026-08-07	fix		non-PR or unmatched commit; inspect changes
-9810c4b6cd875181fdc9e26671dd5ec5a9c26d06	2026-08-08	Merge pull request #473 from PunishedJoe/black-hand	473	106 changed paths; current source paths: 18 identical, 13 different, 61 absent locally, 14 absent from source tip; semantic review needed
+9810c4b6cd875181fdc9e26671dd5ec5a9c26d06	2026-08-08	Merge pull request #473 from PunishedJoe/black-hand	473	106 changed paths; current source paths: 37 identical, 4 different, 51 absent locally, 14 absent from source tip; semantic review needed
 f97aef842c10d802e2bc561432493184f1fb1e6a	2026-08-08	RPK-74 and 74Ms RPK-74M crate available in VDV LT tablet Slight SMAW-D/RShG-2 rebalance		non-PR or unmatched commit; inspect changes
 3d3210b937db8ba44bfcf7f9908c680158eb0f24	2026-08-07	Merge pull request #472 from PunishedJoe/black-hand	472	53 changed paths; current source paths: 0 identical, 1 different, 50 absent locally, 2 absent from source tip; semantic review needed
 ce2db5aea0aef17251f294892239dcad48c9578e	2026-08-07	apply new belt shape 3 more tips		non-PR or unmatched commit; inspect changes
@@ -384,10 +384,10 @@ ce2db5aea0aef17251f294892239dcad48c9578e	2026-08-07	apply new belt shape 3 more 
 fd7412791b29a233bd756a055a8ac799ab266bc8	2026-08-06	ship repair kit		non-PR or unmatched commit; inspect changes
 bfc4f571fc0d9a8b39951cff473a4ed0cabc01e1	2026-08-06	Merge pull request #469 from PunishedJoe/black-hand	469	22 changed paths; current source paths: 0 identical, 1 different, 19 absent locally, 2 absent from source tip; semantic review needed
 deb51f56ac753733c604f5506fe51d337cb68ae6	2026-08-06	new faction double airlock sprite fixed police chief spawn on taurus		non-PR or unmatched commit; inspect changes
-4090fa7b11a1d9f43fd64fee8a505cf1ea50158c	2026-08-05	Merge pull request #468 from PunishedJoe/black-hand	468	91 changed paths; current source paths: 28 identical, 13 different, 47 absent locally, 3 absent from source tip; semantic review needed
+4090fa7b11a1d9f43fd64fee8a505cf1ea50158c	2026-08-05	Merge pull request #468 from PunishedJoe/black-hand	468	91 changed paths; current source paths: 58 identical, 14 different, 16 absent locally, 3 absent from source tip; semantic review needed
 5e256640b05e337bed67c88270c5f2960c90b9d4	2026-08-05	small update		non-PR or unmatched commit; inspect changes
 e4fa9f0be9d79855f7e6b806322ac854b352f2a0	2026-08-05	russia sprite update		non-PR or unmatched commit; inspect changes
-41716fc72e4a4def503a5e0960b15bde29f20c5b	2026-08-05	Merge pull request #467 from PunishedJoe/black-hand	467	82 changed paths; current source paths: 20 identical, 6 different, 50 absent locally, 6 absent from source tip; semantic review needed
+41716fc72e4a4def503a5e0960b15bde29f20c5b	2026-08-05	Merge pull request #467 from PunishedJoe/black-hand	467	82 changed paths; current source paths: 50 identical, 7 different, 19 absent locally, 6 absent from source tip; semantic review needed
 b37d1853143ecc5dc111bab47df0440b43904f13	2026-08-05	New USMC sprites		non-PR or unmatched commit; inspect changes
 0dbabbd49154619a00327c985830384b08fe8f10	2026-08-04	fix		non-PR or unmatched commit; inspect changes
 bf37de0e00046eed05cb7abecbfabd7006f109d5	2026-08-04	Merge pull request #464 from ceftriaxon-iv/bugfixes-shooting	464	11 changed paths; current source paths: 0 identical, 7 different, 4 absent locally, 0 absent from source tip; semantic review needed
@@ -396,7 +396,7 @@ b6599a43a9f8e08edbaa5531c197f62bb3b7221f	2026-08-04	Adds HECU and RKhB to factio
 1883263466b78da2c7559e6e344d359878b1e549	2026-08-04	u8iqywahjsnfolaeqdhbqgiuabrpoqawj		non-PR or unmatched commit; inspect changes
 76583420b91a5563ec396d750638684a674d6f54	2026-08-04	shooting between zov-levels		non-PR or unmatched commit; inspect changes
 93d1b63f78ae80706e5e50009339e0c23050671d	2026-08-04	Doubled the amount of mortar shells in crates Replaced 9x19mm ammo in supply boxes with 7.62x51/39 for NATO/PACT Loadout improvements for HECU and RKhB Gave PMK4 gas mask to VDV		non-PR or unmatched commit; inspect changes
-2dd5e119ecead0dee6c6bb679c3071623822ee17	2026-08-04	Merge pull request #456 from PunishedJoe/black-hand	456	43 changed paths; current source paths: 4 identical, 10 different, 14 absent locally, 15 absent from source tip; semantic review needed
+2dd5e119ecead0dee6c6bb679c3071623822ee17	2026-08-04	Merge pull request #456 from PunishedJoe/black-hand	456	43 changed paths; current source paths: 9 identical, 10 different, 9 absent locally, 15 absent from source tip; semantic review needed
 356eb4858a1d1f773fe5ebacfd447a71bcf7e522	2026-08-04	below map and z level physics on base structure		non-PR or unmatched commit; inspect changes
 3a228c803328c90249cfd49b7abf17065e0686e9	2026-08-03	also fixed yo sign vro		non-PR or unmatched commit; inspect changes
 0abe2d184fe29d9044d74bffbd79168819ecc397	2026-08-03	thing		non-PR or unmatched commit; inspect changes
@@ -420,7 +420,7 @@ d93b37c970bd63408ef7957893f2b45728ff8a69	2026-07-30	Sign expansion pack		non-PR 
 7f34c67d7d9098354a07c8a5598fa33742c8bc3e	2026-07-30	Small sign expansion pack		non-PR or unmatched commit; inspect changes
 fcd52e99dc55f2f6c0d86b58ffc161bb61224829	2026-07-30	Merge pull request #450 from PunishedJoe/black-hand	450	14 changed paths; current source paths: 0 identical, 0 different, 11 absent locally, 3 absent from source tip; semantic review needed
 5ed2ecc67fb3f8c66eb0c26ee0cad63eb4612a89	2026-07-30	Adds hardcore TDM, disables TDM Slight shuddih town update Updates TDM role gear		non-PR or unmatched commit; inspect changes
-d7f678e39c762d6310e1b5db2d2695360fa2c92c	2026-07-30	Merge pull request #449 from PunishedJoe/black-hand	449	15 changed paths; current source paths: 4 identical, 4 different, 7 absent locally, 0 absent from source tip; semantic review needed
+d7f678e39c762d6310e1b5db2d2695360fa2c92c	2026-07-30	Merge pull request #449 from PunishedJoe/black-hand	449	15 changed paths; current source paths: 8 identical, 4 different, 3 absent locally, 0 absent from source tip; semantic review needed
 1a6bd75567a60b3c851f0a3c2bf123e0638f3b01	2026-07-30	NO GMO		non-PR or unmatched commit; inspect changes
 6b652db671c309a34e94d813658d462c48ba1f4a	2026-07-29	update planet map pool		non-PR or unmatched commit; inspect changes
 06440dd844bc34a4f8e473e90e7218972da89311	2026-07-29	Shotgun traps are now more easily craftable Shotgun traps now properly tage BF14 shotgun shells Planet doors can now signal to things within 3 tiles of them (traps or grenades) Added browning Hi-Power pistol		non-PR or unmatched commit; inspect changes
@@ -448,7 +448,7 @@ ca752715ed13510543c04d1be66557e20b38e299	2026-07-26	Added XM8 AND M38 DMR Revert
 cc2ba4d0ad4b78e86ac57436debe739823546cdf	2026-07-24	fixes and shit		non-PR or unmatched commit; inspect changes
 245db638a18b9a6a816ee49148b138cc4936d6ad	2026-07-24	better		non-PR or unmatched commit; inspect changes
 89c0ec47886be06d45db73cb3ca88557bcb2c538	2026-07-24	better implementation		non-PR or unmatched commit; inspect changes
-91cee271a9848b88256d7f88d100d00176ad811c	2026-07-24	Merge pull request #430 from PunishedJoe/black-hand	430	17 changed paths; current source paths: 0 identical, 6 different, 6 absent locally, 5 absent from source tip; semantic review needed
+91cee271a9848b88256d7f88d100d00176ad811c	2026-07-24	Merge pull request #430 from PunishedJoe/black-hand	430	17 changed paths; current source paths: 1 identical, 6 different, 5 absent locally, 5 absent from source tip; semantic review needed
 d4bc6c7d44c1dcea858fb702f4f490f8e073b695	2026-07-24	PZF3 can now be stored on aux suit Adds SBCA (shit brigadors care about) Resaves weapon cases to have the BF14 prefix		non-PR or unmatched commit; inspect changes
 24bad0853bfbca0591b6535eb3b3c71a60dbdb04	2026-07-24	Update mortars.yml		non-PR or unmatched commit; inspect changes
 d27acf703efdb2fe45db43d64c3a291d649f7b58	2026-07-24	Merge pull request #427 from WillyBillyGilly/map	427	54 changed paths; current source paths: 3 identical, 5 different, 39 absent locally, 7 absent from source tip; semantic review needed
@@ -526,7 +526,7 @@ beddf278d5b643df5799097134fec580f5b0260c	2026-07-13	Change prototypes to Eyes be
 356a2194ce3012088ce533035c56a72e49512071	2026-07-13	nvg prototypes		non-PR or unmatched commit; inspect changes
 d3f51e8ec306dac70c4943baf956fa4422e8e436	2026-07-13	Merge pull request #378 from PunishedJoe/black-hand	378	20 changed paths; current source paths: 0 identical, 0 different, 19 absent locally, 1 absent from source tip; semantic review needed
 b3f457043ea40fc887e31bb3de989961f8e8be30	2026-07-13	Russian civilian and Russian EMT jobs Cleaned up some loadouts Added buttpacks to medium universal loot		non-PR or unmatched commit; inspect changes
-7a0ccb3608f9cb52cdc23306c659d7d25d644471	2026-07-13	Merge pull request #377 from KAZNITOV81/mortar-refactor	377	63 changed paths; current source paths: 12 identical, 16 different, 20 absent locally, 15 absent from source tip; semantic review needed
+7a0ccb3608f9cb52cdc23306c659d7d25d644471	2026-07-13	Merge pull request #377 from KAZNITOV81/mortar-refactor	377	63 changed paths; current source paths: 14 identical, 14 different, 20 absent locally, 15 absent from source tip; semantic review needed
 337861cab94ad20607d6167ce3b15f65e4b343e4	2026-07-13	port WWDP NVGs		non-PR or unmatched commit; inspect changes
 fcc0440dd7bcf6f210185c5dca4ebe5ee09cbb56	2026-07-13	Merge branch 'black-hand' of https://github.com/PunishedJoe/Battlefield14 into black-hand		non-PR or unmatched commit; inspect changes
 93006dc450891f90d8a2e129c0aaf554867e7ea6	2026-07-13	Adds more country job icons and a dependancy		non-PR or unmatched commit; inspect changes
@@ -545,7 +545,7 @@ a6c271e2dddbb37be85c002ce48b7b8e10a7f22f	2026-07-12	Create BengalskDev.yml		non-
 2108327d1584d179dab0f9130ff26791edc2e11e	2026-07-11	thermite charge		non-PR or unmatched commit; inspect changes
 ca09a85b9faa1a1ede025056e7f6330927f0d0bf	2026-07-11	minor stuff		non-PR or unmatched commit; inspect changes
 2a4653e4857879cb62c28aded973a5f7718a56c6	2026-07-11	Split 40mm grenades into 40x46 for infantry and 40x53 for ship weapons Rebalanced 40x46mm HEDP for breaking walls/structures, replaced one HE box in the M320 crate with HEDP Removed two volnas from the BMD-5A Coloured the IFF on IFV vessels Resaved M14 sound effects as mono Kevlar insert crates are now 1 req		non-PR or unmatched commit; inspect changes
-5a91f975c25c8df0f1de57db6cae0a1ca96c2a79	2026-07-11	Merge pull request #367 from WillyBillyGilly/adds-TTT	367	204 changed paths; current source paths: 74 identical, 70 different, 50 absent locally, 10 absent from source tip; semantic review needed
+5a91f975c25c8df0f1de57db6cae0a1ca96c2a79	2026-07-11	Merge pull request #367 from WillyBillyGilly/adds-TTT	367	204 changed paths; current source paths: 118 identical, 30 different, 46 absent locally, 10 absent from source tip; semantic review needed
 cfcf93a8caa25384254bb1a474e9bc7d6aa7812a	2026-07-11	speed nerf		non-PR or unmatched commit; inspect changes
 739e39af4f80e1aa7e7278bb5db6fc0e8af44ee5	2026-07-11	initial		non-PR or unmatched commit; inspect changes
 0a3d090e7cd800930d261481c3db173adad07b74	2026-07-10	Adds 5.56 stripper clip ammo pack Fixes AK12SK Updates bengalsk		non-PR or unmatched commit; inspect changes
@@ -640,10 +640,10 @@ fb9c0077e14de58b7c902df10691192a8805a8fe	2026-06-23	Consistency slop Added fent 
 e46721a228a1a4d8dd316f3606f3f39d94810747	2026-06-21	tap E on anglo		non-PR or unmatched commit; inspect changes
 1d5ddb0694c31a0839382a9ec5720bf820e1eb10	2026-06-21	Merge branch 'black-hand' of https://github.com/PunishedJoe/Battlefield14 into black-hand		non-PR or unmatched commit; inspect changes
 64e43f8f9b47328b5ca8bb3474031a4ef2de3f99	2026-06-21	better map item sprites for taurus and springfield		non-PR or unmatched commit; inspect changes
-c3492832f072601f7c2cd1d519fc928b71648308	2026-06-21	Merge pull request #315 from PunishedJoe/black-hand	315	41 changed paths; current source paths: 6 identical, 11 different, 23 absent locally, 1 absent from source tip; semantic review needed
+c3492832f072601f7c2cd1d519fc928b71648308	2026-06-21	Merge pull request #315 from PunishedJoe/black-hand	315	41 changed paths; current source paths: 9 identical, 10 different, 21 absent locally, 1 absent from source tip; semantic review needed
 de125b1c05cf337b3ae0894f00602a92f163e783	2026-06-21	Added limb treatment kit, in the medic's supply bag		non-PR or unmatched commit; inspect changes
 08e1b6b318b84c137359de0374e6001e535bac9e	2026-06-21	Capture points now have warp points on them 12 and 4 gauge exchanged some pierce for slash damage, to bypass plates slightly Capped syrettes now have labels on them		non-PR or unmatched commit; inspect changes
-0cdc694492a68413d7a4ead6e925f24c5e0c38f0	2026-06-21	Merge pull request #314 from PunishedJoe/black-hand	314	49 changed paths; current source paths: 6 identical, 7 different, 36 absent locally, 0 absent from source tip; semantic review needed
+0cdc694492a68413d7a4ead6e925f24c5e0c38f0	2026-06-21	Merge pull request #314 from PunishedJoe/black-hand	314	49 changed paths; current source paths: 7 identical, 6 different, 36 absent locally, 0 absent from source tip; semantic review needed
 8c27dda13cda0723602ef98b2f0842c52936b499	2026-06-21	Ported mortar rework Ported artillery detection (unused as of now)		non-PR or unmatched commit; inspect changes
 a4f6876b1c9fb3a799c5189638f84484ddfa2ebc	2026-06-19	oppsie forgot a compass thingy		non-PR or unmatched commit; inspect changes
 584169f741d53e06352736f82e9668a0939a4e9c	2026-06-19	typo fix 3		non-PR or unmatched commit; inspect changes
@@ -668,7 +668,7 @@ cdcf4b4d4edb1466ec7f7babd2ee1f132a48103a	2026-06-16	added to carriers		non-PR or
 4dd0eaa19522723923207b6959c69aa68edebbc2	2026-06-16	spawners, can spawn on carriers, and loadout that doesnt work for nophono reason		non-PR or unmatched commit; inspect changes
 6348169719727a84fcd696ecb846ada32751e416	2026-06-16	I couldn't resist		non-PR or unmatched commit; inspect changes
 7c674a3f72adb62b0183a780089c536508fa2382	2026-06-16	platoon commanders fanta grenade less time for sidearm upgrades		non-PR or unmatched commit; inspect changes
-f2960c24c582173707b9b9360e8691f3d42144dc	2026-06-16	Merge pull request #306 from PunishedJoe/black-hand	306	162 changed paths; current source paths: 93 identical, 35 different, 28 absent locally, 6 absent from source tip; semantic review needed
+f2960c24c582173707b9b9360e8691f3d42144dc	2026-06-16	Merge pull request #306 from PunishedJoe/black-hand	306	162 changed paths; current source paths: 110 identical, 29 different, 17 absent locally, 6 absent from source tip; semantic review needed
 c1d9b6115af09f446c0bc4ee862f61e82ac792b7	2026-06-16	More syrettes and syrette boxes and such Added syrette and pill boxes to the basic war vendors in a personal medicine section		non-PR or unmatched commit; inspect changes
 724292fa8b691ac697013fff602cde5e5adb17e1	2026-06-15	comments		non-PR or unmatched commit; inspect changes
 3834c112efd8cb7c62b81747422947b060c79053	2026-06-15	Merge branch 'PunishedJoe:main' into the-customing		non-PR or unmatched commit; inspect changes
@@ -722,7 +722,7 @@ ed3c96239c5f6c7fe143ff43ff552216b96427ea	2026-06-12	2 new deathmatch maps		non-P
 07339c3553c7d7b46fd922d6f9438cb76a234261	2026-06-10	more stuff		non-PR or unmatched commit; inspect changes
 0940fbda206fc13271387ede6025e3cae3ff7ba1	2026-06-10	Merge branch 'black-hand' of https://github.com/PunishedJoe/Battlefield14 into black-hand		non-PR or unmatched commit; inspect changes
 f93479abd31e017b08f6f0b41c97e894e78bf961	2026-06-10	G36 rifle		non-PR or unmatched commit; inspect changes
-984527c3db8b6acd1c53775585ddda90488a9591	2026-06-10	Merge pull request #289 from WillyBillyGilly/Gun-shloooopp	289	335 changed paths; current source paths: 202 identical, 57 different, 50 absent locally, 26 absent from source tip; semantic review needed
+984527c3db8b6acd1c53775585ddda90488a9591	2026-06-10	Merge pull request #289 from WillyBillyGilly/Gun-shloooopp	289	335 changed paths; current source paths: 217 identical, 58 different, 34 absent locally, 26 absent from source tip; semantic review needed
 868b15333b06d11c32c0a8f9f135d0283191fd52	2026-06-10	Fixes jukebox RPG-30 can now kill/crit on direct hit as intended Added sprites for the G36K and G36C		non-PR or unmatched commit; inspect changes
 1ec88ae37021be16e075df0641a927147919d623	2026-06-09	quickfix		non-PR or unmatched commit; inspect changes
 0da39087291b4755bfa5f59598681efeec42eda1	2026-06-09	forgot this		non-PR or unmatched commit; inspect changes
@@ -755,14 +755,14 @@ db7a4a07650457d246b8b48b10c86f7c67adf9fb	2026-06-04	initial		non-PR or unmatched
 64cac04eafec27bc7769d5735a88b73e7391b8e1	2026-06-04	Igla fix i hope		non-PR or unmatched commit; inspect changes
 aee7118a0095d6ccf3e774104330928723d9e163	2026-06-03	Merge pull request #277 from PunishedJoe/black-hand	277	24 changed paths; current source paths: 0 identical, 2 different, 22 absent locally, 0 absent from source tip; semantic review needed
 55f4e8cf3bf84d47d0d97cba3bf6ff9387fb1b67	2026-06-03	adds some new jukebox tracks		non-PR or unmatched commit; inspect changes
-69c6e4269d77311811bc00e1cd0a31cee67ed215	2026-06-03	Merge pull request #276 from PunishedJoe/black-hand	276	344 changed paths; current source paths: 31 identical, 4 different, 16 absent locally, 293 absent from source tip; semantic review needed
+69c6e4269d77311811bc00e1cd0a31cee67ed215	2026-06-03	Merge pull request #276 from PunishedJoe/black-hand	276	344 changed paths; current source paths: 32 identical, 4 different, 15 absent locally, 293 absent from source tip; semantic review needed
 f667b6087fee1dd47ed4df032758749a7f52f85f	2026-06-03	Debloats some sprites and improves AR15 inhands		non-PR or unmatched commit; inspect changes
 451e4e2e5c1d7e8eb6ce751e2acd845b64af5fe9	2026-06-02	Merge pull request #274 from PunishedJoe/black-hand	274	35 changed paths; current source paths: 0 identical, 3 different, 22 absent locally, 10 absent from source tip; semantic review needed
 843c7e321dcb420d077eb4bbede5d884b9f900dc	2026-06-02	Barricade refactor		non-PR or unmatched commit; inspect changes
-d24ca73ced518fb0185d46aaf93c22dfccd68528	2026-06-02	Merge pull request #273 from PunishedJoe/black-hand	273	29 changed paths; current source paths: 0 identical, 2 different, 27 absent locally, 0 absent from source tip; semantic review needed
+d24ca73ced518fb0185d46aaf93c22dfccd68528	2026-06-02	Merge pull request #273 from PunishedJoe/black-hand	273	29 changed paths; current source paths: 6 identical, 2 different, 21 absent locally, 0 absent from source tip; semantic review needed
 45dec9704eb8a6fe64535ebc84bc949784126ce9	2026-06-02	small fix and in loadouts		non-PR or unmatched commit; inspect changes
 a96b5e201d98ff526f5a68eed2fadd97cc688476	2026-06-02	some moew props		non-PR or unmatched commit; inspect changes
-b6ae260f5f105bb443a62156d91f9afa90c9e3bd	2026-06-02	Merge pull request #272 from PunishedJoe/black-hand	272	61 changed paths; current source paths: 1 identical, 8 different, 51 absent locally, 1 absent from source tip; semantic review needed
+b6ae260f5f105bb443a62156d91f9afa90c9e3bd	2026-06-02	Merge pull request #272 from PunishedJoe/black-hand	272	61 changed paths; current source paths: 21 identical, 8 different, 31 absent locally, 1 absent from source tip; semantic review needed
 07c6d2e51c307013be42a8900a55a1ec4dc1b536	2026-06-02	Adds springfield map based in kentucky Adds some new props Frosted directional windows now block LOS again Groundwar Florida > Groundwar USA Fixed M777A2 description Added another rifleman slot to NG and VDV on taurus Upgraded the blister pack of dylovene in the poison kit to a pill box Fixed US civilian spawning in the wrong place (hopefully)		non-PR or unmatched commit; inspect changes
 e4787c771933e33c05607d5684aa8b33b98f4e3e	2026-06-01	Merge pull request #271 from PunishedJoe/black-hand	271	21 changed paths; current source paths: 0 identical, 4 different, 17 absent locally, 0 absent from source tip; semantic review needed
 786ad5a6a55f3a7ee4d84394d3dc531e01503978	2026-06-01	entrenching tool QOL changed mortar explosion type TM-62 QOL placable flag QOL		non-PR or unmatched commit; inspect changes
@@ -1021,11 +1021,11 @@ e78b161c16f41f2cfd66808ece9d32355f9fcfd2	2026-03-12	Merge pull request #109 from
 48117b946cf3015692bc36ef4affc00c7b03eb0b	2026-03-11	lets hope this fixes it		non-PR or unmatched commit; inspect changes
 1770fad0a5d612fdffd1cc7e872e12595f4115f5	2026-03-11	"Revert ""Revert ""Shippedthebed"""""		non-PR or unmatched commit; inspect changes
 60e8d8c342fa56d1745e64f45f7d69fb88a8c075	2026-03-11	"Revert ""Shippedthebed"""		non-PR or unmatched commit; inspect changes
-63da58dd417994146420295b7c4c260f93fc0674	2026-03-11	Merge pull request #110 from nabegator220/shippedthebed	110	303 changed paths; current source paths: 23 identical, 60 different, 205 absent locally, 15 absent from source tip; semantic review needed
+63da58dd417994146420295b7c4c260f93fc0674	2026-03-11	Merge pull request #110 from nabegator220/shippedthebed	110	303 changed paths; current source paths: 23 identical, 61 different, 204 absent locally, 15 absent from source tip; semantic review needed
 3aed9e25c2b9fb998c769c11af3ff29c6a8f2343	2026-03-11	fix 2 i think		non-PR or unmatched commit; inspect changes
 bd73b94edb4db94c0f13fc1773ef9c1b69ed4b91	2026-03-11	fixed muted issue		non-PR or unmatched commit; inspect changes
 44fd1da78f6f0ee6a6aad0373a0d558afe15af13	2026-03-11	updates dexalin, adds spas-12, cheapens barbed wire		non-PR or unmatched commit; inspect changes
-792cc86671ce8f22be9d7f6fab3654f7e93a655d	2026-03-11	Merge pull request #108 from nabegator220/obama	108	299 changed paths; current source paths: 23 identical, 58 different, 203 absent locally, 15 absent from source tip; semantic review needed
+792cc86671ce8f22be9d7f6fab3654f7e93a655d	2026-03-11	Merge pull request #108 from nabegator220/obama	108	299 changed paths; current source paths: 23 identical, 59 different, 202 absent locally, 15 absent from source tip; semantic review needed
 11b3de3c4ad65c06c6eaba0a76eeeeb08ee91ddb	2026-03-10	fixed obunga		non-PR or unmatched commit; inspect changes
 11e7011a9aaa94f34663bc6b75814372bcf19584	2026-03-09	RPG-26, RShG-2, limbs and organs in uplink, barb wire damage no more structural on basic explosions, grenades no longer chain explode		non-PR or unmatched commit; inspect changes
 b1f7f7f0e05b78d6d59a1244df645906279ee7cc	2026-03-09	tries to do rules		non-PR or unmatched commit; inspect changes
@@ -1049,8 +1049,8 @@ e69b46da1cdbd3954e6c139417fb4f67dc32f477	2026-02-26	Update ThroughWallProjectile
 5b1b1d5b9759270a5e53944726b21e3de8b08c59	2026-02-26	follow up charge stuff		non-PR or unmatched commit; inspect changes
 c6ef2a7d2f79569a84a2f34afd1a02cfeaa7acf2	2026-02-25	newline		non-PR or unmatched commit; inspect changes
 2c8867bc3d86afa4425d587fff7f49a9081b06f0	2026-02-25	round end sounds, bofors sounds, new jukebox track		non-PR or unmatched commit; inspect changes
-495754166495f7737dcc155cca5b827186535bc1	2026-02-25	Merge pull request #87 from MLGTASTICa/bounty-code-fuze	87	680 changed paths; current source paths: 19 identical, 172 different, 475 absent locally, 14 absent from source tip; semantic review needed
-a25afe7252aa06769e2e6daccd17663b4e22a6dc	2026-02-25	Merge pull request #90 from MLGTASTICa/bounty-code-shield	90	74 changed paths; current source paths: 5 identical, 20 different, 38 absent locally, 11 absent from source tip; semantic review needed
+495754166495f7737dcc155cca5b827186535bc1	2026-02-25	Merge pull request #87 from MLGTASTICa/bounty-code-fuze	87	680 changed paths; current source paths: 19 identical, 173 different, 474 absent locally, 14 absent from source tip; semantic review needed
+a25afe7252aa06769e2e6daccd17663b4e22a6dc	2026-02-25	Merge pull request #90 from MLGTASTICa/bounty-code-shield	90	74 changed paths; current source paths: 5 identical, 21 different, 37 absent locally, 11 absent from source tip; semantic review needed
 c2e60c101ed44c34dade8cd6b1600f71f6181571	2026-02-25	enslowening		non-PR or unmatched commit; inspect changes
 6b88400c4d906d8926cabcd6ff67714ab604b246	2026-02-25	fixes ammo box tags, fixes special forces languages, fixes M4A1-S recoil, buffs FUBAR		non-PR or unmatched commit; inspect changes
 12a1d42d710da965f9cbbb0b92026ec46ec17d4c	2026-02-23	shipweapon projectile edits		non-PR or unmatched commit; inspect changes
@@ -1124,7 +1124,7 @@ bc268944fd050fb37ddd85c00939f662eb782583	2026-02-09	new emotes		non-PR or unmatc
 d5458059c2f9eec3cb31f297021eb6ad731d11ee	2026-02-09	jukebox update and increased metabolism		non-PR or unmatched commit; inspect changes
 a808f4a0780469cb50981fb0ea9e4be631c181eb	2026-02-09	Merge pull request #65 from PunishedJoe/oyyy	65	47 changed paths; current source paths: 8 identical, 10 different, 27 absent locally, 2 absent from source tip; semantic review needed
 bf1bfd66c0fd83bfe8bb749f6e58909d85737abc	2026-02-09	a bunch of random stuff		non-PR or unmatched commit; inspect changes
-13da6d9416279f246dc4403c931babf3ef0dc7d4	2026-02-09	Merge pull request #59 from Ilya246/battlefield-sonar	59	437 changed paths; current source paths: 59 identical, 104 different, 251 absent locally, 23 absent from source tip; semantic review needed
+13da6d9416279f246dc4403c931babf3ef0dc7d4	2026-02-09	Merge pull request #59 from Ilya246/battlefield-sonar	59	437 changed paths; current source paths: 62 identical, 104 different, 248 absent locally, 23 absent from source tip; semantic review needed
 c3fd3d57ed4d30c865ade03d04e137b68845ff7c	2026-02-08	no captain mask		non-PR or unmatched commit; inspect changes
 93bb1806408919e761ad9c77357c9eecbedf057a	2026-02-08	IFF box and ship role loadouts		non-PR or unmatched commit; inspect changes
 25f21b15b04cefd354db0c5f61bf23b08fbfa272	2026-02-08	Gas mask for russia, new sprites for combat gloves and jackboots, MRE update with rock or something, modernises MARSOC, removes voidsuit helmet flash protection, loaded M320's, war vendor inventory changes		non-PR or unmatched commit; inspect changes
@@ -1140,7 +1140,7 @@ df768d69ec5b6e3fd16e1c19add03277001b8222	2026-02-08	Merge remote-tracking branch
 b0487eb9a588372231cd5274e417b1961f4ae2fa	2026-02-07	"Revert ""Merge branch 'main' of https://github.com/PunishedJoe/Battlefield14"""		non-PR or unmatched commit; inspect changes
 2eda800c1a357f42c1fcef6284e5fa8976a709ab	2026-02-07	Merge branch 'main' of https://github.com/PunishedJoe/Battlefield14		non-PR or unmatched commit; inspect changes
 138b88eb61d6032d64e3e5eca9e7aec3599f9aa9	2026-02-07	Poi capture		non-PR or unmatched commit; inspect changes
-1b3e7a0e6f550e2d790b496b5c32fed9e5139075	2026-02-07	Merge pull request #61 from PunishedJoe/oyyy	61	72 changed paths; current source paths: 2 identical, 16 different, 51 absent locally, 3 absent from source tip; semantic review needed
+1b3e7a0e6f550e2d790b496b5c32fed9e5139075	2026-02-07	Merge pull request #61 from PunishedJoe/oyyy	61	72 changed paths; current source paths: 2 identical, 17 different, 50 absent locally, 3 absent from source tip; semantic review needed
 5595ab9024bfd799c51c284770e99c0409ee3c4a	2026-02-07	fixed ammo boxes and added military flashlights		non-PR or unmatched commit; inspect changes
 06c66c56e3c89667e38285555373d5b9c069589f	2026-02-07	Rifleman		non-PR or unmatched commit; inspect changes
 ef22c81dc47a111db6a3f029e467dad3d6057455	2026-02-07	HECU		non-PR or unmatched commit; inspect changes
@@ -1148,7 +1148,7 @@ cc212e7c66c9b279fab819b7ce67c66c76580a60	2026-02-06	Merge pull request #60 from 
 9cb5527e2d31b421375abf181b4e39219574441b	2026-02-06	obama update		non-PR or unmatched commit; inspect changes
 97e41e050a09ccda77bb8fd692c8317f644ac9aa	2026-02-06	western private security		non-PR or unmatched commit; inspect changes
 9e1bbf5d5de18f9ec4f9498e1ae19b748b8dba94	2026-02-05	make slightly better, add cloak respect bool		non-PR or unmatched commit; inspect changes
-1b086d6cdb6418b93b9a13431339169ff146ab29	2026-02-05	Merge pull request #53 from Ilya246/battlefield-sonar	53	95 changed paths; current source paths: 15 identical, 32 different, 39 absent locally, 9 absent from source tip; semantic review needed
+1b086d6cdb6418b93b9a13431339169ff146ab29	2026-02-05	Merge pull request #53 from Ilya246/battlefield-sonar	53	95 changed paths; current source paths: 15 identical, 31 different, 40 absent locally, 9 absent from source tip; semantic review needed
 87f33f262bed30244847d66e10a5b85715eeb540	2026-02-05	translator implants		non-PR or unmatched commit; inspect changes
 4d7ed3e2c89a00680708fbec411ef7616b8c478a	2026-02-05	tracking implanters and some other stuff		non-PR or unmatched commit; inspect changes
 44e6846c477a0706bf7a0ec69207771612412cf4	2026-02-04	sound, graphic		non-PR or unmatched commit; inspect changes
@@ -1194,7 +1194,7 @@ cd43010c490f16fc358475b311ec13f405951572	2026-01-15	nerf GSh-30-1		non-PR or unm
 1b6263c1e09f8d26a4a241d4ca6ff84ad0811a40	2026-01-14	67		non-PR or unmatched commit; inspect changes
 b9c51723b2b8867e41713e63b013a95ba3495197	2026-01-14	adds fighters, fighter weapons, updates USS barack obama		non-PR or unmatched commit; inspect changes
 adc96a3e1b59841e85b68ab108e7a427193a28dd	2026-01-13	job organisation, new crewman jobs, launcher and shipgun balance, removed a poopy trait, fixed an error, fixed faction walls		non-PR or unmatched commit; inspect changes
-0342455ba12ac4c4601f0481133d56b85aaf8c9a	2026-01-13	Merge pull request #20 from PunishedJoe/heat-Adjustment-part-2	20	180 changed paths; current source paths: 56 identical, 35 different, 78 absent locally, 11 absent from source tip; semantic review needed
+0342455ba12ac4c4601f0481133d56b85aaf8c9a	2026-01-13	Merge pull request #20 from PunishedJoe/heat-Adjustment-part-2	20	180 changed paths; current source paths: 56 identical, 36 different, 77 absent locally, 11 absent from source tip; semantic review needed
 48d896a0523252010696b12ee6cf211b3a170c22	2026-01-12	language stuff trait stuff company stuff new lobby song fixes rad suit sprite combat eva kits in uplink		non-PR or unmatched commit; inspect changes
 2d1c47b6dd8b0f7cf8faa0ab7225831a4b6d8688	2026-01-09	KSK in PACT uplink and MP-APERS buff		non-PR or unmatched commit; inspect changes
 11aee2ceae93874517993f50ed81f0705e56783b	2026-01-09	armour plates now take structural damage		non-PR or unmatched commit; inspect changes
