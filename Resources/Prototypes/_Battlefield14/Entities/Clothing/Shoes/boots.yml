@@ -1,0 +1,12 @@
+- type: entity
+  parent: ClothingShoesMilitaryBase
+  id: BF14ClothingShoesBootsCombat
+  name: combat boots
+  description: Robust combat boots for combat scenarios or combat situations. All combat, all the time.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Shoes/Boots/combat.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Shoes/Boots/combat.rsi
+  - type: ClothingSlowOnDamageModifier
+    modifier: 0.75
