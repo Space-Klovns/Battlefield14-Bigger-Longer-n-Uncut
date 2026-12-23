@@ -60,6 +60,8 @@ Source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (PR #661) is cited by t
 - [x] Restore dependencies and merge Klovnstation master and current local origin master.
 - [x] Combined DebugOpt solution build completed with zero errors and 3,693 warnings; assess the existing warning and NuGet advisory baseline separately.
 - [x] Content.Tests: 463 passed, one skipped.
-- [ ] Rerun integration tests against the newly combined tree. Earlier successful shards exercised the previous tree and cannot validate the new BF14 content.
+- [ ] Finish the CI integration shards against the newly combined tree. The 74 targeted merge tests, 7,307 prototype/construction tests and 596 map tests passed; the remaining shards have not yet been verified. Earlier successful shards exercised the previous tree and cannot validate the new BF14 content.
 - [ ] Run the required Release build and the prototype save, map, game-mode and affected gun/inventory tests. The previous extraction run was interrupted; its chronometer assertion fix passed in isolation and failed when the production map guard was deliberately removed.
 - [ ] Review all changed submodule pointers and validate availability of pinned public and private modules.
+
+Direct comparison of source #671 with the newly ported AK-12 prototype confirms the same three-round burst, 10.8 burst fire rate, 0.3 burst cooldown and sprite, with local BF14-prefixed parent and magazine IDs. Test attachment behavior and inherited gun mechanics before marking the PR fully equivalent.
