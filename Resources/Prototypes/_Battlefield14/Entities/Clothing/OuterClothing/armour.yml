@@ -1,0 +1,351 @@
+- type: entity
+  parent: [ClothingOuterArmorBase, BF14ClothingArmorPlateMedium]
+  id: BF14ClothingOuterArmorPlateCarrierBlack
+  name: black plate carrier
+  description: A standard issue armor vest for cannon fodder.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/blackcarrier.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/blackcarrier.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.8
+        Slash: 0.8
+        Piercing: 0.50
+        Heat: 0.8
+        Caustic: 0.85
+  - type: ExplosionResistance
+    damageCoefficient: 0.75
+  - type: StaminaResistance
+    coefficient: 0.8
+  - type: ClothingSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.85
+  - type: HeldSpeedModifier
+#  - type: FootstepModifier
+#    footstepSoundCollection:
+#      collection: BF_Footsteps_Boots
+#      params:
+#        variation: 0.07
+
+- type: entity
+  parent: BF14ClothingOuterArmorPlateCarrierBlack
+  id: BF14ClothingOuterArmorPlateCarrierTan
+  name: tan plate carrier
+  description: A standard issue armor vest for cannon fodder.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/tancarrier.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/tancarrier.rsi
+
+- type: entity
+  parent: BF14ClothingOuterArmorPlateCarrierTan
+  id: BF14ClothingOuterArmorPlateCarrierIOTV
+  name: IOTV plate carrier
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/iotv.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/iotv.rsi
+
+- type: entity
+  parent: BF14ClothingOuterArmorPlateCarrierIOTV
+  id: BF14ClothingOuterArmorPlateCarrierIOTVExtended
+  name: IOTV extended plate carrier
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/iotvextended.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/iotvextended.rsi
+
+- type: entity
+  parent: BF14ClothingOuterArmorPlateCarrierBlack
+  id: BF14ClothingOuterArmorPlateCarrierMOBAST
+  name: MOBAST armour vest
+  description: A standard issue armor vest for cannon fodder.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/mobastvest.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/mobastvest.rsi
+
+- type: entity
+  parent: BF14ClothingOuterArmorPlateCarrierBlack
+  id: BF14ClothingOuterArmorPlateCarrier6B45
+  name: 6B45 plate carrier
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/6b45.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/6b45.rsi
+
+- type: entity
+  parent: BF14ClothingOuterArmorPlateCarrier6B45
+  id: BF14ClothingOuterArmorPlateCarrier6B45Heavy
+  name: 6B45 plate carrier (shoulder pads)
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/6b45heavy.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/6b45heavy.rsi
+
+- type: entity
+  parent: ClothingOuterArmorBase
+  id: BF14ClothingOuterArmorCivilian
+  name: civilian ballistic vest
+  description: A civilian vest, basicaly useless as it cannot take plates. But hey atleast its light.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/civcarrier.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/civcarrier.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.9
+        Slash: 0.85
+        Piercing: 0.70
+        Heat: 0.9
+        Caustic: 0.9
+  - type: ExplosionResistance
+    damageCoefficient: 0.85
+  - type: StaminaResistance
+    coefficient: 0.9
+  - type: ClothingSpeedModifier
+    walkModifier: 0.95
+    sprintModifier: 0.95
+  - type: HeldSpeedModifier
+
+- type: entity
+  parent: BF14ClothingOuterArmorCivilian
+  id: BF14ClothingOuterArmorKevlarVest
+  name: kevlar vest
+  description: An early bulletproof vest, basicaly useless nowadays as it cannot take plates. But hey atleast its light.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/kevlar.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/kevlar.rsi
+
+- type: entity
+  parent: ClothingOuterArmorBase
+  id: BF14ClothingOuterArmorPlateCarrierHeavy
+  name: heavy ballistic vest
+  description: A standard issue armor vest for "mission essential" personell, cannot take plates.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/heavycarrier.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/heavycarrier.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.35
+        Heat: 0.7
+        Caustic: 0.8
+  - type: ExplosionResistance
+    damageCoefficient: 0.65
+  - type: StaminaResistance
+    coefficient: 0.55
+  - type: ClothingSpeedModifier
+    walkModifier: 0.8
+    sprintModifier: 0.8
+  - type: HeldSpeedModifier
+#  - type: FootstepModifier
+#    footstepSoundCollection:
+#      collection: HeavyVest
+#      params:
+#        volume: -7
+
+- type: entity
+  parent: BF14ClothingOuterArmorPlateCarrierHeavy
+  id: BF14ClothingOuterArmorPlateCarrierHeavyTrack
+  name: heavy ballistic vest
+  description: A standard issue armor vest for "mission essential" personell, cannot take plates. This one has painted on white stripes and a large middle finger on the chest.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/trackheavycarrier.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/trackheavycarrier.rsi
+
+- type: entity
+  parent: [ClothingOuterArmorBase, BF14ClothingArmorPlate]
+  id: BF14ClothingOuterArmorBasicPlateCarrierEmpty
+  name: basic plate carrier
+  description: A slick and lightweight plate carrier with minimal protection. Popular with airsoft players and larpers.
+  suffix: Empty
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/basiccarrier.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/basiccarrier.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.9
+        Slash: 0.85
+        Piercing: 0.8
+        Heat: 0.9
+        Caustic: 0.9
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+  - type: StaminaResistance
+    coefficient: 0.9
+  - type: ClothingSpeedModifier
+    walkModifier: 0.95
+    sprintModifier: 0.85
+  - type: HeldSpeedModifier
+#  - type: FootstepModifier
+#    footstepSoundCollection:
+#      collection: BF_Footsteps_Boots
+#      params:
+#        variation: 0.07
+
+- type: entity
+  parent: [BF14ClothingOuterArmorBasicPlateCarrierEmpty, BF14ClothingArmorPlateLight]
+  id: BF14ClothingOuterArmorBasicPlateCarrierKevlar
+  suffix: Kevlar insert
+
+- type: entity
+  parent: [ClothingOuterArmorBase, BF14ClothingArmorPlate]
+  id: BF14ClothingOuterArmorWebVestSecEmpty
+  name: police web vest
+  description: A standard issue plate carrier for police and security officers across the globe and beyond.
+  suffix: Empty
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/webvestsec.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/webvestsec.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.6
+        Heat: 0.85
+        Caustic: 0.9
+  - type: ExplosionResistance
+    damageCoefficient: 0.75
+  - type: ClothingSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.85
+  - type: HeldSpeedModifier
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: BF_Footsteps_Boots
+      params:
+        variation: 0.07
+
+- type: entity
+  parent: [BF14ClothingOuterArmorWebVestSecEmpty, BF14ClothingArmorPlateLight]
+  id: BF14ClothingOuterArmorWebVestSec
+  suffix: Kevlar insert
+
+- type: entity
+  parent: BF14ClothingOuterArmorWebVestSecEmpty
+  id: BF14ClothingOuterArmorSurplusVestEmpty
+  name: surplus plate carrier
+  description: A old surplus plate carrier, its origin is unknown.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/surplusvest.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/surplusvest.rsi
+  suffix: Empty
+
+- type: entity
+  parent: [BF14ClothingOuterArmorSurplusVestEmpty, BF14ClothingArmorPlateLight]
+  id: BF14ClothingOuterArmorSurplusVestKevlar
+  suffix: Kevlar insert
+
+- type: entity
+  parent: BF14ClothingOuterArmorPlateCarrierBlack
+  id: BF14ClothingOuterArmorSurplusVestUNEmpty
+  name: UN plate carrier
+  description: A outdated plate carrier given out to UN troopers.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/unvest.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/unvest.rsi
+  suffix: Empty
+
+- type: entity
+  parent: [BF14ClothingOuterArmorSurplusVestUNEmpty, BF14ClothingArmorPlateMedium]
+  id: BF14ClothingOuterArmorSurplusVestUNKevlar
+  suffix: Ceramic plate
+
+- type: entity
+  parent: [ClothingOuterArmorBasic, BF14ClothingArmorPlateLight]
+  id: BF14ClothingOuterArmorPlateCarrierBlackEgg
+  name: egg-carton plate carrier
+  description: A standard issue plate carrier with the plates removed and replaced with an egg carton, some foam, and a kevlar insert. Utter garbage against bullets but will absorb some blunt impact.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/blackcarrier.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/blackcarrier.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.9
+        Heat: 0.85
+        Caustic: 0.9
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+#  - type: FootstepModifier
+#    footstepSoundCollection:
+#      collection: BF_Footsteps_Boots
+#      params:
+#        variation: 0.07
+
+- type: entity
+  parent: [ClothingOuterArmorBase]
+  id: BF14ClothingOuterArmorRU6B2Vest
+  name: 6B2 ballistic vest
+  description: A very old vest used in the Soviet-Afghan war, calling it a "ballistic" vest is a overstatement as it can only stop shrapnel.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/ru6b2vest.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/ru6b2vest.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.9
+        Slash: 0.9
+        Piercing: 0.80
+        Heat: 0.9
+        Caustic: 0.9
+  - type: ExplosionResistance
+    damageCoefficient: 0.85
+  - type: StaminaResistance
+    coefficient: 0.85
+  - type: ClothingSpeedModifier
+    walkModifier: 0.95
+    sprintModifier: 0.95
+  - type: HeldSpeedModifier
+#  - type: FootstepModifier
+#    footstepSoundCollection:
+#      collection: BF_Footsteps_Boots
+#      params:
+#        variation: 0.07
+
+- type: entity
+  parent: [BF14ClothingOuterArmorCivilian , ClothingOuterStorageBase]
+  id: BF14ClothingOuterArmorRU6B5Vest
+  name: "6b5 'Uley' ballistic vest"
+  description: An early soviet ballistic vest, with some inbuilt pouches for magazines or whatnot.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/6b5.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/6b5.rsi

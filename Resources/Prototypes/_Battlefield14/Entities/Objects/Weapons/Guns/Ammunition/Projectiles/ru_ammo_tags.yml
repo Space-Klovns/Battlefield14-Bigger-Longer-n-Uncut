@@ -1,0 +1,94 @@
+# 12.7mm Kord-N
+- type: Tag
+  id: BF14Magazine127x108Kord
+
+- type: Tag
+  id: BF14Cartridge127x108
+
+# "Volna-N" 23x152 Autocannon
+- type: Tag
+  id: BF14Magazine23x152VolnaN
+
+- type: Tag
+  id: BF14Magazine23x152APT
+
+- type: Tag
+  id: BF14Magazine23x152Frag
+
+- type: Tag
+  id: BF14Cartridge23x152HE
+
+- type: Tag
+  id: BF14Cartridge23x152APT
+
+- type: Tag
+  id: BF14Cartridge23x152Frag
+
+# A-300 "Grom-N" 30x165 Autocannon
+- type: Tag
+  id: BF14Magazine30x165GromN
+
+- type: Tag
+  id: BF14Cartridge30x165APDS
+
+- type: Tag
+  id: BF14Cartridge30x165APT
+
+- type: Tag
+  id: BF14Cartridge30x165Frag
+
+- type: Tag
+  id: BF14Cartridge30x165HEI
+
+- type: Tag
+  id: BF14Magazine30x165APT
+
+- type: Tag
+  id: BF14Magazine30x165Frag
+
+# S-570 "Burevestnik-N" 57x347 Heavy Cannon
+- type: Tag
+  id: BF14Magazine57x347BurevestnikN
+
+- type: Tag
+  id: BF14Cartridge57x347BurevestnikN
+
+# V-830 "Vasilek-N" 83mm Mortar
+- type: Tag
+  id: BF14Magazine83mmVasilekN
+
+- type: Tag
+  id: BF14Cartridge83mmMortar
+
+- type: Tag
+  id: BF14Cartridge83mmMortarHEFrag
+
+- type: Tag
+  id: BF14Cartridge83mmMortarIncendiary
+
+- type: Tag
+  id: BF14Cartridge83mmMortarSteelCore
+
+- type: Tag
+  id: BF14Cartridge83mmMortarSmoke
+
+- type: Tag
+  id: BF14Cartridge83mmMortarCSGas
+
+- type: Tag
+  id: BF14Cartridge83mmMortarSarin
+
+# K-1250 "Molot-N" 125x408 Heavy Cannon
+- type: Tag
+  id: BF14Magazine125x408MolotN
+
+- type: Tag
+  id: BF14Cartridge125x408
+
+- type: Tag
+  id: BF14Cartridge125x408APFSDS
+
+# Kornet-N Guided Missile System Launcher
+
+- type: Tag
+  id: BF14KornetNCartridge

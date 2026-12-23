@@ -1,3 +1,5 @@
+#region Base
+
 - type: entity
   name: AK-74
   parent: BaseWeaponRifle
@@ -19,7 +21,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-ak74
-      - state: ironsight-ak74
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -99,7 +100,6 @@
       - state: grip-ak74black
       - state: handguard-ak74black
       - state: barrel-ak74
-      - state: ironsight-ak74
       - state: mag-ak74black-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -149,7 +149,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-akm
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -250,196 +249,7 @@
       sprite: _Battlefield14/Interface/MousePointer/optics.rsi
       state: 1p87
 
-- type: entity
-  name: AK-12SK
-  parent: BF14BaseWeaponRifleRUAK12
-  id: BF14WeaponRifleRUAK12SK
-  description: "A shorter version of the AK-12 rifle, with a slightly shorter barrel than the AK-12K (no S) and lacking the suppressor package. Takes AK-74 pattern magazines."
-  components:
-  - type: Item
-    size: Large
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi
-  - type: Icon
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
-    state: icon-ak12
-  - type: Sprite
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
-    layers:
-      - state: base
-        map: ["enum.GunVisualLayers.Base"]
-      - state: stock-ak12k
-      - state: handguard-ak12
-      - state: foregrip-polymer
-      - state: barrel-aks74u
-      - state: collimator-1p87
-      - state: mag-ak12-0
-        map: ["enum.GunVisualLayers.Mag"]
-  - type: Clothing
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi
-  - type: Gun
-    projectileSpeed: 40 # Shorter barrel
-    availableModes:
-    - SemiAuto
-    - FullAuto
-
-- type: entity
-  parent: BF14WeaponRifleRUAK12SK
-  id: BF14WeaponRifleRUAK12SKTracerGreen
-  suffix: Tracer, Green
-  components:
-  - type: ItemSlots
-    slots:
-      gun_magazine:
-        name: Magazine
-        startingItem: BF14MagazineRifleAK12TracerGreen
-        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
-        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
-        priority: 2
-        whitelist:
-          tags:
-            - BF14MagazineRifleAK74
-        whitelistFailPopup: gun-magazine-whitelist-fail
-      gun_chamber:
-        name: Chamber
-        startingItem: BF14CartridgeRifle545x39TracerGreen
-        priority: 1
-        whitelist:
-          tags:
-            - BF14CartridgeRifle545x39
-
-- type: entity
-  name: AK-74 FSB MOD.
-  parent: BF14BaseWeaponRifleRUAK74
-  id: BF14WeaponRifleRUAK74FSB
-  description: "An AK-74 with aftermarket parts geared towards the needs of the FSB. Takes AK-74 pattern magazines."
-  components:
-  - type: Item
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK74MOD.rsi
-  - type: Icon
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
-    state: icon-cag
-  - type: Sprite
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
-    layers:
-      - state: base
-        map: ["enum.GunVisualLayers.Base"]
-      - state: stock-cag
-      - state: grip-cag
-      - state: handguard-cag
-      - state: barrel-cag
-      - state: scope-lpvo-cag
-      - state: supp
-        offset: 0.18, 0
-      - state: mag-cag-0
-        map: ["enum.GunVisualLayers.Mag"]
-  - type: Clothing
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK74MOD.rsi
-  - type: Gun
-    angleIncrease: 3
-    soundGunshot:
-      collection: BF14AK545GunshotsSUPP
-      params:
-        volume: -10
-        variation: 0.125
-        maxDistance: 15 # BF14-BLU: was Mono's range
-  - type: ItemSlots
-    slots:
-      gun_magazine:
-        name: Magazine
-        startingItem: BF14MagazineRifleRPK74
-        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
-        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
-        priority: 2
-        whitelist:
-          tags:
-            - BF14MagazineRifleAK74
-        whitelistFailPopup: gun-magazine-whitelist-fail
-      gun_chamber:
-        name: Chamber
-        startingItem: BF14CartridgeRifle545x39
-        priority: 1
-        whitelist:
-          tags:
-            - BF14CartridgeRifle545x39
-  - type: MagazineVisuals
-    magState: mag-cag
-  - type: CursorOffsetRequiresWield
-  - type: EyeCursorOffset
-    maxOffset: 5
-    pvsIncrease: 0.35
-  - type: KsWieldedCrosshair
-    crosshair:
-      sprite: _Battlefield14/Interface/MousePointer/optics.rsi
-      state: acog
-
-- type: entity
-  name: draco
-  parent: BF14BaseWeaponRifleRUAKM
-  id: BF14WeaponRifleRUAKMUDraco
-  description: "A chopped down AK47, unwieldy and impractical, with a reputation for being used by gang members. Takes AKM pattern magazines."
-  components:
-  - type: Item
-    size: Large
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/draco.rsi
-  - type: Icon
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/draco.rsi
-    state: icon
-  - type: Sprite
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/draco.rsi
-    layers:
-      - state: base
-        map: ["enum.GunVisualLayers.Base"]
-      - state: mag-0
-        map: ["enum.GunVisualLayers.Mag"]
-  - type: GunWieldBonus
-    minAngle: -2
-    maxAngle: -17
-  - type: Gun
-    minAngle: 6
-    maxAngle: 35
-    angleIncrease: 3.5
-    angleDecay: 16
-  - type: Clothing
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/draco.rsi
-  - type: MagazineVisuals
-    magState: mag
-
-- type: entity
-  name: AN-94
-  parent: BF14BaseWeaponRifleRUAK74M
-  id: BF14WeaponRifleRUAN94
-  description: "An exceptionally rare, expensive, and complicated weapon designed to replace the AK-74, ended up in limited use with special forces. Famous for its hyperburst feature. GRAU designation 6P33. Takes AK-74 pattern magazines."
-  components:
-  - type: Item
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
-  - type: Icon
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
-    state: icon
-  - type: Sprite
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
-    layers:
-      - state: base
-        map: ["enum.GunVisualLayers.Base"]
-      - state: mag-0
-        map: ["enum.GunVisualLayers.Mag"]
-  - type: Clothing
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
-  - type: Gun
-    availableModes:
-    - FullAuto
-    - Burst
-    selectedMode: FullAuto
-    fireRate: 10 # 600 RPM
-    projectileSpeed: 45
-    shotsPerBurst: 2
-    burstFireRate: 30
-    burstCooldown: 0.2
-  - type: MagazineVisuals
-    magState: mag
-    steps: 1
-    zeroVisible: true
-
-# BF14-BLU: ported from Battlefield14
+#region AK-74
 
 - type: entity
   name: AK-74
@@ -458,7 +268,6 @@
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.781 , 0.09
-      - state: ironsight-ak74
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: ItemSlots
@@ -514,6 +323,8 @@
           tags:
           - BF14Bayonet6h4
 
+#region AK-74M
+
 - type: entity
   name: AK-74M
   parent: BF14BaseWeaponRifleRUAK74M
@@ -531,7 +342,6 @@
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.781 , 0.09
-      - state: ironsight-ak74
       - state: mag-ak74black-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: ItemSlots
@@ -587,6 +397,8 @@
           tags:
           - BF14Bayonet6h4
 
+#region AK-74M UUK
+
 - type: entity
   name: AK-74M UUK
   parent: BF14WeaponRifleRUAK74M
@@ -598,20 +410,22 @@
     layers:
       - state: base
         map: ["enum.GunVisualLayers.Base"]
-      - state: stock-UUK
-      - state: grip-UUK
-      - state: handguard-UUK
+      - state: stock-ak12
+      - state: grip-ak74black
+      - state: handguard-ak12
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.781 , 0.09
-      - state: collimator-1p87black
-      - state: foregrip-polymerblack
+      - state: collimator-1p87
+      - state: foregrip-polymer
       - state: mag-ak74black-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: KsWieldedCrosshair
     crosshair:
       sprite: _Battlefield14/Interface/MousePointer/optics.rsi
       state: 1p87
+
+#region AKS-74
 
 - type: entity
   name: AKS-74
@@ -632,7 +446,6 @@
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.6875 , 0.065
-      - state: ironsight-ak74
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: ItemSlots
@@ -705,6 +518,8 @@
           tags:
           - BF14TourniquetEsmarch
 
+#region AKS-74u
+
 - type: entity
   name: AKS-74u
   parent: BF14WeaponRifleRUAKS74
@@ -727,7 +542,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-aks74u
-      - state: ironsight-aks74u
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -790,6 +604,8 @@
           tags:
           - BF14TourniquetEsmarch
 
+#region AKS-74UB
+
 - type: entity
   name: AKS-74UB
   parent: BF14WeaponRifleRUAKS74U
@@ -806,7 +622,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-aks74u
-      - state: ironsight-aks74u
       - state: supp
         offset: -0.03, 0
       - state: mag-ak74-0
@@ -817,9 +632,11 @@
     soundGunshot:
       collection: BF14AK545GunshotsSUPP
       params:
-        volume: -8
+        volume: -6.5
         variation: 0.125
-        maxDistance: 15 # BF14-BLU: was Mono's range
+        maxDistance: 15
+
+#region AK-12
 
 - type: entity
   name: AK-12
@@ -830,10 +647,10 @@
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     layers:
-      - state: base
+      - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12
-      - state: grip-ak12
+      - state: grip-ak74black
       - state: handguard-ak12
       - state: barrel-ak12
       - map: ["barrelAttachment"]
@@ -903,17 +720,19 @@
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     layers:
-      - state: base
+      - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12
-      - state: grip-ak12
+      - state: grip-ak74black
       - state: handguard-ak12
       - state: barrel-ak12
       - map: ["barrelAttachment"]
         offset: 0.6875 , 0.09
       - state: collimator-1p87
+        offset: 0.03125 , 0 # 1,0
       - state: foregrip-polymer
       - state: magnifier
+        offset: -0.03125 , 0 # -1,0
       - state: mag-ak12-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: ItemSlots
@@ -947,6 +766,268 @@
     maxOffset: 5
     pvsIncrease: 0.35
 
+#region AK-12K
+
+- type: entity
+  name: AK-12K
+  parent: BF14BaseWeaponRifleRUAK12
+  id: BF14WeaponRifleRUAK12K
+  description: A compact version of the AK-12 rifle, effectively an AKS-74u in AK-12 pattern. Ordered for airborne units.
+  components:
+  - type: Item
+    size: Large
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    state: icon-ak12
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base-ak12
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-ak12malt
+      - state: grip-ak74black
+      - state: handguard-ak12
+      - state: foregrip-cag
+      - state: barrel-ak12k
+      - state: collimator-1p87
+      - state: mag-ak12-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi
+  - type: Gun
+    projectileSpeed: 40 # Shorter barrel
+    availableModes:
+    - SemiAuto
+    - FullAuto
+
+- type: entity
+  parent: BF14WeaponRifleRUAK12K
+  id: BF14WeaponRifleRUAK12KTracerGreen
+  suffix: Tracer, Green
+  components:
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineRifleAK12TracerGreen
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - BF14MagazineRifleAK74
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgeRifle545x39TracerGreen
+        priority: 1
+        whitelist:
+          tags:
+            - BF14CartridgeRifle545x39
+
+#region AK-105
+
+- type: entity
+  name: AK-105
+  parent: BF14BaseWeaponRifleRUAK74M
+  id: BF14WeaponRifleRUAK105
+  description: The 5.45 carbine part of the AK-100 series.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK74M.rsi
+    size: Large
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    state: icon-ak74m
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-ak74black
+      - state: grip-ak74black
+      - state: barrel-ak100carbine
+      - state: handguard-ak74black
+      - state: mag-ak74black-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK74M.rsi
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineRifleAK74Black
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - BF14MagazineRifleAK74
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgeRifle545x39
+        priority: 1
+        whitelist:
+          tags:
+            - BF14CartridgeRifle545x39
+  - type: MagazineVisuals
+    magState: mag-ak74black
+  - type: Gun
+    projectileSpeed: 40
+
+#region AK-74 FSB
+
+- type: entity
+  name: AK-74 FSB MOD.
+  parent: BF14BaseWeaponRifleRUAK74
+  id: BF14WeaponRifleRUAK74FSB
+  description: "An AK-74 with aftermarket parts geared towards the needs of the FSB. Takes AK-74 pattern magazines."
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK74M.rsi # temp
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    state: icon-cag
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-ak12
+      - state: grip-ak74black
+      - state: barrel-ak74
+      - state: handguard-cag
+      - state: foregrip-polymeralt
+        offset: 0.03125 , 0 # 1,0
+      - state: scope-lpvo-cag
+      - state: supp
+        offset: 0.18, 0
+      - state: mag-cag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK74M.rsi # temp
+  - type: Gun
+    angleIncrease: 3
+    soundGunshot:
+      collection: BF14AK545GunshotsSUPP
+      params:
+        volume: -6.5
+        variation: 0.125
+        maxDistance: 15
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineRifleAK74CasketBlack
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - BF14MagazineRifleAK74
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgeRifle545x39
+        priority: 1
+        whitelist:
+          tags:
+            - BF14CartridgeRifle545x39
+  - type: MagazineVisuals
+    magState: mag-cag
+  - type: CursorOffsetRequiresWield
+  - type: EyeCursorOffset
+    maxOffset: 5
+    pvsIncrease: 0.35
+  - type: KsWieldedCrosshair
+    crosshair:
+      sprite: _Battlefield14/Interface/MousePointer/optics.rsi
+      state: acog
+
+#region AK-105 FSB
+
+- type: entity
+  name: AK-105 FSB.
+  parent: BF14WeaponRifleRUAK105
+  id: BF14WeaponRifleRUAK105FSB
+  description: An AK-105 with aftermarket parts geared towards the needs of the FSB.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi
+    size: Large
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    state: icon-cag
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-ak12
+      - state: grip-ak74black
+      - state: barrel-ak100carbine
+      - state: handguard-cag
+      - state: foregrip-cag
+        offset: 0.03125 , 0 # 1,0
+      - state: collimator-1p87
+      - state: mag-cag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineRifleAK74CasketBlack
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - BF14MagazineRifleAK74
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgeRifle545x39
+        priority: 1
+        whitelist:
+          tags:
+            - BF14CartridgeRifle545x39
+  - type: MagazineVisuals
+    magState: mag-cag
+
+#region AKS-74u MOD
+
+- type: entity
+  name: AKS-74u MOD.
+  parent: BF14WeaponRifleRUAKS74UB
+  id: BF14WeaponRifleRUAKS74UMOD
+  description: "An old AKS-74u 'modernised' with a PBS-4 suppressor, modern handguard and foregrip."
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-folding
+      - map: ["stockAttachment"]
+      - state: grip-ak74
+      - state: handguard-ak12
+      - state: foregrip-cag
+      - state: barrel-aks74u
+      - state: supp
+        offset: -0.03, 0
+      - state: mag-ak74-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi
+
+#region AKM
+
 - type: entity
   name: AKM
   parent: BF14BaseWeaponRifleRUAKM
@@ -969,7 +1050,6 @@
       - state: barrel-akm
       - map: ["barrelAttachment"]
         offset: 0.718, 0.09
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1053,11 +1133,12 @@
       - state: barrel-akm
       - map: ["barrelAttachment"]
         offset: 0.718, 0.09
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKMS.rsi
+
+#region MPi-KM
 
 - type: entity
   name: MPi-KM
@@ -1081,7 +1162,6 @@
       - state: barrel-akm
       - map: ["barrelAttachment"]
         offset: 0.718, 0.09
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1109,11 +1189,12 @@
       - state: barrel-akm
       - map: ["barrelAttachment"]
         offset: 0.718, 0.09
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/MPiKMS.rsi
+
+#region AK-103
 
 - type: entity
   name: AK-103
@@ -1137,7 +1218,6 @@
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.78, 0.09
-      - state: ironsight-ak74
       - state: mag-ak103-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1199,6 +1279,8 @@
           tags:
           - BF14Bayonet6h3
 
+#region AK-203
+
 - type: entity
   name: AK-203
   parent: BF14BaseWeaponRifleRUAKM
@@ -1221,8 +1303,6 @@
       - state: barrel-ak203
       - map: ["barrelAttachment"]
         offset: 0.75, 0.1
-      - state: ironsight-ak74
-        offset: -0.18, 0
       - state: mag-ak203-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1283,6 +1363,54 @@
         whitelist:
           tags:
           - BF14Bayonet6h3
+
+#region VPO-136
+
+- type: entity
+  name: VPO-136
+  parent: BF14WeaponRifleRUAKM
+  id: BF14WeaponRifleRUVPO136
+  description: "A de-militarized AKM made for the civilian market. Takes AKM pattern magazines. Takes 6h3 pattern bayonets."
+  components:
+  - type: Gun
+    availableModes:
+    - SemiAuto
+    selectedMode: SemiAuto
+    fireRate: 5
+
+#region draco
+
+- type: entity
+  name: draco
+  parent: BF14BaseWeaponRifleRUAKM
+  id: BF14WeaponRifleRUAKMUDraco
+  description: "A chopped down AK47, unwieldy and impractical, with a reputation for being used by gang members. Takes AKM pattern magazines."
+  components:
+  - type: Item
+    size: Large
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/draco.rsi
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/draco.rsi
+    state: icon
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/draco.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: GunWieldBonus
+    minAngle: -2
+    maxAngle: -17
+  - type: Gun
+    minAngle: 6
+    maxAngle: 35
+    angleIncrease: 3.5
+    angleDecay: 16
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/draco.rsi
+  - type: MagazineVisuals
+    magState: mag
 
 - type: entity
   name: golden draco
@@ -1362,14 +1490,138 @@
           tags:
           - BF14Bayonet6h3
 
+#region AN-94
+
 - type: entity
-  name: VPO-136
-  parent: BF14WeaponRifleRUAKM
-  id: BF14WeaponRifleRUVPO136
-  description: "A de-militarized AKM made for the civilian market. Takes AKM pattern magazines. Takes 6h3 pattern bayonets."
+  name: AN-94
+  parent: BF14BaseWeaponRifleRUAK74M
+  id: BF14WeaponRifleRUAN94
+  description: "An exceptionally rare, expensive, and complicated weapon designed to replace the AK-74, ended up in limited use with special forces. Famous for its hyperburst feature. GRAU designation 6P33. Takes AK-74 pattern magazines."
   components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
+    state: icon
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
   - type: Gun
     availableModes:
+    - FullAuto
+    - Burst
+    selectedMode: FullAuto
+    fireRate: 10 # 600 RPM
+    projectileSpeed: 45
+    shotsPerBurst: 2
+    burstFireRate: 30
+    burstCooldown: 0.2
+  - type: MagazineVisuals
+    magState: mag
+    steps: 1
+    zeroVisible: true
+
+#region AK-12 prototype
+
+- type: entity
+  name: AK-12 prototype
+  parent: BF14BaseWeaponRifleRUAK74
+  id: BF14WeaponRifleRUAK12Prototype
+  description: The prototype for the AK-12, which deviates noticably from the typical AK platform with an ambidexterous thumb fire selector and forward ambidexterous charging handle.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi
+    state: icon
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - map: ["barrelAttachment"]
+        sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+        offset: 0.6875 , 0.031 # 22 , -1
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
+  - type: MagazineVisuals
+    magState: mag
+    steps: 1
+    zeroVisible: true
+  - type: Gun
+    availableModes:
+    - FullAuto
+    - Burst
     - SemiAuto
-    selectedMode: SemiAuto
-    fireRate: 5
+    selectedMode: FullAuto
+    shotsPerBurst: 3
+    burstFireRate: 10.8
+    burstCooldown: 0.3
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineRifleAK74Black
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - BF14MagazineRifleAK74
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgeRifle545x39
+        priority: 1
+        whitelist:
+          tags:
+            - BF14CartridgeRifle545x39
+      attachment_barrel:
+        name: Barrel attachment
+        whitelist:
+          tags:
+            - BF14Bayonet6h4
+#  - type: ExtendDescription
+#    descriptionList:
+#      - description: Takes AK-74 pattern magazines.
+#        color: "#4f94ad"
+#        requireDetailRange: true
+#      - description: Takes 6h4 pattern bayonets.
+#        color: "#4f94ad"
+#        requireDetailRange: true
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+      gun_chamber: !type:ContainerSlot
+      attachment_barrel: !type:ContainerSlot
+  - type: ESAttachableGun
+    slots:
+    - name: barrel attachment
+      containerId: attachment_barrel
+      whitelist:
+        tags:
+        - BF14Bayonet6h4
+  - type: ActivatableUI
+    key: enum.ESAttachableGunUiKey.Key
+    verbOnly: true
+    verbText: es-gun-attachments-verb-text
+  - type: UserInterface
+    interfaces:
+      enum.ESAttachableGunUiKey.Key:
+        type: ESGunAttachmentBui
+  - type: ESItemMapper
+    mappings:
+      barrelAttachment:
+      - containerId: attachment_barrel
+        state: bayonet-6h4
+        whitelist:
+          tags:
+          - BF14Bayonet6h4

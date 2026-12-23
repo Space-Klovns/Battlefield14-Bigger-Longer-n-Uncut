@@ -1,0 +1,60 @@
+- type: entity
+  abstract: true
+  id: BF14ClothingArmorPlate
+  components:
+  - type: ArmorPlateHolder
+  - type: Storage
+#    insertDoAfterDelay: 2.5
+    maxItemSize: Normal
+    grid:
+    - 0,0,1,1
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        showEnts: False
+        occludes: True
+        ents: []
+      toggleable-clothing: !type:Container
+        showEnts: False
+        occludes: True
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+
+- type: entity
+  abstract: true
+  parent: BF14ClothingArmorPlate
+  id: BF14ClothingArmorPlateLight
+  components:
+  - type: StorageFill
+    contents:
+    - id: ArmorPlateLight
+
+- type: entity
+  abstract: true
+  parent: BF14ClothingArmorPlate
+  id: BF14ClothingArmorPlateMedium
+  components:
+  - type: StorageFill
+    contents:
+    - id: ArmorPlateMedium
+
+#- type: entity
+#  abstract: true
+#  parent: BF14ClothingArmorPlate
+#  id: BF14ClothingArmorPlateTactical
+#  components:
+#  - type: StorageFill
+#    contents:
+#    - id: ArmorPlateTactical
+#
+#- type: entity
+#  abstract: true
+#  parent: BF14ClothingArmorPlate
+#  id: BF14ClothingArmorPlatePlastitanium
+#  components:
+#  - type: StorageFill
+#    contents:
+#    - id: ArmorPlatePlastitanium

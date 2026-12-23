@@ -9,9 +9,8 @@
       types:
         Piercing: 20
         Structural: 5
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.3
+      percentilePenetration:
         Piercing: 0.3
-        Structural: 0.3
 
 - type: entity
   id: BF14BulletPDWBF57x28
@@ -24,9 +23,8 @@
       types:
         Piercing: 20
         Structural: 5
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.3
+      percentilePenetration:
         Piercing: 0.3
-        Structural: 0.3
 
 - type: entity
   id: BF14BulletPDWBF9x21
@@ -39,6 +37,5 @@
       types:
         Piercing: 20
         Structural: 5
-      percentilePenetration: # BF14-BLU: was armorPenetration: 0.3
+      percentilePenetration:
         Piercing: 0.3
-        Structural: 0.3

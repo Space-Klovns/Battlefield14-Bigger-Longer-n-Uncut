@@ -1,0 +1,124 @@
+#region US Ship Weapons
+
+#region 17.76mm Railgun
+- type: Tag
+  id: BF14Cartridge1776mmRailgun
+
+#region 12.7mm M5 Browning
+- type: Tag
+  id: BF14Magazine127x99M2
+
+- type: Tag
+  id: BF14Magazine127x99M5
+
+- type: Tag
+  id: BF14Cartridge127x99
+
+#region 20x102 Phalanx CIWS
+- type: Tag
+  id: BF14Magazine20x102Phalanx
+
+- type: Tag
+  id: BF14Cartridge20x102
+
+#region 25x137 M242 Bushmaster
+- type: Tag
+  id: BF14Magazine25x137Bushmaster
+
+- type: Tag
+  id: BF14Cartridge25x137
+
+- type: Tag
+  id: BF14Cartridge25x137APDS
+
+- type: Tag
+  id: BF14Magazine25x137HEIT
+
+- type: Tag
+  id: BF14Cartridge25x137HEIT
+
+#region 40x46mm
+
+- type: Tag
+  id: BF14Cartridge40x46mmGrenade
+
+- type: Tag
+  id: BF14Cartridge40x46mmHE
+
+- type: Tag
+  id: BF14Cartridge40x46mmHEDP
+
+- type: Tag
+  id: BF14Cartridge40x46mmFrag
+
+- type: Tag
+  id: BF14Cartridge40x46mmMPAPERS
+
+- type: Tag
+  id: BF14Cartridge40x46mmPlasmaGas
+
+- type: Tag
+  id: BF14Cartridge40x46mmChemicalSmoke
+
+- type: Tag
+  id: BF14Magazine40x46mmPlasmaGas
+
+- type: Tag
+  id: BF14Magazine40x46mmChemicalSmoke
+
+#region 40x53mm MK20 AGL
+
+- type: Tag
+  id: BF14Magazine40x53mmMK20
+
+- type: Tag
+  id: BF14Cartridge40x53mmGrenade
+
+- type: Tag
+  id: BF14Cartridge40x53mmHE
+
+- type: Tag
+  id: BF14Cartridge40x53mmHEDP
+
+- type: Tag
+  id: BF14Cartridge40x53mmFrag
+
+- type: Tag
+  id: BF14Cartridge40x53mmMPAPERS
+
+- type: Tag
+  id: BF14Cartridge40x53mmPlasmaGas
+
+- type: Tag
+  id: BF14Cartridge40x53mmChemicalSmoke
+
+- type: Tag
+  id: BF14Magazine40x53mmPlasmaGas
+
+- type: Tag
+  id: BF14Magazine40x53mmChemicalSmoke
+
+#region 40x311mmR L/99 Bofors
+- type: Tag
+  id: BF14Magazine40x311mmRBofors
+
+- type: Tag
+  id: BF14Cartridge40x311mmR
+
+#region 120x570 M256
+
+- type: Tag
+  id: BF14Cartridge120x570
+
+- type: Tag
+  id: BF14Cartridge120x570APFSDS
+
+- type: Tag
+  id: BF14Cartridge120x570HEAT
+
+- type: Tag
+  id: BF14Cartridge120x570Canister
+
+#region TOW3
+- type: Tag
+  id: BF14TOW3Cartridge

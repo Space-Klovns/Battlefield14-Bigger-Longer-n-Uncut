@@ -1,0 +1,143 @@
+#region 25x137 M242 Bushmaster APDS Penetrator
+- type: entity
+  id: BF14Bullet25x137Penetrator
+  name: 25x137 APDS penetrator
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 150
+        Structural: 30
+      percentilePenetration:
+        Piercing: 0.8
+        Structural: 0.8
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/TGMC.rsi
+    layers:
+    - state: autocannon
+#  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 20
+  - type: PointLight
+    radius: 3.5
+    color: orange
+    energy: 0.6
+#  - type: RadarBlip
+#    scale: 1.5
+#    requireNoGrid: true
+#    shape: diamond
+#    radarColor: "#00FFFF"
+
+#region 25x137 M242 Bushmaster APDS
+#- type: entity
+#  id: Bullet25x137APDS
+#  name: 25x137 APDS projectile
+#  parent: BaseBullet
+#  categories: [ HideSpawnMenu ]
+#  components:
+#  - type: Projectile
+#    damage:
+#      types:
+#        Structural: 120
+#        Piercing: 100
+#    deleteOnCollide: true
+#  - type: SubmunitionProjectile
+#    submunitionPrototype: Bullet25x137Penetrator
+#    distanceDelay: 50.0
+#    submunitionDelay: 0
+#    submunitionCount: 1
+#    spreadAngle: 0
+#    velocityMultiplier: 2.0
+#  - type: Sprite
+#    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/ballistic.rsi
+#    layers:
+#    - state: shell
+#  - type: ShipWeaponProjectile
+#  - type: TimedDespawn
+#    lifetime: 20
+#  - type: PointLight
+#    radius: 3
+#    color: orange
+#    energy: 0.5
+#  - type: RadarBlip
+#    scale: 1.2
+#    requireNoGrid: true
+#    shape: triangle
+#    radarColor: "#FF6600"
+
+#region 25x137 M242 Bushmaster HEI-T
+- type: entity
+  id: BF14Bullet25x137HEIT
+  name: 25x137 HEI-T projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 120
+        Heat: 20
+        Structural: 30
+    deleteOnCollide: true
+  - type: BF14HeFragProjectile
+    fillPrototype: BF14Bullet25x137Fragment
+    capacity: 16
+    randomAngle: true
+    minVelocity: 10
+    maxVelocity: 20
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 9
+    intensitySlope: 3
+    maxIntensity: 1
+    maxTileBreak: 1
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/TGMC.rsi
+    layers:
+    - state: autocannon
+#  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 20
+  - type: PointLight
+    radius: 3
+    color: orange
+    energy: 0.5
+#  - type: RadarBlip
+#    scale: 1.2
+#    requireNoGrid: true
+#    shape: triangle
+#    radarColor: "#FF3300"
+
+#region 25x137 M242 Bushmaster Fragment
+- type: entity
+  id: BF14Bullet25x137Fragment
+  name: 25x137 fragment
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 10
+        Slash: 10
+        Structural: 8
+    deleteOnCollide: true
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    layers:
+    - state: shard
+#  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 1.5
+  - type: PointLight
+    radius: 0.8
+    color: orange
+    energy: 0.15
+#  - type: RadarBlip
+#    scale: 0.4
+#    requireNoGrid: true
+#    shape: triangle
+#    radarColor: "#FF9900"
