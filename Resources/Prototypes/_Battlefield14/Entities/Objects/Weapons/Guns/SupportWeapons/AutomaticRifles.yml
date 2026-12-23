@@ -157,7 +157,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-rpk74
-      - state: ironsight-ak74
       - state: mag-rpk74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -236,7 +235,6 @@
       - state: grip-ak74black
       - state: handguard-ak74black
       - state: barrel-rpk74
-      - state: ironsight-ak74
       - state: mag-rpk74black-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -285,7 +283,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-rpk74
-      - state: ironsight-ak74
       - state: mag-rpk-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -351,7 +348,6 @@
       - state: grip-ak74
       - state: handguard-mpi
       - state: barrel-rpk74
-      - state: ironsight-ak74
       - state: mag-rpk-0
         map: ["enum.GunVisualLayers.Mag"]
 
