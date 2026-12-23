@@ -1,3 +1,288 @@
+#region Base
+
+- type: entity
+  parent: ClothingUniformBase
+  id: BF14ClothingUniformBaseNATO
+  abstract: true
+#  components:
+##  - type: Faction
+##    factionId: "Nato"
+#  - type: ExtendDescription
+#    descriptionList:
+#      - description: Allows you to capture points for NATO.
+#        fontSize: 12
+#        color: "#4f94ad"
+#        requireDetailRange: false
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "NATO"
+
+- type: entity
+  parent: ClothingUniformBase
+  id: BF14ClothingUniformBasePACT
+  abstract: true
+#  components:
+##  - type: Faction
+##    factionId: "Warpact"
+#  - type: ExtendDescription
+#    descriptionList:
+#      - description: Allows you to capture points for PACT.
+#        fontSize: 12
+#        color: "#4f94ad"
+#        requireDetailRange: false
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Warpact
+#      factionName: "PACT"
+
+#region US
+#
+- type: entity
+  parent: BF14ClothingUniformBaseNATO
+  id: BF14ClothingUniformJumpsuitCamoUS
+  name: American camo BDU
+  description: FUCK I THINK THAT WAS A CIVILIAN.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/uscamo.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/uscamo.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "the United States Army"
+#
+- type: entity
+  parent: BF14ClothingUniformJumpsuitCamoUS
+  id: BF14ClothingUniformJumpsuitCamoUSMarpatDesert
+  name: MARPAT desert BDU
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/usmarpatdesert.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/usmarpatdesert.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "the United States Marine Corps"
+#
+- type: entity
+  parent: BF14ClothingUniformJumpsuitCamoUSMarpatDesert
+  id: BF14ClothingUniformJumpsuitCamoUSMarpatWoodland
+  name: MARPAT woodland BDU
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/usmarpatwoodland.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/usmarpatwoodland.rsi
+#
+#- type: entity
+#  parent: BF14ClothingUniformBaseNATO
+#  id: BF14ClothingUniformJumpsuitUSSFCrewman
+#  name: USSF crewman uniform
+#  description: A full uniform for crew aboard United States Space Force vessels.
+#  components:
+#  - type: Sprite
+#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/blue_utility_crew.rsi
+#  - type: Clothing
+#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/blue_utility_crew.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "the United States Space Force"
+#
+#- type: entity
+#  parent: [ ClothingUniformJumpsuitMilitaryCaptain , BF14ClothingUniformBaseNATO ] # TODO better/unique sprites
+#  id: BF14ClothingUniformJumpsuitUSSFCaptain
+#  name: USSF captain uniform
+#  description: A full uniform for captains aboard United States Space Force vessels.
+#  components:
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "the United States Space Force"
+#
+#- type: entity
+#  parent: [ ClothingUniformJumpsuitCombatSuitUrbanWhite , BF14ClothingUniformBaseNATO ]
+#  id: BF14ClothingUniformJumpsuitCamoUSM81Urban
+#  name: M81 urban BDU
+#  description: A recolour of M81 woodland to blend in better to urban areas.
+#  components:
+#  - type: Sprite
+#    sprite: _Mono/Clothing/Uniforms/Jumpsuit/combat-suits/white_urban.rsi
+#  - type: Clothing
+#    sprite: _Mono/Clothing/Uniforms/Jumpsuit/combat-suits/white_urban.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "the National Guard"
+#
+#- type: entity
+#  parent: BF14ClothingUniformJumpsuitCamoUSM81Urban
+#  id: BF14ClothingUniformJumpsuitCamoUSM81UrbanHECU
+#  suffix: HECU
+#  components:
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "the United States Marine Corps"
+#
+- type: entity
+  parent: BF14ClothingUniformBaseNATO
+  id: BF14ClothingUniformJumpsuitCamoUSTigerstripe
+  name: tigerstripe uniform
+  description: As I run through the jungle..
+  components:
+  - type: Sprite
+    sprite: _WorldAblaze1968/Objects/Clothing/USA/Uniform/tigerstripe.rsi
+  - type: Clothing
+    sprite: _WorldAblaze1968/Objects/Clothing/USA/Uniform/tigerstripe.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "the United States Army"
+#
+#region DE
+
+- type: entity
+  parent: BF14ClothingUniformBaseNATO
+  id: BF14ClothingUniformJumpsuitCamoDEFlecktarn
+  name: flecktarn camo BDU
+  description: A uniform loved by german infantry and larpers alike.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/decamoflecktarn.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/decamoflecktarn.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Nato
+#      factionName: "the Bundeswehr"
+#
+#region RU
+
+- type: entity
+  parent: BF14ClothingUniformBasePACT
+  id: BF14ClothingUniformJumpsuitCamoRU
+  name: Russian camo jumpsuit
+  description: Helo zelenski, it's donetsk children.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/rucamo.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/rucamo.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Warpact
+#      factionName: "the Russian Ground Forces"
+#
+- type: entity
+  parent: BF14ClothingUniformBasePACT
+  id: BF14ClothingUniformJumpsuitCamoRUEMR
+  name: EMR camo BDU
+  description: Helo zelenski, it's donetsk children.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/emrcamo.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/emrcamo.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Warpact
+#      factionName: "the VDV"
+#
+- type: entity
+  parent: BF14ClothingUniformBasePACT
+  id: BF14ClothingUniformJumpsuitRUGorka
+  name: Gorka-4 Uniform
+  description: A Gorka-4, used by Russian Spetsnaz, mountain infantry and hunters.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/rugorka.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/rugorka.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Warpact
+#      factionName: "the Russian Ground Forces"
+#
+#- type: entity
+#  parent: [ ClothingUniformJumpsuitMilitaryColorGrey , BF14ClothingUniformBasePACT ]
+#  id: BF14ClothingUniformJumpsuitVKSCrewman
+#  name: VKS crewman uniform
+#  description: A full uniform for crew aboard Russian Aerospace Forces vessels.
+#  components:
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Warpact
+#      factionName: "the Russian Aerospace Forces"
+#
+#- type: entity
+#  parent: [ ClothingUniformJumpsuitMilitaryCaptain , BF14ClothingUniformBasePACT ] # TODO better/unique sprites
+#  id: BF14ClothingUniformJumpsuitVKSCaptain
+#  name: VKS captain uniform
+#  description: A full uniform for captains aboard Russian Aerospace Forces vessels.
+#  components:
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Warpact
+#      factionName: "the Russian Aerospace Forces"
+#
+#- type: entity
+#  parent: [ ClothingUniformJumpsuitCombatSuitUrbanWhite , BF14ClothingUniformBasePACT ]
+#  id: BF14ClothingUniformJumpsuitCamoRUDigitalRed
+#  name: red digital camo BDU
+#  suffix: BF14 USE THIS
+#  description: A modern symbol of Russian irredentism, known for its widespread use during the 3 hour long battle of Warsaw.
+#  components:
+#  - type: Sprite
+#    sprite: _Mono/Clothing/Uniforms/Jumpsuit/combat-suits/Digital/digital_red.rsi
+#  - type: Clothing
+#    sprite: _Mono/Clothing/Uniforms/Jumpsuit/combat-suits/Digital/digital_red.rsi
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Warpact
+#      factionName: "the VDV"
+#
+- type: entity
+  parent: BF14ClothingUniformBasePACT
+  id: BF14ClothingUniformJumpsuitRUOMON
+  name: OMON camo BDU
+  description: Helo school children, it's RPO-A shmel.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/omon.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/omon.rsi
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+      - state: overlay
+#  - type: ClothingGrantComponent
+#    component:
+#    - type: GameFactionMember
+#      faction: Warpact
+#      factionName: "OMON"
+
+#region MISC
+
 - type: entity
   parent: ClothingUniformBase
   id: BF14ClothingUniformJumpsuitCombatScavBoss
@@ -53,15 +338,57 @@
   - type: Clothing
     sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/navycombat.rsi
 
-- type: entity
-  parent: ClothingUniformBase
-  id: BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM
-  description: unremovable identification suit
-  name: white goon uniform
-  suffix: Unremoveable
-  components:
-  - type: Unremoveable
-  - type: Sprite
-    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/whitegoon1.rsi
-  - type: Clothing
-    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/whitegoon1.rsi
+#region TDM
+
+#- type: entity
+#  parent: ClothingUniformBase
+#  id: BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM
+#  description: unremovable identification suit
+#  name: white goon uniform
+#  suffix: Unremoveable
+#  components:
+#  - type: Unremoveable
+#  - type: Sprite
+#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/whitegoon1.rsi
+#  - type: Clothing
+#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/whitegoon1.rsi
+#
+##- type: entity
+##  parent: [ClothingUniformJumpsuitMilitaryColorWhiteTDM, BF14ClothingUniformBaseNATO ]
+##  id: BF14ClothingUniformJumpsuitMilitaryColorBlueTDM
+##  name: blue goon uniform
+##  components:
+##  - type: Sprite
+##    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon1.rsi
+##  - type: Clothing
+##    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon1.rsi
+#
+#- type: entity
+#  parent: ClothingUniformJumpsuitMilitaryColorBlueTDM
+#  id: BF14ClothingUniformJumpsuitMilitaryColorBlueReconTDM
+#  components:
+#  - type: Sprite
+#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon2.rsi
+#  - type: Clothing
+#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon2.rsi
+#
+##- type: entity
+##  parent: [ClothingUniformJumpsuitMilitaryColorWhiteTDM, BF14ClothingUniformBasePACT ]
+##  id: BF14ClothingUniformJumpsuitMilitaryColorRedTDM
+##  description: unremovable identification suit
+##  name: red goon uniform
+##  components:
+##  - type: Sprite
+##    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon1.rsi
+##  - type: Clothing
+##    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon1.rsi
+#
+#- type: entity
+#  parent: ClothingUniformJumpsuitMilitaryColorRedTDM
+#  id: BF14ClothingUniformJumpsuitMilitaryColorRedReconTDM
+#  description: unremovable identification suit
+#  components:
+#  - type: Sprite
+#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon2.rsi
+#  - type: Clothing
+#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon2.rsi
