@@ -88,6 +88,9 @@ public sealed partial class SmokeSystem : EntitySystem
 
     private void OnEndCollide(Entity<SmokeComponent> entity, ref EndCollideEvent args)
     {
+        if (TerminatingOrDeleted(args.OtherEntity)) // KS14: contact teardown can run while the other entity is terminating
+            return;
+
         // if we are already in smoke, make sure the thing we are exiting is the current smoke we are in.
         if (_smokeAffectedQuery.TryGetComponent(args.OtherEntity, out var smokeAffectedComponent))
         {
