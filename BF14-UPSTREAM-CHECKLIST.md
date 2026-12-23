@@ -60,7 +60,7 @@ Source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (PR #661) is cited by t
 - [x] Restore dependencies and merge Klovnstation master and current local origin master.
 - [x] Combined DebugOpt solution build completed with zero errors and 3,693 warnings; assess the existing warning and NuGet advisory baseline separately.
 - [x] Content.Tests: 463 passed, one skipped.
-- [ ] Finish the CI integration shards against the newly combined tree. The 74 targeted merge tests, 7,307 prototype/construction tests, 596 map tests and 60 round-flow tests passed; the remaining shards have not yet been verified. The round-flow rerun passed after fixing smoke teardown and helmet marker sprite states. Earlier successful shards exercised the previous tree and cannot validate the new BF14 content.
+- [ ] Finish the CI integration shards against the newly combined tree. The 74 targeted merge tests, 7,307 prototype/construction tests, 596 map tests, 60 round-flow tests and 2,066 tests in the first Klovnstation-specific shard passed; the remaining shards have not yet been verified. The round-flow rerun passed after fixing smoke teardown and helmet marker sprite states. Earlier successful shards exercised the previous tree and cannot validate the new BF14 content.
 - [ ] Run the required Release build and the prototype save, map, game-mode and affected gun/inventory tests. The previous extraction run was interrupted; its chronometer assertion fix passed in isolation and failed when the production map guard was deliberately removed.
 - [ ] Review all changed submodule pointers and validate availability of pinned public and private modules.
 
