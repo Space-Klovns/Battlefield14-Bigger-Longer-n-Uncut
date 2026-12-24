@@ -1,5 +1,4 @@
 #region 17.76mm TRUMPCARD Railgun
-
 - type: entity
   id: BF14Cartridge1776mmRailgun
   name: 17.76mm depleted uranium penetrator
@@ -90,6 +89,27 @@
   - type: CartridgeAmmo
     proto: BF14Bullet127x99APIT
 
+#region .408 CheyTac
+- type: entity
+  id: BF14CartridgeRifle408CT
+  name: cartridge (.408 CT)
+  parent: BF14BaseCartridgeRifle
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14CartridgeRifle408CT
+  - type: CartridgeAmmo
+    proto: BF14BulletRifle408CT
+    muzzleFlash: BF14MuzzleFlashEffectLargeRifle
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/12.7x108.rsi
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+
 #region K-145 "Kord-N" 12.7mm
 - type: entity
   id: BF14Cartridge127x108KordN
@@ -130,3 +150,24 @@
   - type: Damageable
     damageContainer: Inorganic
     damageModifierSet: Metallic
+
+#region 14.5x114mm
+- type: entity
+  id: BF14CartridgeRifle145x114
+  name: cartridge (14.5x114mm)
+  parent: BF14BaseCartridgeRifle
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14CartridgeRifle145x114
+  - type: CartridgeAmmo
+    proto: BF14BulletRifle5x114
+    muzzleFlash: BF14MuzzleFlashEffectLargeRifle
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/12.7x108.rsi
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals

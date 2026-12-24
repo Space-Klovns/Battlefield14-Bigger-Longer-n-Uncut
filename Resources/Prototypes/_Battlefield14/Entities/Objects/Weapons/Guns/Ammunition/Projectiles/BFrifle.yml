@@ -193,6 +193,27 @@
         Piercing: 0.2
 
 - type: entity
+  id: BF14BulletRifle473x33HEAP
+  name: bullet (4.73x33 HEAP)
+  parent: [ BF14BaseBulletIntermediate , BaseBulletTrigger ]
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 40
+        Heat: 5
+      percentilePenetration:
+        Piercing: 0.2
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 0.5
+    intensitySlope: 1
+    maxIntensity: 1
+    maxTileBreak: 0
+
+- type: entity
   id: BF14BulletRifle366
   name: bullet (366)
   parent: BF14BaseBulletIntermediate

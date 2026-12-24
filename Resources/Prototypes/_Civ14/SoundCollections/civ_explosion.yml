@@ -1,4 +1,22 @@
 - type: soundCollection
+  id: CivExplosion
+  files:
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/explosion1.ogg
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/explosion2.ogg
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/explosion3.ogg
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/explosion4.ogg
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/explosion5.ogg
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/explosion6.ogg
+
+- type: soundCollection
+  id: CivExplosionSmall
+  files:
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/new_exp_2.ogg
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/new_exp_high_1.ogg
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/new_exp_high_2.ogg
+  - /Audio/_Civ14/Weapons/Explosives/Explosions/new_exp_high_3.ogg
+
+- type: soundCollection
   id: CivExplosionDistant
   files:
   - /Audio/_Civ14/Weapons/Explosives/Explosions/explo_distant01.ogg

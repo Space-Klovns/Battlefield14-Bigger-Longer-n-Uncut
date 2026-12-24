@@ -1,7 +1,7 @@
 #region 25x137 APDS
 - type: entity
   id: BF14Cartridge25x137APDS
-  name: cartridge (25x137mm APDS)
+  name: 25x137mm APDS shell
   parent: BaseCartridge
   components:
   - type: Tag
@@ -41,7 +41,7 @@
 
 - type: entity
   id: BF14Cartridge25x137HEIT
-  name: cartridge (25x137mm HEI-T)
+  name: 25x137mm HEI-T shell
   parent: BF14Cartridge25x137APDS
   components:
   - type: Tag

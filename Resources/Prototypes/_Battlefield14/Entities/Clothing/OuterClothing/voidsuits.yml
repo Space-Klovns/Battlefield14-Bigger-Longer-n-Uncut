@@ -1,0 +1,141 @@
+#region Base
+
+- type: entity
+  parent: ClothingOuterHardsuitBase
+  id: BF14BaseClothingOuterVoidsuit
+  abstract: true
+  components:
+  - type: Item
+    size: Huge
+  - type: PressureProtection
+    highPressureMultiplier: 0.5
+    lowPressureMultiplier: 1000
+  - type: ExplosionResistance
+    damageCoefficient: 0.6
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.8
+        Slash: 0.8
+        Piercing: 0.8
+        Heat: 0.65
+        Shock: 0.65
+        Caustic: 0.5
+        Radiation: 0.5
+  - type: StaminaResistance
+    coefficient: 0.8
+  - type: ClothingSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.85
+  - type: HeldSpeedModifier
+  - type: ToggleableClothing
+    clothingPrototype: BF14ClothingHeadHelmetVoidsuitUSCombatMarine
+  - type: Tag
+    tags:
+    - Hardsuit
+    - BF14FitsInVoidsuitKit
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: BF14FootstepsVoidsuit
+      params:
+        variation: 0.07
+  - type: Insulated
+  - type: Fiber
+    fiberColor: fibers-black
+    fiberMaterial: fibers-insulative
+  - type: FingerprintMask
+
+- type: entity
+  parent: [ BF14BaseClothingOuterVoidsuit , BF14ClothingArmorPlateMedium , BF14BaseIntegratedOxygenSupply ]
+  id: BF14BaseClothingOuterVoidsuitCombat
+  abstract: true
+  components:
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.5
+        Piercing: 0.5
+        Heat: 0.5
+        Shock: 0.5
+        Caustic: 0.5
+        Radiation: 0.3
+  - type: StaminaResistance
+    coefficient: 0.7
+  - type: Jetpack
+    moleUsage: 0.00085
+
+#region US
+
+- type: entity
+  parent: BF14BaseClothingOuterVoidsuitCombat
+  id: BF14ClothingOuterVoidsuitUSCombatMarine
+  name: Marine 'Devil Dog' combat voidsuit
+  description: A combat voidsuit of American design, for their marine corps, with darker colours to blend into the backdrop of space.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/americancombatmarine.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/americancombatmarine.rsi
+  - type: ToggleableClothing
+    clothingPrototype: BF14ClothingHeadHelmetVoidsuitUSCombatMarine
+
+#region DE
+
+- type: entity
+  parent: BF14BaseClothingOuterVoidsuitCombat
+  id: BF14ClothingOuterVoidsuitDECombat
+  name: German 'Panzermensch' combat voidsuit
+  description: A combat voidsuit of German design, designed for the fallschirmjagers to blend into central/eastern europe in the case of an orbital insertion.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/germancombat.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/germancombat.rsi
+  - type: ToggleableClothing
+    clothingPrototype: BF14ClothingHeadHelmetVoidsuitDECombat
+
+#region RU
+
+- type: entity
+  parent: BF14BaseClothingOuterVoidsuitCombat
+  id: BF14ClothingOuterVoidsuitRUCombat
+  name: Russian 'Goida' combat voidsuit
+  description: A combat voidsuit of Russian design, for their frontline soldiers in the final frontier.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/russiancombat.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/russiancombat.rsi
+  - type: ToggleableClothing
+    clothingPrototype: BF14ClothingHeadHelmetVoidsuitRUCombat
+
+- type: entity
+  parent: BF14BaseClothingOuterVoidsuit
+  id: BF14ClothingOuterVoidsuitRussianCombatHeavy
+  name: Russian 'Slon' heavy combat voidsuit
+  description: Slon, meaning elephant, is essentially what you become wearing this thing, a big bad angry elephant; recommended with a light machinegun. Unfortunately, all the extra armour plating has taken the place of the integrated jetpack and oxygen supply.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/russiancombatheavy.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/russiancombatheavy.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.3
+        Slash: 0.25
+        Piercing: 0.2
+        Heat: 0.5
+        Shock: 0.5
+        Caustic: 0.5
+        Radiation: 0.2
+  - type: ExplosionResistance
+    damageCoefficient: 0.3
+  - type: StaminaResistance
+    coefficient: 0.7
+  - type: ClothingSpeedModifier
+    walkModifier: 0.7
+    sprintModifier: 0.7
+  - type: ToggleableClothing
+    clothingPrototype: BF14ClothingHeadHelmetVoidsuitRUCombatHeavy
