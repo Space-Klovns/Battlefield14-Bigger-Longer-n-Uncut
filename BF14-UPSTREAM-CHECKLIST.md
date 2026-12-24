@@ -87,3 +87,16 @@ The six source-history entries still lacking a PR association include `8965aa626
 
 Direct source-tip review of point capture: `POICaptureSystem` uses a grace period, a hand interaction with a movement/damage-interruptible do-after, faction checks before and after interaction, capture/interruption progress, and start/interruption events. Searches found no local `POICaptureComponent` or those exact capture events; a differently named equivalent is still possible. If porting is in scope, compare faction lookup and game-rule consumers and adapt source player-facing popup/announcement text to this repository's localization rules rather than copying the source strings.
 In the TSV, `possible_containing_prs` is a semicolon-separated set of parent-range or PR-head matches; `-` means no such match. A separate `matching_source_pr` value identifies a recorded PR merge commit directly.
+
+The 1,103 source paths changed after the cited snapshot include substantial work outside `_Battlefield14`, so the BF14-path commit list is not sufficient on its own:
+
+| Path group | Changed source paths | Same-path identical | Same-path different | No same path | Deleted at source tip |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `_Battlefield14` paths | 333 | 190 | 27 | 90 | 26 |
+| Other content code | 677 | 4 | 497 | 176 | 0 |
+| `_ES`, `_Mono` and `_CE` content code | 27 | 0 | 0 | 27 | 0 |
+| Other resources | 47 | 1 | 22 | 23 | 1 |
+| Engine pointer | 1 | 0 | 1 | 0 | 0 |
+| Build, tooling and other | 18 | 2 | 13 | 1 | 2 |
+
+These categories describe paths in the aggregate source diff, not authorship or feature parity. The source engine update in #678 affects many shared paths; compare its fixes to the Klovnstation engine/content before treating those differences as BF14-specific work.
