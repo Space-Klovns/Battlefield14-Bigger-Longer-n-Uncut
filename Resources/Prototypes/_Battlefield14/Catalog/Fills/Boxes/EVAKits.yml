@@ -1,0 +1,106 @@
+#region Base
+
+- type: entity
+  parent: BoxCardboard
+  id: BF14BaseEVAKit
+  name: EVA kit
+  abstract: true
+  components:
+  - type: Item
+    size: Ginormous
+  - type: Storage
+    maxItemSize: Huge
+    grid:
+    - 0,0,6,3
+    whitelist:
+      tags:
+        - BF14FitsInVoidsuitKit
+        - Crowbar
+        - Wrench
+        - GPS
+      components:
+        - RadarConsole
+        - GasTank
+  - type: Sprite
+    layers:
+      - state: boxwide
+      - state: extendedtank
+
+#region Combat
+
+- type: entity
+  name: USMC combat EVA kit
+  parent: BF14BaseEVAKit
+  id: BF14EVAKitCombatUSMC
+  description: A kit containing everything needed to survive and fight in space. Marine edition.
+  components:
+  - type: StorageFill
+    contents:
+      - id: BF14ClothingOuterVoidsuitUSCombatMarine
+      - id: BF14ClothingShoesBootsMagTacticalFilled
+      - id: DoubleEmergencyOxygenTankFilled
+      - id: HandHeldMassScanner
+      - id: HandheldGPSBasic
+      - id: CrowbarRed
+
+- type: entity
+  name: fallschirmjager combat EVA kit
+  parent: BF14BaseEVAKit
+  id: BF14EVAKitCombatFSJ
+  description: A kit containing everything needed to survive and fight in space. Fallschirmjager edition.
+  components:
+  - type: StorageFill
+    contents:
+      - id: BF14ClothingOuterVoidsuitDECombat
+      - id: BF14ClothingShoesBootsMagTacticalFilled
+      - id: DoubleEmergencyOxygenTankFilled
+      - id: HandHeldMassScanner
+      - id: HandheldGPSBasic
+      - id: CrowbarRed
+
+- type: entity
+  name: Russian combat EVA kit
+  parent: BF14BaseEVAKit
+  id: BF14EVAKitCombatRU
+  description: A kit containing everything needed to survive and fight in space. Mobik edition.
+  components:
+  - type: StorageFill
+    contents:
+      - id: BF14ClothingOuterVoidsuitRUCombat
+      - id: BF14ClothingShoesBootsMagTacticalFilled
+      - id: DoubleEmergencyOxygenTankFilled
+      - id: HandHeldMassScanner
+      - id: HandheldGPSBasic
+      - id: CrowbarRed
+
+#region EVA
+
+- type: entity
+  name: NASA EVA kit
+  parent: BF14BaseEVAKit
+  id: BF14EVAKitNASA
+  description: A kit containing everything needed to survive. NASA edition.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14ClothingOuterSoftsuitNASA
+    - id: BF14ClothingHeadHelmetSoftsuitNasa
+    - id: DoubleEmergencyOxygenTankFilled
+    - id: HandHeldMassScanner
+    - id: HandheldGPSBasic
+    - id: CrowbarRed
+
+- type: entity
+  name: VKS EVA kit
+  parent: BF14BaseEVAKit
+  id: BF14EVAKitVKS
+  description: A kit containing everything needed to survive. VKS edition.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14ClothingOuterSoftsuitVKS
+    - id: BF14ClothingHeadHelmetSoftsuitVKS
+    - id: DoubleEmergencyOxygenTankFilled
+    - id: HandHeldMassScanner
+    - id: HandheldGPSBasic
+    - id: CrowbarRed

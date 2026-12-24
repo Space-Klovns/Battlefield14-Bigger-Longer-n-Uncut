@@ -24,11 +24,11 @@
     walkModifier: 0.9
     sprintModifier: 0.85
   - type: HeldSpeedModifier
-#  - type: FootstepModifier
-#    footstepSoundCollection:
-#      collection: BF_Footsteps_Boots
-#      params:
-#        variation: 0.07
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: BF14FootstepsBoots
+      params:
+        variation: 0.07
 
 - type: entity
   parent: BF14ClothingOuterArmorPlateCarrierBlack
@@ -156,11 +156,11 @@
     walkModifier: 0.8
     sprintModifier: 0.8
   - type: HeldSpeedModifier
-#  - type: FootstepModifier
-#    footstepSoundCollection:
-#      collection: HeavyVest
-#      params:
-#        volume: -7
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: BF14FootstepsHeavyVest
+      params:
+        volume: -7
 
 - type: entity
   parent: BF14ClothingOuterArmorPlateCarrierHeavy
@@ -200,11 +200,11 @@
     walkModifier: 0.95
     sprintModifier: 0.85
   - type: HeldSpeedModifier
-#  - type: FootstepModifier
-#    footstepSoundCollection:
-#      collection: BF_Footsteps_Boots
-#      params:
-#        variation: 0.07
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: BF14FootstepsBoots
+      params:
+        variation: 0.07
 
 - type: entity
   parent: [BF14ClothingOuterArmorBasicPlateCarrierEmpty, BF14ClothingArmorPlateLight]
@@ -238,7 +238,7 @@
   - type: HeldSpeedModifier
   - type: FootstepModifier
     footstepSoundCollection:
-      collection: BF_Footsteps_Boots
+      collection: BF14FootstepsBoots
       params:
         variation: 0.07
 
@@ -303,7 +303,7 @@
     damageCoefficient: 0.9
 #  - type: FootstepModifier
 #    footstepSoundCollection:
-#      collection: BF_Footsteps_Boots
+#      collection: BF14FootstepsBoots
 #      params:
 #        variation: 0.07
 
@@ -335,7 +335,7 @@
   - type: HeldSpeedModifier
 #  - type: FootstepModifier
 #    footstepSoundCollection:
-#      collection: BF_Footsteps_Boots
+#      collection: BF14FootstepsBoots
 #      params:
 #        variation: 0.07
 

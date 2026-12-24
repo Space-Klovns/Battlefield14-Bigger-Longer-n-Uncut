@@ -1,0 +1,24 @@
+- type: soundCollection
+  id: BF14FootstepsGeneric
+  files:
+  - "/Audio/_HaloSSE/Effects/Footsteps/generic_walk.ogg"
+
+- type: soundCollection
+  id: BF14FootstepsBoots
+  files:
+  - "/Audio/_HaloSSE/Effects/Footsteps/marine_boots.ogg"
+
+- type: soundCollection
+  id: BF14FootstepsVoidsuit
+  files:
+  - "/Audio/_HaloSSE/Effects/Footsteps/spartan_boots.ogg"
+
+- type: soundCollection
+  id: BF14FootstepsHeavyVest
+  files:
+  - "/Audio/_Battlefield14/Collections/heavyvest/move1.ogg"
+  - "/Audio/_Battlefield14/Collections/heavyvest/move2.ogg"
+  - "/Audio/_Battlefield14/Collections/heavyvest/move3.ogg"
+  - "/Audio/_Battlefield14/Collections/heavyvest/move4.ogg"
+  - "/Audio/_Battlefield14/Collections/heavyvest/move5.ogg"
+  - "/Audio/_Battlefield14/Collections/heavyvest/move6.ogg"
