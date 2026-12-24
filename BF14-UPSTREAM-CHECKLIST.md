@@ -1,6 +1,6 @@
 # Battlefield14 integration and source comparison
 
-Snapshot: Klovnstation master `099ea1b2a4d9e140883674a6fdce6236bcf38dc3`; Battlefield14 source main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`; local repository origin master `a47b69dd290dcf0effcb75e29662ca2f2d799aca`. The local branch merged Klovnstation and the newer BF14 repository changes; integration uses merges to retain PR history.
+Snapshot: Klovnstation master `96c7ba6aa9fa2795f1ca1ab6d436716a9b261d9c`; Battlefield14 source main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`; local repository origin master `24ca46ad5d`. The local branch merged Klovnstation and the newer BF14 repository changes; integration uses merges to retain PR history.
 
 ## Existing local work
 
@@ -14,6 +14,7 @@ Snapshot: Klovnstation master `099ea1b2a4d9e140883674a6fdce6236bcf38dc3`; Battle
 - [x] Item mapper, projectile damage multiplier, AKs, sniper rifles and associated kit: PR #13, `40f3c1c82d`, `53e9d9c31e`, `fd553130ad`.
 - [x] Solution changes: PR #14, `e6f720d119`.
 - [x] New local PRs #15 through #19: unfinished Mono armor penetration and its wallbang test were deliberately removed; large-caliber projectiles, additional clothing, updated AKs, boots and gloves were added. Preserve the removal unless the feature is separately redesigned.
+- [x] Local PRs #20 and #21 add voidsuits, EVA kits and equipment, G36 and UMP45 sprites, sound changes and explosion/projectile changes. Their behavior and source parity remain to be reviewed.
 - [x] The distinct AK-12 prototype (`BF14WeaponRifleRUAK12Prototype`) and its AK12Proto sprite are now present after PR #18. Their presence does not establish full behavioral equivalence with source #671.
 
 ## Inventory and limits
@@ -22,18 +23,18 @@ Snapshot: Klovnstation master `099ea1b2a4d9e140883674a6fdce6236bcf38dc3`; Battle
 
 `BF14-SOURCE-COMMITS.tsv` lists 1,267 reachable commits since 2025-12-25 touching `_Battlefield14` paths. Of these, 177 match a source PR merge ID and 1,090 do not; the latter can include commits within PR branches. The history is shallow and this list excludes BF14 work in inherited paths, so it is not a complete fork-specific commit audit.
 
-`BF14-SOURCE-PATHS.csv` compares all 5,766 source-tip paths under `_Battlefield14`: 3,471 paths exist at the same local path, of which 2,957 have identical blobs and 514 differ. Another 2,295 have no same-path counterpart. Identical paths/blobs do not prove behavior or prototype wiring; missing paths may have been moved or adapted.
+`BF14-SOURCE-PATHS.csv` compares all 5,766 source-tip paths under `_Battlefield14`: 3,504 paths exist at the same local path, of which 3,031 have identical blobs and 473 differ. Another 2,262 have no same-path counterpart. Identical paths/blobs do not prove behavior or prototype wiring; missing paths may have been moved or adapted.
 
 | Source area | Source paths | Same local path | Identical blob |
 | --- | ---: | ---: | ---: |
-| Prototypes | 521 | 128 | 0 |
-| Textures | 4,389 | 2,991 | 2,608 |
-| Audio | 707 | 349 | 349 |
+| Prototypes | 521 | 129 | 0 |
+| Textures | 4,389 | 3,017 | 2,682 |
+| Audio | 707 | 355 | 349 |
 | Maps | 82 | 0 | 0 |
 | Client/server/shared code | 25 | 0 | 0 |
 | English locale | 37 | 3 | 0 |
 
-Source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (PR #661) is cited by the existing submunition port and is an ancestor of the audited source tip. Fifty reachable source commits and 20 first-parent PR merges (#662 through #681) follow it. This is a useful boundary for that port, not proof that earlier features are complete. `BF14-AFTER-661.csv` compares the 1,103 aggregate source paths changed across that boundary: 123 same-path blobs are identical, 608 differ, 343 lack the same path locally and 29 were deleted at source tip. `BF14-AFTER-661-COMMITS.csv` lists the 50 commits individually. The large source #678 engine/content update accounts for much of the divergence.
+Source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (PR #661) is cited by the existing submunition port and is an ancestor of the audited source tip. Fifty reachable source commits and 20 first-parent PR merges (#662 through #681) follow it. This is a useful boundary for that port, not proof that earlier features are complete. `BF14-AFTER-661.csv` compares the 1,103 aggregate source paths changed across that boundary: 197 same-path blobs are identical, 560 differ, 317 lack the same path locally and 29 were deleted at source tip. `BF14-AFTER-661-COMMITS.csv` lists the 50 commits individually. The large source #678 engine/content update accounts for much of the divergence.
 
 ## Requirements to review
 
@@ -58,10 +59,11 @@ Source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (PR #661) is cited by t
 ## Validation
 
 - [x] Restore dependencies and merge Klovnstation master and current local origin master.
-- [x] Combined DebugOpt solution build completed with zero errors and 3,693 warnings; assess the existing warning and NuGet advisory baseline separately.
-- [x] Content.Tests: 463 passed, one skipped.
-- [ ] Finish the CI integration shards against the newly combined tree. The 74 targeted merge tests, 7,307 prototype/construction tests, 596 map tests, 60 round-flow tests, 2,066 tests in the first Klovnstation-specific shard, 1,674 tests in the second and 621 UI tests passed; the remaining shards have not yet been verified. The round-flow rerun passed after fixing smoke teardown and helmet marker sprite states. Earlier successful shards exercised the previous tree and cannot validate the new BF14 content.
-- [ ] Run the required Release build and the prototype save, map, game-mode and affected gun/inventory tests. The previous extraction run was interrupted; its chronometer assertion fix passed in isolation and failed when the production map guard was deliberately removed.
+- [x] Build the newly merged DebugOpt solution: zero errors and 3,693 warnings on the full build; the incremental rebuild after the voidsuit fix reported 43 warnings and zero errors. Assess the existing warning and NuGet advisory baseline separately.
+- [x] Post-build targeted checks: 65 passed and prototype saving initially failed for three combat voidsuits; declaring their containers fixed it and the isolated prototype-save rerun passed.
+- [ ] Historical Content.Tests result before the latest merges: 463 passed, one skipped. The user requested minimal testing for this update.
+- [ ] Earlier integration results predate the latest merges; the user requested minimal testing for this update. The 74 targeted merge tests, 7,307 prototype/construction tests, 596 map tests, 60 round-flow tests, 2,066 tests in the first Klovnstation-specific shard, 1,674 tests in the second and 621 UI tests passed; the remaining shards have not yet been verified. The round-flow rerun passed after fixing smoke teardown and helmet marker sprite states. Earlier successful shards exercised the previous tree and cannot validate the new BF14 content.
+- [ ] The user requested minimal testing for this update; the Release build and prototype save, map, game-mode and affected gun/inventory tests remain unverified on this latest tree. The previous extraction run was interrupted; its chronometer assertion fix passed in isolation and failed when the production map guard was deliberately removed.
 - [ ] Review all changed submodule pointers and validate availability of pinned public and private modules.
 
 Direct comparison of source #671 with the newly ported AK-12 prototype confirms the same three-round burst, 10.8 burst fire rate, 0.3 burst cooldown and sprite, with local BF14-prefixed parent and magazine IDs. Test attachment behavior and inherited gun mechanics before marking the PR fully equivalent.

@@ -524,7 +524,7 @@ M,Content.Shared/Eye/Blinding/Systems/TemporaryBlindnessSystem.cs,0d4b2239332e11
 M,Content.Shared/Fax/Components/FaxMachineComponent.cs,1b8a54c3c8354ae98dae7ee5d459e0ac77f08628,96e87de3ff0e2a063cb0d3fd309eac724e4268d8,different
 M,Content.Shared/Fluids/Components/DrainComponent.cs,eba5a6ca4c3861d0abb06645a5027e130190b4e8,83ef676b4d36904e554f843409d927de9ff7fcd2,different
 M,Content.Shared/Follower/Components/FollowerComponent.cs,8642b943fc941058ebf92e50dc573412cf569b06,15d23a7037ddd4e041d85faeb148ab79e67db2c4,different
-M,Content.Shared/GameTicking/SharedGameTicker.cs,9af84d416eccce762ea815b11f16c4941cb870ba,bcb0e58ae4780248244d6d507bf0683f30cb21b2,different
+M,Content.Shared/GameTicking/SharedGameTicker.cs,9af84d416eccce762ea815b11f16c4941cb870ba,60f979e606fec7d81e9ebbb63fb194e4f497fac5,different
 M,Content.Shared/GlobalUsings.cs,73441f50d7134425dc834c96e25b17031e5cecba,d380dda30f4c84b1597956621d3ddcca613dab77,different
 M,Content.Shared/Glue/GlueComponent.cs,9d5493c972bc38fcd5bcbe73341aee92a3860c33,6f68b3fbca9c4af65fb24707b42d22205b941a42,different
 M,Content.Shared/Gravity/SharedGravitySystem.cs,d6f11ee1f49207d1f6672fde05e8b288ed01ce75,7db048edda0c7f452a767a33e26c1bc54471cf70,different
@@ -761,12 +761,12 @@ A,Resources/Prototypes/_Battlefield14/Entities/Markers/Spawners/misc.yml,625404e
 A,Resources/Prototypes/_Battlefield14/Entities/Mobs/kies.yml,0ba0eff5963bd7cb3c7a7c50e6b1c886ef346105,,no same path
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Misc/pouches.yml,f329824443a327bc91319bf7321cafb5d4de616e,33d4cea8d36e9a83fed851a182a73b64b6ffd533,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Boxes/rifle.yml,dacc9ad769bca8c1270457f9bebae3600d94a625,ec23a23f8d317ec81020be79c1d2e95dd2bc7d53,different
-M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Cartridges/BFrifle.yml,01a1bd7a94cfc65fddefd600ed7f1bd8a659d0ae,e08cbed02811ce9d8b5fdb232174edfda873e464,different
+M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Cartridges/BFrifle.yml,01a1bd7a94cfc65fddefd600ed7f1bd8a659d0ae,644ee900d5f3b5655b25a5316e9b1867e256bf60,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Magazines/Beltboxes.yml,c624b08357f1a8c72c44927a6513905fb8dfd860,da9cb9c2519af7dc214d671780df81f8f683ecfb,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK.yml,9be43237eac94ea987e2de980b3302032a49a52d,2c55182e5c2012aee90019f8db1183266043da26,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Ammunition/Magazines/SMG.yml,8d5a943177934d1a9577c46b646b98fca283fe17,6a03e879fc28ed6d95676d33fd2ced818d197747,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Rifles/ak.yml,a906021c94e4b36c72236bb89ea567a7abbc2000,43a5bb32d8096f3a76e5c202251d16df0429b6d1,different
-M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Rifles/rifles.yml,b3b5c3014b02beb75a37a93243be8c4c7c97b8d5,f7b2adc213dfdb55c424bf297a65a381e3ceb6f7,different
+M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/Rifles/rifles.yml,b3b5c3014b02beb75a37a93243be8c4c7c97b8d5,d746594c4460a1663948115b9d67d37a93c3f522,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/SMGs/submachineguns.yml,78463cb1c2ee06f3a43b40e43606225634732ae9,82b3fb51183e0cb7a0ab41f865d32a4a107811c7,different
 M,Resources/Prototypes/_Battlefield14/Entities/Objects/Weapons/Guns/SupportWeapons/AutomaticRifles.yml,38e1dcc55e5cc01849123cec3170d06018e52153,d38ef676579344601fbf4a8aba5e3e4ffb39e8df,different
 M,Resources/Prototypes/_Battlefield14/Entities/Structures/Flags/flagpole.yml,e6cc50e76e079bee54a5e309f81b63d67ae1f1d6,,no same path
@@ -867,16 +867,16 @@ A,Resources/Textures/_Battlefield14/Mobs/kies.rsi/meta.json,ca103cdfe463f952783b
 A,Resources/Textures/_Battlefield14/Objects/Misc/spells.rsi/algo.png,c3e2b500ee24467cce1d243cbf93909bb33769ae,,no same path
 A,Resources/Textures/_Battlefield14/Objects/Misc/spells.rsi/kies.png,222bb6bbcc7c5f0027bb8adc35b8972d83b8e126,,no same path
 M,Resources/Textures/_Battlefield14/Objects/Misc/spells.rsi/meta.json,54ff97f76904e6a5f7f4104852f0f4e4764258c5,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/base.png,4e9532508ebdaf6b42c3cbc18b8a0c24b0f45a61,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/icon.png,0eb87ae5c9835f31b1330cc075fbb1dface90421,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-1.png,630a180c3f5aceabd0289550ca87e409edac601f,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-2.png,903b65a12d60cef9ea76c433c8184b3417692e95,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-3.png,8b0ceabc769f685df426f110e63af4b27e326317,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-4.png,1a8681c5cea3c2e17882fbe92debf05dc8885748,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-5.png,7184c3eb7661e222e30cacf664e840c47f10cb05,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-6.png,8eee5b5d6dc0dcfbe0312606149fdb44762f46f0,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-7.png,f2bf06d3a750e22522270610b6166c1cf5230379,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/meta.json,55500bccb5294afca8bdaee47a77bb39c5f425ac,,no same path
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/base.png,4e9532508ebdaf6b42c3cbc18b8a0c24b0f45a61,4e9532508ebdaf6b42c3cbc18b8a0c24b0f45a61,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/icon.png,0eb87ae5c9835f31b1330cc075fbb1dface90421,0eb87ae5c9835f31b1330cc075fbb1dface90421,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-1.png,630a180c3f5aceabd0289550ca87e409edac601f,630a180c3f5aceabd0289550ca87e409edac601f,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-2.png,903b65a12d60cef9ea76c433c8184b3417692e95,903b65a12d60cef9ea76c433c8184b3417692e95,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-3.png,8b0ceabc769f685df426f110e63af4b27e326317,8b0ceabc769f685df426f110e63af4b27e326317,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-4.png,1a8681c5cea3c2e17882fbe92debf05dc8885748,1a8681c5cea3c2e17882fbe92debf05dc8885748,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-5.png,7184c3eb7661e222e30cacf664e840c47f10cb05,7184c3eb7661e222e30cacf664e840c47f10cb05,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-6.png,8eee5b5d6dc0dcfbe0312606149fdb44762f46f0,8eee5b5d6dc0dcfbe0312606149fdb44762f46f0,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/mag-7.png,f2bf06d3a750e22522270610b6166c1cf5230379,f2bf06d3a750e22522270610b6166c1cf5230379,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi/meta.json,55500bccb5294afca8bdaee47a77bb39c5f425ac,55500bccb5294afca8bdaee47a77bb39c5f425ac,identical
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK12.rsi/meta.json,90a3fcf0913f3dae2fda592858942256e9275542,9c0c25dde21634ec9b4874efbe69629a7e86ee82,different
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/base.png,b28a291438353c70ce20ed880f10a216b5506940,b28a291438353c70ce20ed880f10a216b5506940,identical
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi/icon.png,95ea26883c0ced34ae4d0c139f3af0d35dd68f13,95ea26883c0ced34ae4d0c139f3af0d35dd68f13,identical
@@ -892,19 +892,19 @@ M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/M249Para.rs
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/M249Para.rsi/bolt-open.png,dd31e6c7004cfae9e7e0badf0d94ef9c0eb83427,0c3e1aa85ef435b30b0e0072f05c5a042f3334d2,different
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/M249Para.rsi/icon.png,c6f257fb946a744ad4dad0488706e0af6dfe5730,0970810c7b53de42ff09dab8f6c3079fdcee6f39,different
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/M249Para.rsi/mag-0.png,91971f40abcde5b03f1d07859abc3aa6435d35a6,f3f2869264fb41a9e76dbbdfda9ba25bdcf3f0be,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/base.png,2c9efa994edf30280b1bf60e3a33d595a9d35123,87d6292563666de283db39d82ff642ab1205f7d0,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/bolt-open.png,d77d303a9423be6aa43534cac1d27a795f74598c,d23802b7adf0324488375aa1a1e063e36a988442,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/icon.png,b23386aae206e99b68a817b2f6680fafe5085690,19121ca59990d17580afd9a86b10ffec8ab360e7,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/mag-0.png,e80aca72f8431075b9e29a0f2c1037a040331336,577a87fbf781d57eee3de7c6e953cfd165733815,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/meta.json,4e85f5fa52cc26f047eff518699248e9f02c98cb,c4baf89cf735744e097f644e7f8c8710ecd7250d,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/stripes.png,,8bb317d495bec5de0ceaca60fdae8dcb568d1ef0,deleted at source tip
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/equipped-BACKPACK.png,a38b48cc7c4ef0facf6249131da301caac3814fc,76b817391f753ce9b32c1f8b2460eebc45196ebd,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/equipped-SUITSTORAGE.png,b2e8b91947a6e2de3c009cc21fb0bb746a3c7dc4,b5341ce0ca69ddcf41005715bf0f071b467db97c,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/inhand-left.png,59106e60b1ae42e6534d88c16a86a65aa575cb55,7042bb97b79d22c9aeb6b980ad74dde9a4149839,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/inhand-right.png,1b938105173c16a95491698fee5e7b912054edbd,b0ad71a61e2056c8d3df5afa0a08b775ad29c926,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/meta.json,a932c9d0428873de4a45c4e4cf7654495490ecb2,62119a8be9b01ec67e8dd29d905a32d989a0a176,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/wielded-inhand-left.png,38c09e07f33a3610a7b77a705990c95e30798a33,bb932488f7b369f255d1545e377a1c5370829881,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/wielded-inhand-right.png,97ecbaab622cc47df7bdd4533bfc6432aadaa153,b0ad71a61e2056c8d3df5afa0a08b775ad29c926,different
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/base.png,2c9efa994edf30280b1bf60e3a33d595a9d35123,2c9efa994edf30280b1bf60e3a33d595a9d35123,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/bolt-open.png,d77d303a9423be6aa43534cac1d27a795f74598c,d77d303a9423be6aa43534cac1d27a795f74598c,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/icon.png,b23386aae206e99b68a817b2f6680fafe5085690,b23386aae206e99b68a817b2f6680fafe5085690,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/mag-0.png,e80aca72f8431075b9e29a0f2c1037a040331336,e80aca72f8431075b9e29a0f2c1037a040331336,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/meta.json,4e85f5fa52cc26f047eff518699248e9f02c98cb,4e85f5fa52cc26f047eff518699248e9f02c98cb,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36.rsi/stripes.png,,,deleted at source tip
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/equipped-BACKPACK.png,a38b48cc7c4ef0facf6249131da301caac3814fc,a38b48cc7c4ef0facf6249131da301caac3814fc,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/equipped-SUITSTORAGE.png,b2e8b91947a6e2de3c009cc21fb0bb746a3c7dc4,b2e8b91947a6e2de3c009cc21fb0bb746a3c7dc4,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/inhand-left.png,59106e60b1ae42e6534d88c16a86a65aa575cb55,59106e60b1ae42e6534d88c16a86a65aa575cb55,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/inhand-right.png,1b938105173c16a95491698fee5e7b912054edbd,1b938105173c16a95491698fee5e7b912054edbd,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/meta.json,a932c9d0428873de4a45c4e4cf7654495490ecb2,a932c9d0428873de4a45c4e4cf7654495490ecb2,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/wielded-inhand-left.png,38c09e07f33a3610a7b77a705990c95e30798a33,38c09e07f33a3610a7b77a705990c95e30798a33,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/MachineGuns/MG36onmob.rsi/wielded-inhand-right.png,97ecbaab622cc47df7bdd4533bfc6432aadaa153,97ecbaab622cc47df7bdd4533bfc6432aadaa153,identical
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/equipped-BACKPACK.png,31f31c8fdd9c1ee73b54b5896d805b973832384c,31f31c8fdd9c1ee73b54b5896d805b973832384c,identical
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/equipped-SUITSTORAGE.png,57af51f90d593e84a525e1ff1809960460296546,57af51f90d593e84a525e1ff1809960460296546,identical
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi/inhand-left.png,34134c1243b870a4d17be2a299d6c780ad8fdcfe,34134c1243b870a4d17be2a299d6c780ad8fdcfe,identical
@@ -1013,70 +1013,70 @@ M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rs
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-rpk74black.png,b150f25b7ecf26b4e2eda34170b4be42a570e485,b150f25b7ecf26b4e2eda34170b4be42a570e485,identical
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/stock-underfolding.png,1eac6f17efd964b5c3d770194496b67b051aa51a,1eac6f17efd964b5c3d770194496b67b051aa51a,identical
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi/supp.png,2698a0e862fabed40fa1a49a3dc02064aead5e62,2698a0e862fabed40fa1a49a3dc02064aead5e62,identical
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/alt-2-mag-0.png,,9e07e34cb8668ea2c00498c3d0463d323464339a,deleted at source tip
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/alt-mag-0.png,,2bc049e94d391c7ca58f09266b5fba12a2109a97,deleted at source tip
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/base.png,c604be9ec147b9a745df2d0bb595f5ae5ba92022,9d4d824356b151aae31ae903f62eb6f08315d094,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/bolt-open.png,00ae69b25f5a1d215ad7a5e8fe47df43756aac34,cf854233a11a01ffe02c04d670c96dec55c51c4b,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/equipped-BACKPACK.png,77a705e18093118c23e03eacbd5e0781eba17d76,d0fddbb7873567addfad0d504805bda1ed0471ce,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/equipped-SUITSTORAGE.png,68a2495fa9f999e7ca6a600b201c9968c9bae55c,e2adb7b07ed6d10cd32fafb5b12961ffce7b6118,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/icon.png,f7805d2f6738cd13e2a32823fa2639fc0d225e69,6de45b3b883b052af490e9f0dd4642fffcf1911e,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/inhand-left.png,522076ab5f2a931d3e335759fe14b9356271d277,4d441c1147a9959ce6ae629d2310f742ad1e84e9,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/inhand-right.png,659dd29b72c3defd1b724719a9536497a423cc52,2e704d6378837293acf028766d08767b56b9e779,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/mag-0.png,aa8c6d56832bd81f7a0c9da56fb3ae9d5d4f98e3,388b748dcb62834ff38a050b62b25496e5934244,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/meta.json,eda98905086c760ecc7e5616835d84ad2e7136d1,84cd06e11748ff998578857c5239dc149179d4c4,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/stripes.png,,6cb938f1ecfa3298c79042def6cbb12a5c4af0e0,deleted at source tip
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/wielded-inhand-left.png,5589b2383dc610cca682273603e377ae9bd7a3f6,4d441c1147a9959ce6ae629d2310f742ad1e84e9,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/wielded-inhand-right.png,afd2312d6e6e9c7147a76fd70e28287f8e4f09e1,2e704d6378837293acf028766d08767b56b9e779,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/base.png,58c682bab41bd01dcb69d32f9adbc9c655c58921,ebb52672fa5ca06c260c7ee900af1948f7019da5,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/bolt-open.png,590d623b0ad955188104ce50b205c04540f253a8,1f9e8c19cefd853d20329865b2b1bfcdfb558ee7,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/equipped-BACKPACK.png,8215031d10d2d2c845cfab71a15a5aa86bc7d98d,a23402df345b106ebf2d415e95613b04e88cd84a,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/equipped-SUITSTORAGE.png,2d88bdd221bad538c6666eb7c077f1e363aac34c,3a53ecba169d75811aeeded9412f88b01254e3f7,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/holosight.png,897629d013e6352a2980265bc33f627f1b00b6fe,eb22afe8afbd8ce23511d41c25fe28c8d1aec3ae,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/icon.png,2e3b0a323a02147071be97c1c87238ea1c2ab165,d6e22b24f30c69fd222747df38752c62b461ebe4,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/inhand-left.png,73b5b2742a7edde2bf1608dfc6c4da24cb71aa7a,2941486782b0b9599492f1ee271cc0a581cbf864,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/inhand-right.png,512975543c780ef0f3f686463e2fce4a493f773d,57a730ff16f66c9931261b4bfd5ee4eadeb4db10,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/mag-0.png,408555b7235bcdcb382404054e6531dfdc37eccd,9382a59750440a21c130da306ba52a4ed9552c64,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/meta.json,f3be746cef6a2061984e419ff20bacede0f34561,f675219599116caba4b2b8481e0bae992d7a2da0,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/stripes.png,,850fdf9a74609f7958366ca7242751bfc85955b5,deleted at source tip
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/supp.png,8b82517f9ab19328547088cbbd548b013166e29b,4bd790d9ca68e7fe4cae72d83dca3001c8855cf4,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/wielded-inhand-left.png,a8d2680848f136c07a879178326c43b8b4ce8cc3,2941486782b0b9599492f1ee271cc0a581cbf864,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/wielded-inhand-right.png,dfaf3f81486b9246620b61a30f6bc10aec550cc2,57a730ff16f66c9931261b4bfd5ee4eadeb4db10,different
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/alt-2-mag-0.png,,9e07e34cb8668ea2c00498c3d0463d323464339a,deleted at source tip
-D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/alt-mag-0.png,,2bc049e94d391c7ca58f09266b5fba12a2109a97,deleted at source tip
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/base.png,07349c46b99cb1e9fbbaf56d9fb42d6a6663082d,08a46b1a550655e10d881da65491944d319220d7,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/bolt-open.png,34cbbd0839bca949c995b5e256b072dfcdda72fb,9078ec8b7069d1304510afad023bc5c3b89d84ea,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/equipped-BACKPACK.png,1a64b87477c0793a9bbeeb2e8861424950af0305,d0fddbb7873567addfad0d504805bda1ed0471ce,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/equipped-SUITSTORAGE.png,4657d02990187ebff9feb3dca1fa28dee63ee827,e2adb7b07ed6d10cd32fafb5b12961ffce7b6118,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/holosight.png,2212e022d486e72e1f5a5c866ae789bcf3b82446,d9bd68591b53038e8c9e40f86f8ed99c67d2afef,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/icon.png,2e64ad82878ba67c1d0bb7b220573dd6661d5863,55cd6349062ebae5248287bc87e6502e3191b256,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/inhand-left.png,40edc7c8cf831a5c28d42d5e4496548134b3e7a7,4d441c1147a9959ce6ae629d2310f742ad1e84e9,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/inhand-right.png,41ed16963fc83519c28d080c4efcbf6c6afc1054,2e704d6378837293acf028766d08767b56b9e779,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/mag-0.png,aa8c6d56832bd81f7a0c9da56fb3ae9d5d4f98e3,388b748dcb62834ff38a050b62b25496e5934244,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/meta.json,acde287fc7ea4644a894a3ee711873c141225fc1,bdf5a2cf42ee55890279ea4cab03d32e6ae55e9f,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/wielded-inhand-left.png,96fbd0e19aec5881af22a413aa81be96004cdca8,4d441c1147a9959ce6ae629d2310f742ad1e84e9,different
-M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/wielded-inhand-right.png,8b6d0012097e4c44633b05aa879d48b7aee0be04,2e704d6378837293acf028766d08767b56b9e779,different
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/alt-2-mag-0.png,,,deleted at source tip
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/alt-mag-0.png,,,deleted at source tip
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/base.png,c604be9ec147b9a745df2d0bb595f5ae5ba92022,c604be9ec147b9a745df2d0bb595f5ae5ba92022,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/bolt-open.png,00ae69b25f5a1d215ad7a5e8fe47df43756aac34,00ae69b25f5a1d215ad7a5e8fe47df43756aac34,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/equipped-BACKPACK.png,77a705e18093118c23e03eacbd5e0781eba17d76,77a705e18093118c23e03eacbd5e0781eba17d76,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/equipped-SUITSTORAGE.png,68a2495fa9f999e7ca6a600b201c9968c9bae55c,68a2495fa9f999e7ca6a600b201c9968c9bae55c,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/icon.png,f7805d2f6738cd13e2a32823fa2639fc0d225e69,f7805d2f6738cd13e2a32823fa2639fc0d225e69,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/inhand-left.png,522076ab5f2a931d3e335759fe14b9356271d277,522076ab5f2a931d3e335759fe14b9356271d277,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/inhand-right.png,659dd29b72c3defd1b724719a9536497a423cc52,659dd29b72c3defd1b724719a9536497a423cc52,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/mag-0.png,aa8c6d56832bd81f7a0c9da56fb3ae9d5d4f98e3,aa8c6d56832bd81f7a0c9da56fb3ae9d5d4f98e3,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/meta.json,eda98905086c760ecc7e5616835d84ad2e7136d1,eda98905086c760ecc7e5616835d84ad2e7136d1,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/stripes.png,,,deleted at source tip
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/wielded-inhand-left.png,5589b2383dc610cca682273603e377ae9bd7a3f6,5589b2383dc610cca682273603e377ae9bd7a3f6,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi/wielded-inhand-right.png,afd2312d6e6e9c7147a76fd70e28287f8e4f09e1,afd2312d6e6e9c7147a76fd70e28287f8e4f09e1,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/base.png,58c682bab41bd01dcb69d32f9adbc9c655c58921,58c682bab41bd01dcb69d32f9adbc9c655c58921,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/bolt-open.png,590d623b0ad955188104ce50b205c04540f253a8,590d623b0ad955188104ce50b205c04540f253a8,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/equipped-BACKPACK.png,8215031d10d2d2c845cfab71a15a5aa86bc7d98d,8215031d10d2d2c845cfab71a15a5aa86bc7d98d,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/equipped-SUITSTORAGE.png,2d88bdd221bad538c6666eb7c077f1e363aac34c,2d88bdd221bad538c6666eb7c077f1e363aac34c,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/holosight.png,897629d013e6352a2980265bc33f627f1b00b6fe,897629d013e6352a2980265bc33f627f1b00b6fe,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/icon.png,2e3b0a323a02147071be97c1c87238ea1c2ab165,2e3b0a323a02147071be97c1c87238ea1c2ab165,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/inhand-left.png,73b5b2742a7edde2bf1608dfc6c4da24cb71aa7a,73b5b2742a7edde2bf1608dfc6c4da24cb71aa7a,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/inhand-right.png,512975543c780ef0f3f686463e2fce4a493f773d,512975543c780ef0f3f686463e2fce4a493f773d,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/mag-0.png,408555b7235bcdcb382404054e6531dfdc37eccd,408555b7235bcdcb382404054e6531dfdc37eccd,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/meta.json,f3be746cef6a2061984e419ff20bacede0f34561,f3be746cef6a2061984e419ff20bacede0f34561,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/stripes.png,,,deleted at source tip
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/supp.png,8b82517f9ab19328547088cbbd548b013166e29b,8b82517f9ab19328547088cbbd548b013166e29b,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/wielded-inhand-left.png,a8d2680848f136c07a879178326c43b8b4ce8cc3,a8d2680848f136c07a879178326c43b8b4ce8cc3,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36C.rsi/wielded-inhand-right.png,dfaf3f81486b9246620b61a30f6bc10aec550cc2,dfaf3f81486b9246620b61a30f6bc10aec550cc2,identical
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/alt-2-mag-0.png,,,deleted at source tip
+D,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/alt-mag-0.png,,,deleted at source tip
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/base.png,07349c46b99cb1e9fbbaf56d9fb42d6a6663082d,07349c46b99cb1e9fbbaf56d9fb42d6a6663082d,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/bolt-open.png,34cbbd0839bca949c995b5e256b072dfcdda72fb,34cbbd0839bca949c995b5e256b072dfcdda72fb,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/equipped-BACKPACK.png,1a64b87477c0793a9bbeeb2e8861424950af0305,1a64b87477c0793a9bbeeb2e8861424950af0305,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/equipped-SUITSTORAGE.png,4657d02990187ebff9feb3dca1fa28dee63ee827,4657d02990187ebff9feb3dca1fa28dee63ee827,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/holosight.png,2212e022d486e72e1f5a5c866ae789bcf3b82446,2212e022d486e72e1f5a5c866ae789bcf3b82446,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/icon.png,2e64ad82878ba67c1d0bb7b220573dd6661d5863,2e64ad82878ba67c1d0bb7b220573dd6661d5863,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/inhand-left.png,40edc7c8cf831a5c28d42d5e4496548134b3e7a7,40edc7c8cf831a5c28d42d5e4496548134b3e7a7,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/inhand-right.png,41ed16963fc83519c28d080c4efcbf6c6afc1054,41ed16963fc83519c28d080c4efcbf6c6afc1054,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/mag-0.png,aa8c6d56832bd81f7a0c9da56fb3ae9d5d4f98e3,aa8c6d56832bd81f7a0c9da56fb3ae9d5d4f98e3,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/meta.json,acde287fc7ea4644a894a3ee711873c141225fc1,acde287fc7ea4644a894a3ee711873c141225fc1,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/wielded-inhand-left.png,96fbd0e19aec5881af22a413aa81be96004cdca8,96fbd0e19aec5881af22a413aa81be96004cdca8,identical
+M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/Rifles/G36K.rsi/wielded-inhand-right.png,8b6d0012097e4c44633b05aa879d48b7aee0be04,8b6d0012097e4c44633b05aa879d48b7aee0be04,identical
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Saiga9.rsi/base.png,259382228507ce71ad8ed4163bd963197684f014,,no same path
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Saiga9.rsi/bolt-open.png,a869bb8fa12e3c119a5c532725ddd8d9cc2a8198,,no same path
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Saiga9.rsi/equipped-BACKPACK.png,a336b0e655ec663f0826816709c7871711c67832,,no same path
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Saiga9.rsi/icon.png,3735583ee468361d04d12490baf83ef817e351ac,,no same path
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Saiga9.rsi/mag-0.png,f18a05362a56e9abfe9ca78551a4a757b806d234,,no same path
 A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Saiga9.rsi/meta.json,d8ef6b6f362eb6c969f71a58063c8a471045e84b,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/base.png,8c69d7e65af5f7cf5e506ecb341b6ebeeda9313b,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/bolt-open.png,c1f008071a46dd5deaf6fd0562dc460726d583f4,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/equipped-BACKPACK.png,8db0de5c3ecb3640f448805e1604e394fbeb9573,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/equipped-SUITSTORAGE.png,669c61f461de48df4d0e0cc54b7831d094bf61c5,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/icon.png,8bf3f3882af11e98167f04b1a81b51910c7613ed,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/inhand-left.png,b1c4ba2acde2bcc64e4965ae38707beb32ad7776,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/inhand-right.png,137aaef66a16ccc774c17f79a77e435c5189f802,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-0.png,5bce828353b32c006f30222057be94af55f4cc84,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-1.png,e3caf465ccd82a6450702e142d9ba771a8ae88c6,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-2.png,ee2cbe15e7070256e7d6010942b91175820d3255,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-3.png,30fb9b961b6efde485aae4a05a36022345f9bd5f,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-4.png,0f43a92d07ea86c6ed60a56fc76dcd755b3543e9,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-5.png,eca9ac810b659cbbbdbc9065132297575cce86be,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-6.png,ae7da85f463a854c807a873a85ca9d0a13714539,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-7.png,e41f771eeaf22a6966cc515efb126b0f001a3b86,,no same path
-A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/meta.json,7a64593c22de7189c558a6e741a5d52fb5a0560b,,no same path
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/base.png,8c69d7e65af5f7cf5e506ecb341b6ebeeda9313b,8c69d7e65af5f7cf5e506ecb341b6ebeeda9313b,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/bolt-open.png,c1f008071a46dd5deaf6fd0562dc460726d583f4,c1f008071a46dd5deaf6fd0562dc460726d583f4,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/equipped-BACKPACK.png,8db0de5c3ecb3640f448805e1604e394fbeb9573,8db0de5c3ecb3640f448805e1604e394fbeb9573,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/equipped-SUITSTORAGE.png,669c61f461de48df4d0e0cc54b7831d094bf61c5,669c61f461de48df4d0e0cc54b7831d094bf61c5,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/icon.png,8bf3f3882af11e98167f04b1a81b51910c7613ed,8bf3f3882af11e98167f04b1a81b51910c7613ed,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/inhand-left.png,b1c4ba2acde2bcc64e4965ae38707beb32ad7776,b1c4ba2acde2bcc64e4965ae38707beb32ad7776,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/inhand-right.png,137aaef66a16ccc774c17f79a77e435c5189f802,137aaef66a16ccc774c17f79a77e435c5189f802,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-0.png,5bce828353b32c006f30222057be94af55f4cc84,5bce828353b32c006f30222057be94af55f4cc84,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-1.png,e3caf465ccd82a6450702e142d9ba771a8ae88c6,e3caf465ccd82a6450702e142d9ba771a8ae88c6,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-2.png,ee2cbe15e7070256e7d6010942b91175820d3255,ee2cbe15e7070256e7d6010942b91175820d3255,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-3.png,30fb9b961b6efde485aae4a05a36022345f9bd5f,30fb9b961b6efde485aae4a05a36022345f9bd5f,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-4.png,0f43a92d07ea86c6ed60a56fc76dcd755b3543e9,0f43a92d07ea86c6ed60a56fc76dcd755b3543e9,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-5.png,eca9ac810b659cbbbdbc9065132297575cce86be,eca9ac810b659cbbbdbc9065132297575cce86be,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-6.png,ae7da85f463a854c807a873a85ca9d0a13714539,ae7da85f463a854c807a873a85ca9d0a13714539,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/mag-7.png,e41f771eeaf22a6966cc515efb126b0f001a3b86,e41f771eeaf22a6966cc515efb126b0f001a3b86,identical
+A,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/UMP45.rsi/meta.json,7a64593c22de7189c558a6e741a5d52fb5a0560b,7a64593c22de7189c558a6e741a5d52fb5a0560b,identical
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Vityaz.rsi/base.png,216ef8d0a3bb3edc7c0b6be834607df1bbe0e317,ebb8515ff37708f0cff461b90abdcd4fbb4c9ddf,different
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Vityaz.rsi/bolt-open.png,abbf9e6f1c11c9d2506e2e0b38c2418519802a0a,9dbd9b8d338d60bcb6521ad58ca17c7018028b2e,different
 M,Resources/Textures/_Battlefield14/Objects/Weapons/Guns/SMGs/Vityaz.rsi/icon.png,75d520115238299713caa74541f8d466c81565c3,522956d4ec6b37af1cd298dcddbfdc31a2dd1fe7,different

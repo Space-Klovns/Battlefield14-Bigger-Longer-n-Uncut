@@ -10,8 +10,8 @@ ec70c02e45cfb5057c54ce09c953779745883b67,2026-12-05,Merge pull request #678 from
 a73d4d83a82243aa3036ea1b3ca263419fe975df,2026-12-04,fix shit,9,1,1,6,1,semantic review required
 8c0cfb955d5106ad693c917bebdb43a6b33e195d,2026-12-04,Port content to RobustToolbox v297.0.1,717,4,495,218,0,semantic review required
 44ba6b740e83a6cc200db4dbac11d88335280897,2026-12-04,Update RobustToolbox to v297.0.1,30,2,25,1,2,semantic review required
-8ca5dab847a61b1fd9eadbd55b6c3345ca2e00d3,2026-12-05,Merge pull request #677 from PunishedJoe/bro,30,0,14,15,1,semantic review required
-ceb127ca2eac13ebe4fba81cc5c02148023ba08b,2026-12-05,G36C sprite improvement TDM loadout,20,0,14,5,1,semantic review required
+8ca5dab847a61b1fd9eadbd55b6c3345ca2e00d3,2026-12-05,Merge pull request #677 from PunishedJoe/bro,30,13,1,15,1,semantic review required
+ceb127ca2eac13ebe4fba81cc5c02148023ba08b,2026-12-05,G36C sprite improvement TDM loadout,20,13,1,5,1,semantic review required
 ba8d10995ebdbd40c4b40b27f838c047935ccec7,2026-12-04,Merge pull request #676 from PunishedJoe/bro,30,0,2,27,1,semantic review required
 be62fa97f8b6314da4af1739fbbd90e77795d31a,2026-12-04,locale,2,0,0,2,0,semantic review required
 6fa34daa00051ee5b294555609491975364c4b02,2026-12-04,Webbing rework Belt boxes no longer list their caliber in their name,19,0,2,16,1,semantic review required
@@ -31,21 +31,21 @@ f75fe0787f9cad23769a3a6458eddfe3bc5ab462,2026-12-03,AK-12 prototype,10,5,1,4,0,s
 9dae7099a97c74ddaf6deb6992cee7d246257e14,2026-11-30,MANPADS on ODP Cassius,5,0,4,1,0,semantic review required
 6a66a897e6cfdd4379e002957aa06c39ffb90e12,2026-11-29,Merge pull request #669 from PunishedJoe/bro,24,0,2,22,0,semantic review required
 a5fd92593e6457e80c6201b910f12e416618c0a2,2026-11-29,UMP45 sounds cruelsoft for USSF boarder,14,0,2,12,0,semantic review required
-62c8124389e21296d2dee6cef7c440d601d74fc7,2026-11-29,Merge pull request #668 from PunishedJoe/bro,25,0,13,10,2,semantic review required
-1b1982ff43d763d4cfc30ae50c20e1f24e98e3d4,2026-11-29,G36K sprite update webbing now depends on jumpsuit,15,0,13,0,2,semantic review required
+62c8124389e21296d2dee6cef7c440d601d74fc7,2026-11-29,Merge pull request #668 from PunishedJoe/bro,25,12,1,10,2,semantic review required
+1b1982ff43d763d4cfc30ae50c20e1f24e98e3d4,2026-11-29,G36K sprite update webbing now depends on jumpsuit,15,12,1,0,2,semantic review required
 b0932cfd2912d78ce97a4a8439e08063f9304f1d,2026-11-28,Merge pull request #667 from WillyBillyGilly/funnythingoalgo,10,0,0,10,0,semantic review required
 8947f255025916b4598ed7481188e5e79d969a2b,2026-11-27,the thing,10,0,0,10,0,semantic review required
-9969b028a5482fcfbb4a434d7ea6e2c8159eeae5,2026-11-27,Merge pull request #666 from PunishedJoe/bro,32,10,14,2,6,semantic review required
-e537c301406f4efa7841b919258995ae6936a763,2026-11-27,Updates MG36 sprites Adds desert combat gloves Combat gloves no longer have five percent stamresist,32,10,14,2,6,semantic review required
-b6d419635a7ce38357ce00cfdec7ddeb272d2613,2026-11-27,Merge pull request #665 from PunishedJoe/bro,44,0,5,38,1,semantic review required
+9969b028a5482fcfbb4a434d7ea6e2c8159eeae5,2026-11-27,Merge pull request #666 from PunishedJoe/bro,32,22,2,2,6,semantic review required
+e537c301406f4efa7841b919258995ae6936a763,2026-11-27,Updates MG36 sprites Adds desert combat gloves Combat gloves no longer have five percent stamresist,32,22,2,2,6,semantic review required
+b6d419635a7ce38357ce00cfdec7ddeb272d2613,2026-11-27,Merge pull request #665 from PunishedJoe/bro,44,26,5,12,1,semantic review required
 8b6dd327806f95c9c4f8b5c3fe2af3df9a62800e,2026-11-27,Now in map loot,1,0,0,1,0,semantic review required
 cb32a706ed3f04c289d9415e6a59c6748260b45a,2026-11-27,cruelsoft,8,0,1,7,0,semantic review required
-cd3cfa70583265a8946176d8e9290baddce83ca7,2026-11-27,UMP45,36,0,4,31,1,semantic review required
+cd3cfa70583265a8946176d8e9290baddce83ca7,2026-11-27,UMP45,36,26,4,5,1,semantic review required
 8819aa9211e9ba73781e5e990a08f44c8e677737,2026-11-25,Merge pull request #664 from PunishedJoe/bro,7,0,2,3,2,semantic review required
 6903239ecbe5725f4207c34158978328270ab047,2026-11-25,roundstart now uses a collection,7,0,2,3,2,semantic review required
 6e395cd4ade0c898b92d4de39d5d0146a38c9ecf,2026-11-25,Merge pull request #663 from PunishedJoe/bro,3,0,0,3,0,semantic review required
 938e62c61deb0a8f301de14d47355315769184a7,2026-11-25,bengalsk fix,3,0,0,2,1,semantic review required
 7247a3941d5b472f01552c404ee721f5f129ad04,2026-11-25,ODP cassius update,2,0,0,1,1,semantic review required
-bb5fe2e5bb2d9f982ee3ef5987189a0274b249b0,2026-11-18,Merge pull request #662 from PunishedJoe/bro,15,0,11,1,3,semantic review required
-cf99353900020954321d6464991c9bf94c7ef67e,2026-11-18,G36 resprite,14,0,11,0,3,semantic review required
+bb5fe2e5bb2d9f982ee3ef5987189a0274b249b0,2026-11-18,Merge pull request #662 from PunishedJoe/bro,15,11,0,1,3,semantic review required
+cf99353900020954321d6464991c9bf94c7ef67e,2026-11-18,G36 resprite,14,11,0,0,3,semantic review required
 4fcc70cd6a013eb38a166bfc905b8e029dd8830c,2026-11-18,ODP cassius update,1,0,0,1,0,semantic review required
