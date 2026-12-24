@@ -47,3 +47,13 @@
     magState: mag
     steps: 8
     zeroVisible: false
+
+- type: entity
+  id: BF14MagazineRifleM42A5HEAP
+  name: "M42A5 magazine (HEAP)"
+  description: "Feeds 4.73x33mm caseless."
+  parent: BF14MagazineRifleM42A5
+  components:
+  - type: BallisticAmmoProvider
+    proto: BF14CartridgeRifle473x33HEAP
+    capacity: 99

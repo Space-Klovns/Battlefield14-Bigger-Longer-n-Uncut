@@ -129,7 +129,6 @@
         Heat: 0.9
 
 #region .408 CheyTac
-
 - type: entity
   id: BF14BulletRifle408CT
   name: bullet (.408 CT)

@@ -9,10 +9,16 @@
   tileBreakIntensity: [0, 10, 30]
   tileBreakRerollReduction: 20
   lightColor: Orange
-  texturePath: /Textures/Effects/fire.rsi
-  fireStates: 3
-  fireStacks: 2.5 # KS14
-  temperature: 800
+  texturePath: /Textures/_RMC14/Effects/fog.rsi # BF14
+  fireStates: 1
+  sound: # BF14
+    collection: CivExplosion
+  smallSound:
+     collection: CivExplosionSmall
+  soundFar:
+     collection: CivExplosionDistant
+  smallSoundFar:
+     collection: CivExplosionDistantFar
 
 - type: explosion
   id: DemolitionCharge
@@ -26,8 +32,16 @@
   tileBreakIntensity: [ 0, 10, 30 ]
   tileBreakRerollReduction: 20
   lightColor: Orange
-  texturePath: /Textures/Effects/fire.rsi
-  fireStates: 3
+  texturePath: /Textures/_RMC14/Effects/fog.rsi # BF14
+  fireStates: 1
+  sound: # BF14
+    collection: CivExplosion
+  smallSound:
+     collection: CivExplosionSmall
+  soundFar:
+     collection: CivExplosionDistant
+  smallSoundFar:
+     collection: CivExplosionDistantFar
   temperature: 800
 
 - type: explosion
@@ -43,8 +57,16 @@
   tileBreakRerollReduction: 30
   intensityPerState: 20
   lightColor: Orange
-  texturePath: /Textures/Effects/fire.rsi
-  fireStates: 3
+  texturePath: /Textures/_RMC14/Effects/fog.rsi # BF14
+  fireStates: 1
+  sound: # BF14
+    collection: CivExplosion
+  smallSound:
+     collection: CivExplosionSmall
+  soundFar:
+     collection: CivExplosionDistant
+  smallSoundFar:
+     collection: CivExplosionDistantFar
   temperature: 800
 
 - type: explosion
@@ -85,8 +107,16 @@
   tileBreakIntensity: [0, 10, 30]
   tileBreakRerollReduction: 20
   lightColor: Orange
-  texturePath: /Textures/Effects/fire.rsi
-  fireStates: 3
+  texturePath: /Textures/_RMC14/Effects/fog.rsi # BF14
+  fireStates: 1
+  sound: # BF14
+    collection: CivExplosion
+  smallSound:
+     collection: CivExplosionSmall
+  soundFar:
+     collection: CivExplosionDistant
+  smallSoundFar:
+     collection: CivExplosionDistantFar
   temperature: 800
 
 - type: explosion
@@ -102,8 +132,16 @@
   tileBreakRerollReduction: 3
   intensityPerState: 20
   lightColor: Orange
-  texturePath: /Textures/Effects/fire.rsi
-  fireStates: 3
+  texturePath: /Textures/_RMC14/Effects/fog.rsi # BF14
+  fireStates: 1
+  sound: # BF14
+    collection: CivExplosion
+  smallSound:
+     collection: CivExplosionSmall
+  soundFar:
+     collection: CivExplosionDistant
+  smallSoundFar:
+     collection: CivExplosionDistantFar
   temperature: 800
 
 - type: explosion
@@ -119,8 +157,16 @@
   tileBreakRerollReduction: 10
   intensityPerState: 20
   lightColor: Orange
-  texturePath: /Textures/Effects/fire.rsi
-  fireStates: 3
+  texturePath: /Textures/_RMC14/Effects/fog.rsi # BF14
+  fireStates: 1
+  sound: # BF14
+    collection: CivExplosion
+  smallSound:
+     collection: CivExplosionSmall
+  soundFar:
+     collection: CivExplosionDistant
+  smallSoundFar:
+     collection: CivExplosionDistantFar
   temperature: 800
 
 - type: explosion
@@ -135,3 +181,11 @@
   fireStates: 3
   fireStacks: 4 # KS14: 2 -> 4
   temperature: 1500
+  sound: # BF14
+    collection: CivExplosionGrenade
+  smallSound: 
+     collection: CivExplosionGrenade
+  soundFar: 
+     collection: CivExplosionDistant
+  smallSoundFar: 
+     collection: CivExplosionDistantFar
