@@ -52,6 +52,17 @@
     blacklist:
       tags:
       - BF14Magazine
+      - MagazineGrenade
+      - MagazineLightRifle
+      - MagazineLightRifleBox
+      - MagazineMagnum
+      - MagazinePistol
+      - MagazinePistolCaselessRifle
+      - MagazinePistolHighCapacity
+      - MagazinePistolSubMachineGun
+      - MagazinePistolSubMachineGunTopMounted
+      - MagazineRifle
+      - MagazineShotgun
       - BF14Grenade
       - Grenade
       - BF14BreachingCharge
