@@ -1,0 +1,46 @@
+- type: entity
+  parent: ToolboxBase
+  id: BF14WeaponCaseLong
+  name: weapon case
+  description: A reinforced casing for storing long weapons and accessories.
+  suffix: Long
+  components:
+  - type: Sprite
+    sprite: _NF/Objects/Storage/Cases/guncaselong.rsi
+    layers:
+    - map: [ base ]
+      state: icon
+    - state: unshaded
+      shader: unshaded
+  - type: Item
+    sprite: _NF/Objects/Storage/Cases/guncaselong.rsi
+    size: Huge
+    shape:
+    - 0,0,5,3
+  - type: Storage
+    maxItemSize: Huge
+    grid:
+    - 0,0,4,3
+    - 6,0,7,3
+    whitelist:
+      components:
+      - Gun
+      - BallisticAmmoProvider
+      - Projectile
+      - CartridgeAmmo
+      - PowerCell
+      - MeleeWeapon
+      - Blocking
+      tags:
+      - Cartridge
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEUMP45
+  suffix: UMP45
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunDEUMP45
+    - id: BF14MagazineSubmachinegunUMP45
+      amount: 5
