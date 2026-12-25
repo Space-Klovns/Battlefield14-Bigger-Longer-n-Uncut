@@ -93,6 +93,8 @@ public sealed class BF14InventorySlotsTest : GameTest
             Assert.That(storage.CanInsert(vest, magazine, out _), Is.False);
             Assert.That(storage.CanInsert(vest, glowstick, out _), Is.True);
             Assert.That(inventory.TryEquip(human, SSpawnAtPosition("BF14TestSlotJumpsuit", origin), "jumpsuit", silent: true, force: true), Is.True);
+            var oldPouch = SSpawnAtPosition("BF14PouchFirstAid", origin);
+            Assert.That(inventory.TryEquip(human, oldPouch, "webbing", silent: true), Is.False);
             Assert.That(inventory.TryEquip(human, vest, "webbing", silent: true), Is.True);
 
             var filled = SSpawnAtPosition("BF14ClothingWebbingVestBlackFilledGlowsticksGreen", origin);

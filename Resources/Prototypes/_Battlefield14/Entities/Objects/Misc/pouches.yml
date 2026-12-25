@@ -7,9 +7,6 @@
     sprite: _Battlefield14/Objects/Misc/pouches.rsi
     layers:
       - state: utility
-  - type: Clothing
-    slots: WEBBING
-    quickEquip: false
   - type: Item
     size: Small
     shape:
