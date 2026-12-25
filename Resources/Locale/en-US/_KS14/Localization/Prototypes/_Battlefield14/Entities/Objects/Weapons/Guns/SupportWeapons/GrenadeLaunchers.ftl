@@ -5,6 +5,13 @@ ent-BF14WeaponGrenadeLauncherUSM320 = M320
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\Guns\SupportWeapons\GrenadeLaunchers.yml
 ent-BF14WeaponGrenadeLauncherUSM320Illumination = M320
     .desc = { ent-BF14WeaponGrenadeLauncherUSM320.desc }
+
+ent-BF14WeaponGrenadeLauncherUSM320HE = M320
+    .desc = { ent-BF14WeaponGrenadeLauncherUSM320.desc }
+ent-BF14WeaponGrenadeLauncherUSM320HEDP = M320
+    .desc = { ent-BF14WeaponGrenadeLauncherUSM320.desc }
+ent-BF14WeaponGrenadeLauncherUSM320Frag = M320
+    .desc = { ent-BF14WeaponGrenadeLauncherUSM320.desc }
     .suffix = loaded, Flare
 
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\Guns\SupportWeapons\GrenadeLaunchers.yml

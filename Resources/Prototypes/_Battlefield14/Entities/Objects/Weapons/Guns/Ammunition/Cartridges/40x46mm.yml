@@ -1,4 +1,99 @@
 - type: entity
+  id: BF14BaseCartridge40x46Explosive
+  parent: BF14BaseCartridge40x46
+  abstract: true
+  components:
+  - type: Item
+    size: Small
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/40x46.rsi
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+  - type: StaticPrice
+    price: 1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:ExplodeBehavior
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 20
+    intensitySlope: 3
+    totalIntensity: 2
+  - type: ExplodeOnTrigger
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
+
+- type: entity
+  id: BF14Cartridge40x46mmFrag
+  parent: BF14BaseCartridge40x46Explosive
+  name: cartridge (40x46mm fragmentation)
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge40x46mmFrag
+    - BF14Cartridge40x46mmGrenade
+  - type: CartridgeAmmo
+    proto: BF14Bullet40x46mmFragArmingDistance
+
+- type: entity
+  id: BF14Cartridge40x46mmHE
+  parent: BF14BaseCartridge40x46Explosive
+  name: cartridge (40x46mm HE)
+  description: NATO standard 40mm grenade, used from underbarrel grenade launchers to mounted AGLs. Designation M406. Has a minimum arming distance of 5 tiles.
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge40x46mmHE
+    - BF14Cartridge40x46mmGrenade
+  - type: CartridgeAmmo
+    proto: BF14Bullet40x46mmHEArmingDistance
+
+- type: entity
+  id: BF14Cartridge40x46mmHEDP
+  parent: BF14BaseCartridge40x46Explosive
+  name: cartridge (40x46mm HEDP)
+  description: An anti-structure grenade with a small shaped charge. Designation M433. Has a minimum arming distance of 5 tiles.
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge40x46mmHEDP
+    - BF14Cartridge40x46mmGrenade
+  - type: CartridgeAmmo
+    proto: BF14Bullet40x46mmHEDPArmingDistance
+  - type: Explosive
+    totalIntensity: 2.5
+
+- type: entity
+  id: BF14Cartridge40x46mmChemicalSmokeInfantry
+  parent: BF14BaseCartridge40x46Explosive
+  name: cartridge (40x46mm CS gas)
+  description: A CS gas grenade for non-lethal incapacitation. Designation M651.
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Cartridge40x46mmChemicalSmoke
+    - BF14Cartridge40x46mmGrenade
+  - type: CartridgeAmmo
+    proto: BF14Bullet40x46mmChemicalSmokeInfantry
+  - type: Explosive
+    totalIntensity: 1.5
+
+- type: entity
   id: BF14Cartridge40x46mmMPAPERS
   name: cartridge (40x46mm MP-APERS)
   parent: BF14BaseCartridge40x46

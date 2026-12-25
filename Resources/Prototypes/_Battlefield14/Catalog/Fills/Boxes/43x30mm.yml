@@ -1,0 +1,46 @@
+- type: entity
+  parent: BoxMagazine
+  id: BF14BoxMagazine43x30HEFrag
+  name: box of 43x30mm HE-Frag grenades
+  description: A box full of high explosive fragmenting 43x30mm grenades.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,3,3
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge43x30mmHEFrag
+      amount: 8
+
+- type: entity
+  parent: BF14BoxMagazine43x30HEFrag
+  id: BF14BoxMagazine43x30Thermobaric
+  name: box of 43x30mm thermobaric grenades
+  description: A box full of thermobaric 43x30mm grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge43x30mmThermobaric
+      amount: 8
+
+- type: entity
+  parent: BF14BoxMagazine43x30HEFrag
+  id: BF14BoxMagazine43x30ChemicalSmoke
+  name: box of 43x30mm CS gas grenades
+  description: A box full of CS gas 43x30mm grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge43x30mmChemicalSmoke
+      amount: 8
+
+- type: entity
+  parent: BF14BoxMagazine43x30HEFrag
+  id: BF14BoxMagazine43x30Illumination
+  name: box of 43x30mm illumination grenades
+  description: A box full of illuminating 43x30mm grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge43x30mmIllumination
+      amount: 8

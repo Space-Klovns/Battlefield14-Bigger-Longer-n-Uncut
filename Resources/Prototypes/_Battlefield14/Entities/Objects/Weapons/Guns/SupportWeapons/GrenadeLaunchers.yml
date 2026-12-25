@@ -48,6 +48,54 @@
         variation: 0.125
 
 - type: entity
+  parent: BF14WeaponGrenadeLauncherUSM320
+  id: BF14WeaponGrenadeLauncherUSM320HE
+  suffix: loaded, HE
+  components:
+  - type: ItemSlots
+    slots:
+      gun_chamber:
+        startingItem: BF14Cartridge40x46mmHE
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/M320/gl_insert.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/M320/gl_remove.ogg
+        whitelist:
+          tags:
+          - BF14Cartridge40x46mmGrenade
+        whitelistFailPopup: gun-magazine-whitelist-fail
+
+- type: entity
+  parent: BF14WeaponGrenadeLauncherUSM320
+  id: BF14WeaponGrenadeLauncherUSM320HEDP
+  suffix: loaded, HEDP
+  components:
+  - type: ItemSlots
+    slots:
+      gun_chamber:
+        startingItem: BF14Cartridge40x46mmHEDP
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/M320/gl_insert.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/M320/gl_remove.ogg
+        whitelist:
+          tags:
+          - BF14Cartridge40x46mmGrenade
+        whitelistFailPopup: gun-magazine-whitelist-fail
+
+- type: entity
+  parent: BF14WeaponGrenadeLauncherUSM320
+  id: BF14WeaponGrenadeLauncherUSM320Frag
+  suffix: loaded, Frag
+  components:
+  - type: ItemSlots
+    slots:
+      gun_chamber:
+        startingItem: BF14Cartridge40x46mmFrag
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/M320/gl_insert.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/M320/gl_remove.ogg
+        whitelist:
+          tags:
+          - BF14Cartridge40x46mmGrenade
+        whitelistFailPopup: gun-magazine-whitelist-fail
+
+- type: entity
   name: M320
   parent: BF14WeaponGrenadeLauncherUSM320
   id: BF14WeaponGrenadeLauncherUSM320Illumination

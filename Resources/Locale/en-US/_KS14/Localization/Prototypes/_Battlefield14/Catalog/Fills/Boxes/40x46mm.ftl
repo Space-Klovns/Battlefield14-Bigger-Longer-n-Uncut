@@ -1,0 +1,14 @@
+ent-BF14BoxMagazine40x46HE = box of 40x46 HE grenades
+    .desc = A box full of high explosive 40x46mm grenades.
+ent-BF14BoxMagazine40x46HEDP = box of 40x46 HEDP grenades
+    .desc = A box full of high explosive dual purpose 40x46mm grenades.
+ent-BF14BoxMagazine40x46Frag = box of 40x46 frag grenades
+    .desc = A box full of fragmenting 40x46mm grenades.
+ent-BF14BoxMagazine40x46Mixed = box of mixed 40x46 grenades
+    .desc = A box full of fragmenting and high explosive 40x46mm grenades.
+ent-BF14BoxMagazine40x46ChemicalSmoke = box of 40x46 CS smoke grenades
+    .desc = A box full of CS gas loaded 40x46mm grenades.
+ent-BF14BoxMagazine40x46mmMPAPERS = box of 40x46 MP-APERS grenades
+    .desc = A box full of 40x46mm multiple projectile shells.
+ent-BF14BoxMagazine40x46mmIllumination = box of 40x46 illumination rounds
+    .desc = A box full of 40x46mm illumination flare shells.

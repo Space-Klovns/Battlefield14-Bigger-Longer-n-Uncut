@@ -1,0 +1,81 @@
+- type: entity
+  parent: BoxMagazine
+  id: BF14BoxMagazine40x46HE
+  name: box of 40x46 HE grenades
+  description: A box full of high explosive 40x46mm grenades.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,3,3
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmHE
+      amount: 8
+
+- type: entity
+  parent: BF14BoxMagazine40x46HE
+  id: BF14BoxMagazine40x46HEDP
+  name: box of 40x46 HEDP grenades
+  description: A box full of high explosive dual purpose 40x46mm grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmHEDP
+      amount: 8
+
+- type: entity
+  parent: BF14BoxMagazine40x46HE
+  id: BF14BoxMagazine40x46Frag
+  name: box of 40x46 frag grenades
+  description: A box full of fragmenting 40x46mm grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmFrag
+      amount: 8
+
+- type: entity
+  parent: BF14BoxMagazine40x46HE
+  id: BF14BoxMagazine40x46Mixed
+  name: box of mixed 40x46 grenades
+  description: A box full of fragmenting and high explosive 40x46mm grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmHE
+      amount: 4
+    - id: BF14Cartridge40x46mmFrag
+      amount: 4
+
+- type: entity
+  parent: BF14BoxMagazine40x46HE
+  id: BF14BoxMagazine40x46ChemicalSmoke
+  name: box of 40x46 CS smoke grenades
+  description: A box full of CS gas loaded 40x46mm grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmChemicalSmokeInfantry
+      amount: 8
+
+- type: entity
+  parent: BF14BoxMagazine40x46HE
+  id: BF14BoxMagazine40x46mmMPAPERS
+  name: box of 40x46 MP-APERS grenades
+  description: A box full of 40x46mm multiple projectile shells.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmMPAPERS
+      amount: 8
+
+- type: entity
+  parent: BF14BoxMagazine40x46HE
+  id: BF14BoxMagazine40x46mmIllumination
+  name: box of 40x46 illumination rounds
+  description: A box full of 40x46mm illumination flare shells.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmIllumination
+      amount: 8
