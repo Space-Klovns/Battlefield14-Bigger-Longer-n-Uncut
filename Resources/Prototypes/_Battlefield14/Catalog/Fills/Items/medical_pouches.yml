@@ -1,0 +1,58 @@
+- type: entity
+  parent: BF14PouchFirstAid
+  id: BF14PouchFirstAidFilled
+  suffix: Filled
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14GauzePacket
+    - id: BF14Ointment
+    - id: PillCanisterTricordrazine
+    - id: BF14Tourniquet
+    - id: PillCanisterIron
+    - id: BF14SyretteInaprovalineCapped
+
+- type: entity
+  parent: BF14PouchMedkit
+  id: BF14PouchMedkitFilled
+  suffix: Filled
+  components:
+  - type: StorageFill
+    contents:
+    - id: HandheldHealthAnalyzer
+    - id: BF14AdvancedTraumaKit
+    - id: BF14AdvancedBurnKit
+    - id: PillCanisterBicaridine
+    - id: PillCanisterKelotane
+    - id: PillCanisterTricordrazine
+    - id: BF14SyretteInaprovalineCapped
+
+- type: entity
+  parent: BF14PouchMedkit
+  id: BF14PouchMedkitFilledMarsoc
+  suffix: Filled, Marsoc
+  components:
+  - type: StorageFill
+    contents:
+    - id: HandheldHealthAnalyzer
+    - id: BF14AdvancedTraumaKit
+    - id: BF14AdvancedBurnKit
+    - id: BF14HyposprayFilledAdvanced
+    - id: BF14SyretteInaprovalineCapped
+    - id: PillCanisterTricordrazine
+    - id: BF14Tourniquet
+      amount: 2
+
+- type: entity
+  parent: BF14PouchFirstAidFilled
+  id: BF14PouchFirstAidFilledPACT
+  suffix: Filled, PACT
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14GauzePacketTan
+    - id: BF14Ointment
+    - id: PillCanisterTricordrazine
+    - id: BF14TourniquetEsmarch
+    - id: PillCanisterIron
+    - id: BF14SyretteInaprovalineCapped
