@@ -1,0 +1,757 @@
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSMAC10
+  suffix: MAC10
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunUSMAC10
+    - id: BF14MagazineSubmachinegunMAC10
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSMAC10Supp
+  suffix: MAC10 SUPP.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunUSMAC10Supp
+    - id: BF14MagazineSubmachinegunMAC10
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEMP5A4
+  suffix: MP5A4
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunDEMP5A4
+    - id: BF14MagazineSubmachinegunMP5
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEMP5A5
+  suffix: MP5A5
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunDEMP5A5
+    - id: BF14MagazineSubmachinegunMP5
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEMP5SD6
+  suffix: MP5SD6
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunDEMP5SD6
+    - id: BF14MagazineSubmachinegunMP5
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEMP7
+  suffix: MP7
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunDEMP7
+    - id: BF14MagazineSubmachinegunMP7
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSUSAS12
+  suffix: USAS-12
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunUSUSAS12
+    - id: BF14MagazineShotgunUSAS
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM14
+  suffix: M14
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSM14
+    - id: BF14MagazineRifleM14
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM16A1
+  suffix: M16A1
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSM16A1
+    - id: BF14MagazineRifleSTANAGShort
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM16A2
+  suffix: M16A2
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSM16A2
+    - id: BF14MagazineRifleSTANAG
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM16A3
+  suffix: M16A3
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSM16A3
+    - id: BF14MagazineRifleSTANAG
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM4A1
+  suffix: M4A1
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSM4A1
+    - id: BF14MagazineRifleSTANAG
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSCAR15
+  suffix: CAR-15
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSCAR15
+    - id: BF14MagazineRifleSTANAG
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSCAR15SUPP
+  suffix: CAR-15 SUPP.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSCAR15SUPP
+    - id: BF14MagazineRifleSTANAG
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSAR15
+  suffix: AR15
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSAR15
+    - id: BF14MagazineRifleSTANAG
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSAR15Police
+  suffix: AR15 Police
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSAR15Police
+    - id: BF14MagazineRifleSTANAG
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM30MRC
+  suffix: M-30 MR-C
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSM30MRC
+    - id: BF14MagazineRifleM30MRC
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM42A5
+  suffix: M42A5
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSM42A5
+    - id: BF14MagazineRifleM42A5
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSXM8
+  suffix: XM8
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSXM8
+    - id: BF14MagazineRifleG36
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSXM8Tan
+  suffix: XM8, tan
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSXM8Tan
+    - id: BF14MagazineRifleG36
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM249Para
+  suffix: M249 Para
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponMachineGunUSM249Para
+    - id: BF14MagazineBeltBoxM249
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM240B
+  suffix: M240B
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponMachineGunUSM240B
+    - id: BF14MagazineBeltBoxM240
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM60
+  suffix: M60
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponMachineGunUSM60
+    - id: BF14MagazineBeltBoxM60
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEG36
+  suffix: G36
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEG36
+    - id: BF14MagazineRifleG36
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEG36K
+  suffix: G36K
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEG36K
+    - id: BF14MagazineRifleG36
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEG36C
+  suffix: G36C
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEG36C
+    - id: BF14MagazineRifleG36
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEG3A3
+  suffix: G3A3
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEG3A3
+    - id: BF14MagazineRifleG3
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEG3A4
+  suffix: G3A4
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEG3A4
+    - id: BF14MagazineRifleG3
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEG3A3ZF
+  suffix: G3A3ZF
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEG3A3ZF
+    - id: BF14MagazineRifleG3
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEMPIKM
+  suffix: MPi-KM
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEMPIKM
+    - id: BF14MagazineRifleAKM
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEMPIKMS
+  suffix: MPi-KMS
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEMPIKMS
+    - id: BF14MagazineRifleAKM
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongBESCARL
+  suffix: SCAR-L
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleBESCARL
+    - id: BF14MagazineRifleSTANAG
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongBESCARH
+  suffix: SCAR-H
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleBESCARH
+    - id: BF14MagazineRifleSCARH
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongBEFAL
+  suffix: FAL
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleBEFAL
+    - id: BF14MagazineRifleFAL
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongBEFALPara
+  suffix: FAL PARA
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleBEFALPara
+    - id: BF14MagazineRifleFAL
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongBEP90
+  suffix: P90
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunBEP90
+    - id: BF14MagazineSubmachinegunP90
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongGBLeeEnfield
+  suffix: Lee Enfield No. 1 Mk III
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleGBLeeEnfield
+    - id: BF14MagazineRifleLeeEnfield
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongGBL1A1
+  suffix: L1A1
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleGBL1A1
+    - id: BF14MagazineRifleL1A1
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongGBAWM
+  suffix: AWM
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSniperGBAWM
+    - id: BF14MagazineSniperAWM
+      amount: 6
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongGBAWP
+  suffix: AWP
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSniperGBAWP
+    - id: BF14MagazineSniperAWP
+      amount: 6
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEG22A2
+  suffix: G22A2/AWM
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSniperDEG22A2
+    - id: BF14MagazineSniperAWM
+      amount: 6
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEMG3
+  suffix: MG3
+  components:
+  - type: Storage
+    grid:
+    - 0,0,7,3
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponMachineGunDEMG3
+    - id: BF14MagazineBeltBoxMG3Short
+      amount: 2
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongDEMG36
+  suffix: MG36
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleDEMG36
+    - id: BF14MagazineRifleG36DoubleDrumTracerRed
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUSR2MP
+  suffix: SR2MP
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunRUSR2MP
+    - id: BF14MagazineSubmachinegunSR2MP
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUPPsh41
+  suffix: PPsh41
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunRUPPsh41
+    - id: BF14MagazineSubmachinegunPPSh
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUVityaz
+  suffix: PP-19 Vityaz-SN
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunRUVityaz
+    - id: BF14MagazineSubmachinegunVityaz
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUKedr
+  suffix: PP-91 Kedr
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunRUKedr
+    - id: BF14MagazineSubmachinegunKedr
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUVlad
+  suffix: Vladistokyov
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunRUVlad
+    - id: BF14MagazineSubmachinegunMAC10
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUKSK
+  suffix: KS-K
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunRUKSK
+    - id: BF14MagazineShotgunKSK
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUAK74
+  suffix: AK-74
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRUAK74
+    - id: BF14MagazineRifleAK74
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUAKS74
+  suffix: AKS-74
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRUAKS74
+    - id: BF14MagazineRifleAK74
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUAK74M
+  suffix: AK-74M
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRUAK74M
+    - id: BF14MagazineRifleAK74Black
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUAK12
+  suffix: AK-12
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRUAK12
+    - id: BF14MagazineRifleAK12
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUAKS74U
+  suffix: AKS-74u
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRUAKS74U
+    - id: BF14MagazineRifleAK74
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUAKS74UB
+  suffix: AKS-74UB
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRUAKS74UB
+    - id: BF14MagazineRifleAK74
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUAN94
+  suffix: AN-94
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRUAN94
+    - id: BF14MagazineRifleAK74Black
+      amount: 5
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRURPK
+  suffix: RPK
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRURPK
+    - id: BF14MagazineRifleRPKTracerGreen
+      amount: 6
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRURPK74
+  suffix: RPK-74
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRURPK74
+    - id: BF14MagazineRifleRPK74TracerGreen
+      amount: 6
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRURPK74M
+  suffix: RPK-74M
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleRURPK74M
+    - id: BF14MagazineRifleRPK74BlackTracerGreen
+      amount: 6
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUPKM
+  suffix: PKM
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponMachineGunRUPKM
+    - id: BF14MagazineBeltBoxPKM
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRURP46
+  suffix: RP-46
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponMachineGunRURP46
+    - id: BF14MagazineBeltRP46
+      amount: 2
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongCMBOSIPRLMG
+  suffix: OSIPR-IAR
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleCMBLMG
+    - id: BF14MagazineBeltBoxAr2
+      amount: 2
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM870
+  suffix: M870
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunUSM870
+    - id: BF14ShellBox12GaugeBuckshot
+      amount: 2
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSM1014
+  suffix: M1014
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunUSM1014
+    - id: BF14ShellBox12GaugeBuckshot
+      amount: 2
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUSSPAS12
+  suffix: SPAS-12
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunUSSPAS12
+    - id: BF14ShellBox12GaugeBuckshot
+      amount: 2
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongUS1887Short
+  suffix: "1887 Shorty"
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunUS1887Short
+    - id: BF14ShellBox12GaugeBuckshot
+      amount: 2
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRURMB93
+  suffix: RMB-93
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunRURMB93
+    - id: BF14ShellBox12GaugeBuckshot
+      amount: 2
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUKS23M
+  suffix: KS-23M
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunRUKS23M
+    - id: BF14ShellBox4GaugeShrap10
+    - id: BF14ShellBox4GaugeShrap25
+
+- type: entity
+  parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseLongRUMP133
+  suffix: MP-133
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunRUMP133
+    - id: BF14ShellBox12GaugeBuckshot
+      amount: 2
+
