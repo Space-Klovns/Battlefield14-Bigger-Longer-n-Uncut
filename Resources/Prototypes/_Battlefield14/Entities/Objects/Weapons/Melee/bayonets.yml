@@ -1,0 +1,107 @@
+- type: entity
+  parent: BaseKnife
+  id: FHKnifeBase
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - CombatKnife
+    - Knife
+  - type: Execution
+    doAfterDuration: 3
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    damage:
+      types:
+        Slash: 28
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+    animation: WeaponArcKick
+  - type: EmbeddableProjectile
+    sound: /Audio/Weapons/star_hit.ogg
+    offset: -0.15,0.0
+  - type: LandAtCursor
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 30
+  - type: Item
+    sprite: _FinalHorizon/Objects/Weapons/Melee/bayonet.rsi
+  - type: DisarmMalus
+    malus: 0.225
+  - type: ThrowingAngle
+    angle: 225
+  - type: EmitSoundOnPickup
+    sound:
+      path: /Audio/_Goobstation/Items/handling/knife_pickup.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnDrop
+    sound:
+      path: /Audio/_Goobstation/Items/handling/knife_drop.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_Goobstation/Items/handling/knife_drop.ogg
+      params:
+        volume: -8
+
+- type: entity
+  parent: FHKnifeBase
+  id: FHKnife6h3
+  name: 6h3 bayonet
+  description: An AKM bayonet with two sharp edges near the point.
+  components:
+  - type: Sprite
+    sprite: _FinalHorizon/Objects/Weapons/Melee/bayonet.rsi
+    state: 6h3
+  - type: Tag
+    tags:
+    - CombatKnife
+    - Knife
+    - BF14Bayonet6h3
+  - type: ESGunAttachment
+  - type: ESGunComponentAttachment
+    component:
+    - type: AltFireMelee
+      attackType: Heavy
+    - type: MeleeWeapon
+      damage:
+        types:
+          Slash: 30
+      angle: 0
+      wideAnimationRotation: -90
+      animation: WeaponArcKick
+      soundHit:
+        path: /Audio/Weapons/bladeslice.ogg
+
+- type: entity
+  parent: FHKnife6h3
+  id: FHKnife6h4
+  name: 6h4 bayonet
+  description: An AK74 bayonet with two sharp edges near the point.
+  components:
+  - type: Sprite
+    sprite: _FinalHorizon/Objects/Weapons/Melee/bayonet.rsi
+    state: 6h4
+  - type: Tag
+    tags:
+    - CombatKnife
+    - Knife
+    - BF14Bayonet6h4
+
+- type: entity
+  parent: FHKnife6h3
+  id: FHKnifeM7
+  name: M7 bayonet
+  description: A 12 inch bayonet with a carbon-steel blade. This one was manufactured in West Germany.
+  components:
+  - type: Sprite
+    sprite: _FinalHorizon/Objects/Weapons/Melee/bayonet.rsi
+    state: m7
+  - type: Tag
+    tags:
+    - CombatKnife
+    - Knife
+    - BF14BayonetM7
