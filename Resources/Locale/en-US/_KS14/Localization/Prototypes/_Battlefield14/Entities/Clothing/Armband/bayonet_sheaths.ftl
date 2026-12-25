@@ -1,0 +1,12 @@
+ent-BF14ClothingArmbandSheathKnifeM7Empty = M9 pattern M7 bayonet sheath
+    .desc = A sheath for an M7 bayonet, designation M9. Not to be confused with a sheath for the M9 bayonet.
+ent-BF14ClothingArmbandSheathKnife6h3Empty = 6h3 bayonet sheath
+    .desc = A sheath for a 6h3 bayonet.
+ent-BF14ClothingArmbandSheathKnife6h4Empty = 6h4 bayonet sheath
+    .desc = A sheath for a 6h4 bayonet.
+ent-BF14ClothingArmbandSheathKnifeM7 = { ent-BF14ClothingArmbandSheathKnifeM7Empty }
+    .desc = { ent-BF14ClothingArmbandSheathKnifeM7Empty.desc }
+ent-BF14ClothingArmbandSheathKnife6h3 = { ent-BF14ClothingArmbandSheathKnife6h3Empty }
+    .desc = { ent-BF14ClothingArmbandSheathKnife6h3Empty.desc }
+ent-BF14ClothingArmbandSheathKnife6h4 = { ent-BF14ClothingArmbandSheathKnife6h4Empty }
+    .desc = { ent-BF14ClothingArmbandSheathKnife6h4Empty.desc }

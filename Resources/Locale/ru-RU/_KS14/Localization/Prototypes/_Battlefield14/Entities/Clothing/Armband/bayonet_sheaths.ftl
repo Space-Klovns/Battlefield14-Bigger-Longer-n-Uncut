@@ -1,0 +1,12 @@
+ent-BF14ClothingArmbandSheathKnifeM7Empty = ножны M9 для штык-ножа M7
+    .desc = Ножны M9 для штык-ножа M7. Не путать с ножнами для штык-ножа M9.
+ent-BF14ClothingArmbandSheathKnife6h3Empty = ножны для штык-ножа 6х3
+    .desc = Ножны для штык-ножа 6х3.
+ent-BF14ClothingArmbandSheathKnife6h4Empty = ножны для штык-ножа 6х4
+    .desc = Ножны для штык-ножа 6х4.
+ent-BF14ClothingArmbandSheathKnifeM7 = { ent-BF14ClothingArmbandSheathKnifeM7Empty }
+    .desc = { ent-BF14ClothingArmbandSheathKnifeM7Empty.desc }
+ent-BF14ClothingArmbandSheathKnife6h3 = { ent-BF14ClothingArmbandSheathKnife6h3Empty }
+    .desc = { ent-BF14ClothingArmbandSheathKnife6h3Empty.desc }
+ent-BF14ClothingArmbandSheathKnife6h4 = { ent-BF14ClothingArmbandSheathKnife6h4Empty }
+    .desc = { ent-BF14ClothingArmbandSheathKnife6h4Empty.desc }

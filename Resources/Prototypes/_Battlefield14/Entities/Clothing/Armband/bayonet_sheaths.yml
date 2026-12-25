@@ -1,0 +1,120 @@
+- type: entity
+  parent: [BaseItem, ClothingSlotBase]
+  id: BF14BayonetSheathBase
+  abstract: true
+  components:
+  - type: Item
+    size: Normal
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Accessories/escal_sheaths.rsi
+  - type: Clothing
+    slots: [ belt, neck, ARMBANDLEFT, ARMBANDRIGHT, suitStorage, SUITSTORAGE2 ]
+  - type: Appearance
+
+- type: entity
+  parent: BF14BayonetSheathBase
+  id: BF14ClothingArmbandSheathKnifeM7Empty
+  name: M9 pattern M7 bayonet sheath
+  description: A sheath for an M7 bayonet, designation M9. Not to be confused with a sheath for the M9 bayonet.
+  components:
+  - type: Sprite
+    state: m9_empty
+  - type: ItemSlots
+    slots:
+      item:
+        name: Knife
+        insertVerbText: sheath-insert-verb
+        ejectVerbText: sheath-eject-verb
+        insertSound: /Audio/Items/sheath.ogg
+        ejectSound: /Audio/Items/unsheath.ogg
+        whitelist:
+          tags:
+          - BF14BayonetM7
+  - type: ItemMapper
+    mapLayers:
+      m9:
+        whitelist:
+          tags:
+          - BF14BayonetM7
+
+- type: entity
+  parent: BF14BayonetSheathBase
+  id: BF14ClothingArmbandSheathKnife6h3Empty
+  name: 6h3 bayonet sheath
+  description: A sheath for a 6h3 bayonet.
+  components:
+  - type: Sprite
+    state: 6h3_empty
+  - type: ItemSlots
+    slots:
+      item:
+        name: Knife
+        insertVerbText: sheath-insert-verb
+        ejectVerbText: sheath-eject-verb
+        insertSound: /Audio/Items/sheath.ogg
+        ejectSound: /Audio/Items/unsheath.ogg
+        whitelist:
+          tags:
+          - BF14Bayonet6h3
+  - type: ItemMapper
+    mapLayers:
+      6h3:
+        whitelist:
+          tags:
+          - BF14Bayonet6h3
+
+- type: entity
+  parent: BF14BayonetSheathBase
+  id: BF14ClothingArmbandSheathKnife6h4Empty
+  name: 6h4 bayonet sheath
+  description: A sheath for a 6h4 bayonet.
+  components:
+  - type: Sprite
+    state: 6h4_empty
+  - type: ItemSlots
+    slots:
+      item:
+        name: Knife
+        insertVerbText: sheath-insert-verb
+        ejectVerbText: sheath-eject-verb
+        insertSound: /Audio/Items/sheath.ogg
+        ejectSound: /Audio/Items/unsheath.ogg
+        whitelist:
+          tags:
+          - BF14Bayonet6h4
+  - type: ItemMapper
+    mapLayers:
+      6h4:
+        whitelist:
+          tags:
+          - BF14Bayonet6h4
+
+- type: entity
+  parent: BF14ClothingArmbandSheathKnifeM7Empty
+  id: BF14ClothingArmbandSheathKnifeM7
+  suffix: Filled
+  components:
+  - type: ContainerFill
+    containers:
+      item:
+      - FHKnifeM7
+
+- type: entity
+  parent: BF14ClothingArmbandSheathKnife6h3Empty
+  id: BF14ClothingArmbandSheathKnife6h3
+  suffix: Filled
+  components:
+  - type: ContainerFill
+    containers:
+      item:
+      - FHKnife6h3
+
+- type: entity
+  parent: BF14ClothingArmbandSheathKnife6h4Empty
+  id: BF14ClothingArmbandSheathKnife6h4
+  suffix: Filled
+  components:
+  - type: ContainerFill
+    containers:
+      item:
+      - FHKnife6h4
