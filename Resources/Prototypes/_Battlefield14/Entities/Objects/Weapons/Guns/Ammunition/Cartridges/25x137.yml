@@ -36,8 +36,9 @@
     intensitySlope: 3
     totalIntensity: 0.75
   - type: Damageable
-    damageContainer: Inorganic
     damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
 
 - type: entity
   id: BF14Cartridge25x137HEIT

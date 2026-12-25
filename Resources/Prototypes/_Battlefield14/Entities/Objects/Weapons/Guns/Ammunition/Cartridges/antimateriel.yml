@@ -33,8 +33,9 @@
       - !type:DoActsBehavior
         acts: ["Destruction"]
   - type: Damageable
-    damageContainer: Inorganic
     damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
   - type: MultiHandedItem
   - type: ClothingSpeedModifier
     walkModifier: 0.5
@@ -78,8 +79,9 @@
     intensitySlope: 3
     totalIntensity: 0.5
   - type: Damageable
-    damageContainer: Inorganic
     damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
 
 - type: entity
   id: BF14Cartridge127x99APIT
@@ -148,8 +150,9 @@
     intensitySlope: 3
     totalIntensity: 0.5
   - type: Damageable
-    damageContainer: Inorganic
     damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
 
 #region 14.5x114mm
 - type: entity
