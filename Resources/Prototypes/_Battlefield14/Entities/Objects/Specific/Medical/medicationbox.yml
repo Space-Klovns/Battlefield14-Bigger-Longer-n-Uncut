@@ -9,6 +9,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
   - type: EmitSoundOnPickup
     sound:
       path: /Audio/_Goobstation/Items/handling/ammobox_pickup.ogg
@@ -48,6 +50,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_lightblue
     - state: overlay_pills_lightblue
   - type: Label
@@ -67,6 +71,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_red
     - state: overlay_pills_red
   - type: Label
@@ -86,6 +92,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_yellow
     - state: overlay_pills_yellow
   - type: Label
@@ -105,6 +113,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_green
     - state: overlay_pills_green
   - type: Label
@@ -124,6 +134,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_blue
     - state: overlay_pills_blue
   - type: Label
@@ -143,6 +155,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_grey
     - state: overlay_pills_grey
   - type: Label
@@ -162,6 +176,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_dirtyyellow
     - state: overlay_pills_dirtyyellow
   - type: Label
@@ -181,6 +197,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_green
     - state: overlay_pills_green
   - type: Label
@@ -202,6 +220,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_maroon
     - state: overlay_pills_maroon
   - type: Label
@@ -221,6 +241,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_red
     - state: overlay_ampuole
   - type: Label
@@ -240,6 +262,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_yellow
     - state: overlay_ampuole
   - type: Label
@@ -259,6 +283,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_lightblue
     - state: overlay_ampuole
   - type: Label
@@ -278,6 +304,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_purple
     - state: overlay_ampuole
   - type: Label
@@ -297,6 +325,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_blue
     - state: overlay_ampuole
   - type: Label
@@ -316,6 +346,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_maroon
     - state: overlay_ampuole
   - type: Label
@@ -335,6 +367,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_dirtyyellow
     - state: overlay_ampuole
   - type: Label
@@ -354,6 +388,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_white
     - state: overlay_ampuole
   - type: Label
@@ -373,6 +409,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_blue
     - state: overlay_ampuole
   - type: Label
@@ -392,6 +430,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_lightyellow
     - state: overlay_ampuole
   - type: Label
@@ -411,6 +451,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_green
     - state: overlay_ampuole
   - type: Label
@@ -430,6 +472,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_yellow
     - state: overlay_ampuole
   - type: Label
@@ -449,6 +493,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_maroon
     - state: overlay_ampuole_red
   - type: Label
@@ -468,6 +514,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_maroon
     - state: overlay_ampuole
   - type: Label
@@ -487,6 +535,8 @@
     sprite: _Battlefield14/Objects/Specific/Medical/medicationbox.rsi
     layers:
     - state: base
+    - state: closed
+      map: [ base ]
     - state: overlay_stripe_purple
     - state: overlay_pills_blue
   - type: Label
