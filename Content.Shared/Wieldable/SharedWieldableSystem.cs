@@ -1,4 +1,5 @@
 using Content.Shared._KS14.PopupLocalization; // KS14: deferred popup localization
+using Content.Shared._ES.Weapons.Ranged.Attachments; // BF14-BLU: attachment wield modifiers
 using Content.Shared.Examine;
 using Content.Shared.Hands;
 using Content.Shared.Hands.Components;
@@ -123,10 +124,14 @@ public abstract partial class SharedWieldableSystem : EntitySystem
         if (TryComp(bonus, out WieldableComponent? wield) &&
             wield.Wielded)
         {
-            args.MinAngle += bonus.Comp.MinAngle;
-            args.MaxAngle += bonus.Comp.MaxAngle;
-            args.AngleDecay += bonus.Comp.AngleDecay;
-            args.AngleIncrease += bonus.Comp.AngleIncrease;
+            // BF14-BLU: attachments modify the wield bonus independently of the gun's base values.
+            var modifiers = new ESGunWieldModifiersEvent(bonus.Comp.MinAngle, bonus.Comp.MaxAngle,
+                bonus.Comp.AngleDecay, bonus.Comp.AngleIncrease);
+            RaiseLocalEvent(bonus.Owner, ref modifiers);
+            args.MinAngle += modifiers.MinAngle; // BF14-BLU: the gun system clamps after all modifiers
+            args.MaxAngle += modifiers.MaxAngle; // BF14-BLU
+            args.AngleDecay += modifiers.AngleDecay;
+            args.AngleIncrease += modifiers.AngleIncrease;
         }
         // KS14 start: one-handed fire builds up from close to the wielded spread, instead of flying anywhere at once
         else

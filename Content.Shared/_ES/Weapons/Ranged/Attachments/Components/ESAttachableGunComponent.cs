@@ -1,5 +1,6 @@
 using Content.Shared.Whitelist;
 using Robust.Shared.GameStates;
+using Robust.Shared.Prototypes; // BF14-BLU
 using Robust.Shared.Serialization;
 
 namespace Content.Shared._ES.Weapons.Ranged.Attachments.Components;
@@ -16,6 +17,13 @@ public sealed partial class ESAttachableGunComponent : Component
     /// </summary>
     [DataField]
     public List<ESGunAttachmentSlot> Slots = new();
+
+    // BF14-BLU: save the original gun components while attachments override them.
+    [DataField(serverOnly: true)]
+    public ComponentRegistry OriginalAttachmentComponents = new();
+
+    [DataField(serverOnly: true)]
+    public Dictionary<string, EntityUid> ActiveComponentAttachments = new();
 }
 
 [Serializable, NetSerializable]
