@@ -1,6 +1,10 @@
 #nullable enable
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
+using Content.Server.Light.Components;
+using Content.Server.Light.EntitySystems;
+using Content.Shared.Interaction.Events;
+using Content.Shared.Item;
 using Content.Shared.Trigger.Components;
 using Content.Shared.Trigger.Components.Triggers;
 using Content.Shared.Trigger.Systems;
@@ -92,6 +96,34 @@ public sealed class BF14TriggerTest : GameTest
     private readonly EntProtoId _rocket = "BF14TestAntiTankRocket";
     private static readonly EntProtoId Person = "MobHuman";
     private static readonly EntProtoId Wall = "WallSolid";
+
+    [Test]
+    public async Task CmbGrenadeLightDoesNotBlockPriming()
+    {
+        var testMap = await Pair.CreateTestMap();
+        var lightSystem = Server.System<ExpendableLightSystem>();
+        await Server.WaitAssertion(() =>
+        {
+            var origin = new EntityCoordinates(testMap.MapUid, 0, 0);
+            var user = SSpawnAtPosition(Person, origin);
+            var grenade = SSpawnAtPosition("BF14OffensiveGrenadeCMBMK3A2", origin);
+            var light = SEntMan.GetComponent<ExpendableLightComponent>(grenade);
+            var item = SEntMan.GetComponent<ItemComponent>(grenade);
+            var originalPrefix = item.HeldPrefix;
+
+            Assert.That(lightSystem.TryActivate((grenade, light)), Is.True);
+            Assert.That(light.Activated, Is.True, "the signal light did not activate");
+            Assert.That(SEntMan.GetComponent<Robust.Server.GameObjects.PointLightComponent>(grenade).Enabled, Is.True,
+                "the server-side signal light did not turn on");
+            Assert.That(item.HeldPrefix, Is.EqualTo(originalPrefix), "the light changed the grenade's hand sprite prefix");
+
+            var use = new UseInHandEvent(user);
+            SEntMan.EventBus.RaiseLocalEvent(grenade, use);
+            Assert.That(use.Handled, Is.True);
+            Assert.That(SEntMan.HasComponent<ActiveTimerTriggerComponent>(grenade), Is.True,
+                "the signal light blocked grenade priming");
+        });
+    }
 
     [Test]
     public async Task UseStartsTheFuseAndItsEndSetsOffEveryEffect()

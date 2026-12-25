@@ -42,6 +42,14 @@ public abstract partial class SharedExpendableLightComponent : Component
 
     [DataField]
     public SoundSpecifier? DieSound;
+
+    // KS14: items with another in-hand action can expose only the light's activation verb.
+    [DataField]
+    public bool ActivateInHand = true;
+
+    // KS14: not every light has lit/unlit in-hand sprites.
+    [DataField]
+    public bool ChangeHeldPrefix = true;
 }
 
 [Serializable, NetSerializable]

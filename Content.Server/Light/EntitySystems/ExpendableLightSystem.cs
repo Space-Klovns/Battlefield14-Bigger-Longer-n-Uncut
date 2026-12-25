@@ -84,7 +84,7 @@ namespace Content.Server.Light.EntitySystems
                         UpdateSounds(ent);
                         UpdateVisualizer(ent);
 
-                        if (TryComp<ItemComponent>(ent, out var item))
+                        if (component.ChangeHeldPrefix /* KS14: some lights have no lit/unlit hand sprites */ && TryComp<ItemComponent>(ent, out var item))
                         {
                             _item.SetHeldPrefix(ent, "unlit", component: item);
                         }
@@ -102,7 +102,7 @@ namespace Content.Server.Light.EntitySystems
             var component = ent.Comp;
             if (!component.Activated && component.CurrentState == ExpendableLightState.BrandNew)
             {
-                if (TryComp<ItemComponent>(ent, out var item))
+                if (component.ChangeHeldPrefix /* KS14: some lights have no lit/unlit hand sprites */ && TryComp<ItemComponent>(ent, out var item))
                 {
                     _item.SetHeldPrefix(ent, "lit", component: item);
                 }
@@ -206,7 +206,7 @@ namespace Content.Server.Light.EntitySystems
 
         private void OnExpLightInit(EntityUid uid, ExpendableLightComponent component, ComponentInit args)
         {
-            if (TryComp<ItemComponent>(uid, out var item))
+            if (component.ChangeHeldPrefix /* KS14: some lights have no lit/unlit hand sprites */ && TryComp<ItemComponent>(uid, out var item))
             {
                 _item.SetHeldPrefix(uid, "unlit", component: item);
             }
@@ -218,7 +218,7 @@ namespace Content.Server.Light.EntitySystems
 
         private void OnExpLightUse(Entity<ExpendableLightComponent> ent, ref UseInHandEvent args)
         {
-            if (args.Handled)
+            if (args.Handled || !ent.Comp.ActivateInHand /* KS14: allow another item action to handle use */)
                 return;
 
             if (TryActivate(ent))

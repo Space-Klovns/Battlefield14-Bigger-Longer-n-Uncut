@@ -374,6 +374,68 @@
     state: base
 
 - type: entity
+  parent: BF14OffensiveGrenadeUSMK3A2
+  id: BF14OffensiveGrenadeCMBMK3A2
+  suffix: CMB
+  description: An MK3A2 grenade fitted with a red signal light. Activate the light through its context menu.
+  components:
+  - type: Sprite
+    sprite: _WorldAblaze1968/Objects/Weapons/Explosives/mk3a2.rsi
+    layers:
+    - state: icon
+      map: [ enum.TriggerVisualLayers.Base ]
+    - state: base
+      map: [ enum.ExpendableLightVisualLayers.Overlay ]
+      visible: false
+    - state: primed
+      map: [ enum.ExpendableLightVisualLayers.Glow ]
+      visible: false
+      shader: unshaded
+  - type: ExpendableLight
+    activateInHand: false # BF14-BLU: in-hand use primes the grenade
+    changeHeldPrefix: false # BF14-BLU: the grenade has no lit/unlit hand sprites
+    glowColorLit: red
+    glowDuration: 600
+    fadeOutDuration: 100
+    turnOnBehaviourID: turn_on
+    fadeOutBehaviourID: fade_out
+    litSound:
+      path: /Audio/Items/Handcuffs/rope_breakout.ogg
+  - type: KsExpendableLightMirror
+    litRadius: 1.1
+    litEnergy: 3
+    fadingRadius: 1.5
+    fadingEnergy: 0.2
+  - type: PointLight
+    color: red
+    radius: 1.1
+    energy: 4
+    enabled: false
+    netsync: false
+  - type: LightBehaviour
+    behaviours:
+    - !type:FadeBehaviour
+      id: turn_on
+      interpolate: Linear
+      maxDuration: 0.5
+      startValue: 0.0
+      endValue: 3.0
+      property: Energy
+    - !type:FadeBehaviour
+      id: fade_out
+      interpolate: Linear
+      maxDuration: 10
+      startValue: 3.0
+      endValue: 0.2
+      property: Energy
+    - !type:FadeBehaviour
+      id: fade_out
+      interpolate: Linear
+      maxDuration: 10
+      startValue: 5.0
+      endValue: 1.5
+
+- type: entity
   name: M111 offensive grenade
   description: "A blast overpressure grenade designed to replace what was basically the same thing from 1968, but without the asbestos body, because everything from then had asbestos in it. Has a random timer between 3-5 seconds."
   parent: BF14GrenadeBaseOffensive

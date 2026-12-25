@@ -45,6 +45,10 @@ ent-BF14OffensiveGrenadeUSMK21Sword = MK21 offensive grenade Sword
 ent-BF14OffensiveGrenadeUSMK3A2 = MK3A2 offensive grenade
     .desc = An outdated blast grenade, replaced by the M111 due to having its body partially containing asbestos, because of course it did. Has a random timer between 3-5 seconds.
 
+ent-BF14OffensiveGrenadeCMBMK3A2 = MK3A2 offensive grenade
+    .desc = An MK3A2 grenade fitted with a red signal light. Activate the light through its context menu.
+    .suffix = CMB
+
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\grenades.yml
 ent-BF14OffensiveGrenadeUSM111 = M111 offensive grenade
     .desc = A blast overpressure grenade designed to replace what was basically the same thing from 1968, but without the asbestos body, because everything from then had asbestos in it. Has a random timer between 3-5 seconds.
