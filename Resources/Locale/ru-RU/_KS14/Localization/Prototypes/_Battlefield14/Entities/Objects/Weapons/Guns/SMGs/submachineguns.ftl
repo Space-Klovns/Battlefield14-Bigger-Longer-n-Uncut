@@ -76,3 +76,8 @@ ent-BF14WeaponSubmachinegunBEP90 = P90
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\Guns\SMGs\submachineguns.yml
 ent-BF14WeaponSubmachinegunRUSR2MP = СР-2МП
     .desc = Создан вместе с СР-1МП под новый бронебойный патрон 9x21. Это оружие можно хранить во вспомогательном слоте хранения скафандра.
+
+ent-BF14WeaponSubmachinegunDEUMP45 = UMP45
+    .desc = Разработан как более дешёвая альтернатива MP5.
+ent-BF14WeaponSubmachinegunRUSaiga9 = Сайга-9
+    .desc = Гражданская самозарядная версия ПП-19 «Витязь».

@@ -40,3 +40,35 @@
       - BF14MagazineSubmachinegunAR9
       - BF14Magazine
       - BF14PistolMagazine
+
+# BF14-BLU: restored from Battlefield14
+- type: entity
+  parent: BF14BaseMagazineSMG
+  id: BF14MagazineSubmachinegunUMP45
+  name: UMP45 magazine (.45 ACP)
+  description: Gun food.
+  components:
+  - type: Tag
+    tags:
+      - BF14MagazineSubmachinegunUMP45
+      - BF14Magazine
+      - BF14PistolMagazine
+  - type: BallisticAmmoProvider
+    proto: BF14CartridgePistol45ACP
+    mayTransfer: true
+    whitelist:
+      tags:
+        - BF14CartridgePistol45ACP
+    capacity: 25
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Pistolcaliber/UMP45.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 8
+    zeroVisible: false
+  - type: Appearance

@@ -76,3 +76,8 @@ ent-BF14WeaponSubmachinegunBEP90 = P90
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\Guns\SMGs\submachineguns.yml
 ent-BF14WeaponSubmachinegunRUSR2MP = SR2MP
     .desc = Designed alongside the SR1MP to use the new armour penetrating 9x21 round. This weapon can be stored on your auxillary suit storage slot.
+
+ent-BF14WeaponSubmachinegunDEUMP45 = UMP45
+    .desc = Designed as a cheaper alternative to the MP5.
+ent-BF14WeaponSubmachinegunRUSaiga9 = Saiga-9
+    .desc = A civilian, semi-automatic variant of the PP-19 Vityaz.

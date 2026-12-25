@@ -307,3 +307,13 @@
   - "/Audio/_Battlefield14/Weapons/Guns/AWP/fire-04.ogg"
   - "/Audio/_Battlefield14/Weapons/Guns/AWP/fire-05.ogg"
   - "/Audio/_Battlefield14/Weapons/Guns/AWP/fire-06.ogg"
+
+- type: soundCollection
+  id: BF14UMP45Gunshots
+  files:
+  - /Audio/_Battlefield14/Weapons/Guns/UMP45/blast-01.ogg
+  - /Audio/_Battlefield14/Weapons/Guns/UMP45/blast-02.ogg
+  - /Audio/_Battlefield14/Weapons/Guns/UMP45/blast-03.ogg
+  - /Audio/_Battlefield14/Weapons/Guns/UMP45/blast-04.ogg
+  - /Audio/_Battlefield14/Weapons/Guns/UMP45/blast-05.ogg
+  - /Audio/_Battlefield14/Weapons/Guns/UMP45/blast-06.ogg
