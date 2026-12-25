@@ -1,0 +1,426 @@
+- type: entity
+  parent: BF14PouchMags
+  id: BF14PouchMagsFilledSTANAG
+  suffix: Filled, STANAG
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleSTANAG
+      amount: 2
+
+- type: entity
+  parent: BF14PouchMagsLarge
+  id: BF14PouchMagsLargeFilledSTANAG
+  suffix: Filled, STANAG
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleSTANAG
+      amount: 3
+
+- type: entity
+  parent: BF14PouchMags
+  id: BF14PouchMagsFilledSTANAGShort
+  suffix: Filled, STANAG Short
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleSTANAGShort
+      amount: 2
+
+- type: entity
+  parent: BF14PouchMagsLarge
+  id: BF14PouchMagsLargeFilledSTANAGShort
+  suffix: Filled, STANAG Short
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleSTANAGShort
+      amount: 3
+
+- type: entity
+  parent: BF14PouchMags
+  id: BF14PouchMagsFilledG36
+  suffix: Filled, G36
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleG36
+      amount: 2
+
+- type: entity
+  parent: BF14PouchMagsLarge
+  id: BF14PouchMagsLargeFilledG36
+  suffix: Filled, G36
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleG36
+      amount: 3
+
+- type: entity
+  parent: BF14PouchMags
+  id: BF14PouchMagsFilledAK74
+  suffix: Filled, AK74
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleAK74
+      amount: 2
+
+- type: entity
+  parent: BF14PouchMagsLarge
+  id: BF14PouchMagsLargeFilledAK74
+  suffix: Filled, AK74
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleAK74
+      amount: 3
+
+- type: entity
+  parent: BF14PouchMagsLarge
+  id: BF14PouchMagsLargeFilledAK74Black
+  suffix: Filled, AK74, black
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineRifleAK74Black
+      amount: 3
+
+- type: entity
+  parent: BF14PouchMagsPistol
+  id: BF14PouchMagsPistolFilledUSP45
+  suffix: Filled, USP45
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazinePistolUSP45
+      amount: 3
+
+- type: entity
+  parent: BF14PouchMagsPistolLarge
+  id: BF14PouchMagsPistolLargeFilledMP5
+  suffix: Filled, MP5
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineSubmachinegunMP5
+      amount: 5
+
+- type: entity
+  parent: BF14PouchMagsPistolLarge
+  id: BF14PouchMagsPistolLargeFilledMP7
+  suffix: Filled, MP7
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineSubmachinegunMP7
+      amount: 5
+
+- type: entity
+  parent: BF14PouchMagsPistolLarge
+  id: BF14PouchMagsPistolLargeFilledVityaz
+  suffix: Filled, Vityaz
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineSubmachinegunVityaz
+      amount: 5
+
+- type: entity
+  parent: BF14PouchMagsPistolLarge
+  id: BF14PouchMagsPistolLargeFilledSR2MP
+  suffix: Filled, SR2MP
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineSubmachinegunSR2MP
+      amount: 5
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledUSARifleman
+  suffix: Filled, US Army Rifleman
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14DefensiveGrenadeUSM67
+      amount: 3
+    - id: BF14SmokeGrenadeUSM18
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledUSASupport
+  suffix: Filled, US Army Support
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14DefensiveGrenadeUSM67
+      amount: 3
+    - id: BF14SmokeCSGrenadeUSM58
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledUSMCRifleman
+  suffix: Filled, USMC Rifleman
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14OffensiveGrenadeUSMK21
+      amount: 3
+    - id: BF14SmokeGrenadeUSM18
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledUSMCScout
+  suffix: Filled, USMC Scout
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14FlashbangGrenadeUSM84
+      amount: 3
+    - id: BF14SmokeGrenadeUSM18
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledUSMCSupport
+  suffix: Filled, USMC Support
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14OffensiveGrenadeUSMK21
+      amount: 3
+    - id: BF14SmokeCSGrenadeUSM58
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledBWRifleman
+  suffix: Filled, Bundeswehr Rifleman
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14OffensiveGrenadeDEDM51
+      amount: 2
+    - id: BF14DefensiveGrenadeDEDM51
+    - id: BF14SmokeGrenadeDEDM45
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledBWScout
+  suffix: Filled, Bundeswehr Scout
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14FlashbangGrenadeUSM84
+      amount: 3
+    - id: BF14SmokeGrenadeDEDM45
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledBWSupport
+  suffix: Filled, Bundeswehr Support
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14OffensiveGrenadeDEDM51
+      amount: 2
+    - id: BF14DefensiveGrenadeDEDM51
+    - id: BF14SmokeCSGrenadeUSM58
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledRGFRifleman
+  suffix: Filled, RGF Rifleman
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14OffensiveGrenadeRURGD5
+      amount: 3
+    - id: BF14SmokeGrenadeRURDG
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledVDVRifleman
+  suffix: Filled, VDV Rifleman
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14OffensiveGrenadeRURGD5
+      amount: 2
+    - id: BF14ImpactGrenadeRURGN
+    - id: BF14SmokeGrenadeRURDG
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledVDVScout
+  suffix: Filled, VDV Scout
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14FlashbangGrenadeRUZarya
+      amount: 3
+    - id: BF14SmokeGrenadeRURDG
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledVDVSupport
+  suffix: Filled, VDV Support
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14OffensiveGrenadeRURGD5
+      amount: 3
+    - id: BF14SmokeCSGrenadeRUK51
+      amount: 3
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilled40x46Frag
+  suffix: Filled, 40x46 Frag
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmFrag
+      amount: 6
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilled40x46HE
+  suffix: Filled, 40x46 HE
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmHE
+      amount: 6
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilled40x46HEDP
+  suffix: Filled, 40x46 HEDP
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmHEDP
+      amount: 6
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilled40x46ChemicalSmoke
+  suffix: Filled, 40x46 CS Gas
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmChemicalSmokeInfantry
+      amount: 6
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilled40x46MPAPERS
+  suffix: Filled, 40x46 MP-APERS
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmMPAPERS
+      amount: 6
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilled40x46Illumination
+  suffix: Filled, 40x46 Illumination
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14Cartridge40x46mmIllumination
+      amount: 6
+
+- type: entity
+  parent: BF14PouchFlares
+  id: BF14PouchFlaresFilled
+  suffix: Filled
+  components:
+  - type: StorageFill
+    contents:
+    - id: Flare
+      amount: 10
+
+- type: entity
+  parent: BF14PouchFlares
+  id: BF14PouchFlaresFilledGlowsticksRed
+  suffix: Filled, glowsticks, red
+  name: glowstick pouch
+  components:
+  - type: Storage
+    maxItemSize: Small
+    grid:
+    - 0,0,9,1
+    whitelist:
+      tags:
+      - Flare
+      components:
+      - ExpendableLight
+    blacklist:
+      components:
+      - Explosive
+  - type: StorageFill
+    contents:
+    - id: GlowstickRed
+      amount: 10
+
+- type: entity
+  parent: BF14PouchFlares
+  id: BF14PouchFlaresFilledGlowsticksBlue
+  suffix: Filled, glowsticks, blue
+  name: glowstick pouch
+  components:
+  - type: Storage
+    maxItemSize: Small
+    grid:
+    - 0,0,9,1
+    whitelist:
+      tags:
+      - Flare
+      components:
+      - ExpendableLight
+    blacklist:
+      components:
+      - Explosive
+  - type: StorageFill
+    contents:
+    - id: GlowstickBlue
+      amount: 10
+
+- type: entity
+  parent: BF14PouchFlares
+  id: BF14PouchFlaresFilledGlowsticksGreen
+  suffix: Filled, glowsticks, green
+  name: glowstick pouch
+  components:
+  - type: Storage
+    maxItemSize: Small
+    grid:
+    - 0,0,9,1
+    whitelist:
+      tags:
+      - Flare
+      components:
+      - ExpendableLight
+    blacklist:
+      components:
+      - Explosive
+  - type: StorageFill
+    contents:
+    - id: GlowstickGreen
+      amount: 10
+

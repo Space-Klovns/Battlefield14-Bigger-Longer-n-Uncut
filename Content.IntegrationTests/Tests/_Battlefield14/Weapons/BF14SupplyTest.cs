@@ -40,9 +40,8 @@ public sealed class BF14SupplyTest : GameTest
             foreach (var (prototype, fill) in Pair.GetPrototypesWithComponent<StorageFillComponent>())
             {
                 var weaponCase = prototype.ID.StartsWith("BF14WeaponCaseLong");
-                var medicalPouch = prototype.ID.StartsWith("BF14PouchFirstAidFilled") ||
-                                   prototype.ID.StartsWith("BF14PouchMedkitFilled");
-                if (!weaponCase && !medicalPouch)
+                var filledPouch = prototype.ID.StartsWith("BF14Pouch") && prototype.ID.Contains("Filled");
+                if (!weaponCase && !filledPouch)
                     continue;
 
                 if (weaponCase)
@@ -59,7 +58,7 @@ public sealed class BF14SupplyTest : GameTest
                 }
             }
             Assert.That(checkedKits, Is.GreaterThanOrEqualTo(70));
-            Assert.That(checkedPouches, Is.EqualTo(4));
+            Assert.That(checkedPouches, Is.GreaterThanOrEqualTo(40));
         });
     }
 }
