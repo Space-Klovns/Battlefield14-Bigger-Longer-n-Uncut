@@ -1,0 +1,92 @@
+# BF14-BLU: restored from Battlefield14
+- type: entity
+  id: Bullet556x45mmFMJ
+  name: bullet (5.56x45mm FMJ)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 23
+    # BF14-BLU: source armor penetration is omitted because local PR #15 removed that implementation.
+
+- type: entity
+  id: BaseCartridge556x45mm
+  name: cartridge (5.56x45mm FMJ)
+  parent: BaseCartridge
+  description: An extremely-common intermediate cartridge for rifles.
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+      - Cartridge
+      - Cartridge556x45mmFMJ
+  - type: CartridgeAmmo
+    proto: Bullet556x45mmFMJ
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Ammunition/Casings/ammo_casing.rsi
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+  - type: StaticPrice
+    price: 1
+
+- type: entity
+  id: Cartridge556x45mmFMJ
+  name: cartridge (5.56x45mm FMJ)
+  parent: BaseCartridge556x45mm
+  components:
+  - type: CartridgeAmmo
+    proto: Bullet556x45mmFMJ
+
+- type: entity
+  id: BaseMagazine556x45mm
+  name: "magazine (5.56x45mm FMJ)"
+  parent: [ BaseItem, RecyclableItemSteelTiny ]
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+      - Magazine556x45mmFMJ
+  - type: Item
+    size: Small
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    whitelist:
+      tags:
+        - Cartridge556x45mmFMJ
+    capacity: 30
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Magazine/5.56x45mm/5.56x45mm_mag.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
+  - type: Appearance
+
+# Magazines
+
+- type: entity
+  id: Magazine556x45mmFMJ
+  name: "magazine (5.56x45mm FMJ)"
+  parent: BaseMagazine556x45mm
+  components:
+  - type: BallisticAmmoProvider
+    proto: Cartridge556x45mmFMJ
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]

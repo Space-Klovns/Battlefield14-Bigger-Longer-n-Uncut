@@ -11,3 +11,48 @@
 
 - type: Tag
   id: SurvivalBox
+
+- type: Tag
+  id: Cartridge556x45mmFMJ
+
+- type: Tag
+  id: Magazine556x45mmFMJ
+
+- type: Tag
+  id: MonoGrip
+
+- type: Tag
+  id: MonoGripErebusRailmount
+
+- type: Tag
+  id: MonoGripVFG
+
+- type: Tag
+  id: MonoGripLAM
+
+- type: Tag
+  id: MonoGripLight
+
+- type: Tag
+  id: MonoOptic
+
+- type: Tag
+  id: MonoOptic2x
+
+- type: Tag
+  id: MonoOptic4x
+
+- type: Tag
+  id: MonoOptic8x
+
+- type: Tag
+  id: MonoOpticErebusRailmount
+
+- type: Tag
+  id: MonoSuppressorMulticalPistol
+
+- type: Tag
+  id: MonoSuppressorMulticalRifle
+
+- type: Tag
+  id: MonoGripPistolMount
