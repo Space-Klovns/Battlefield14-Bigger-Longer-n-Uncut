@@ -1,0 +1,14 @@
+ent-BF14ClothingWebbingDumpPouchBlack = black dump pouch
+    .desc = A small bag which you can strap on your leg, able to store medium sized items, like tools, or empty magazines.
+ent-BF14ClothingWebbingVestBlack = webbing vest
+    .desc = A vest with enough room for five small items. Cannot store magazines or explosives.
+ent-BF14ClothingWebbingVestWhite = { ent-BF14ClothingWebbingVestBlack }
+    .desc = { ent-BF14ClothingWebbingVestBlack.desc }
+ent-BF14ClothingWebbingDumpPouchBlackFilledUSP45 = { ent-BF14ClothingWebbingDumpPouchBlack }
+    .desc = { ent-BF14ClothingWebbingDumpPouchBlack.desc }
+ent-BF14ClothingWebbingVestBlackFilledGlowsticksBlue = { ent-BF14ClothingWebbingVestBlack }
+    .desc = { ent-BF14ClothingWebbingVestBlack.desc }
+ent-BF14ClothingWebbingVestBlackFilledGlowsticksRed = { ent-BF14ClothingWebbingVestBlack }
+    .desc = { ent-BF14ClothingWebbingVestBlack.desc }
+ent-BF14ClothingWebbingVestBlackFilledGlowsticksGreen = { ent-BF14ClothingWebbingVestBlack }
+    .desc = { ent-BF14ClothingWebbingVestBlack.desc }

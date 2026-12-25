@@ -1,0 +1,14 @@
+ent-BF14ClothingWebbingDumpPouchBlack = чёрный сбросной подсумок
+    .desc = Небольшой подсумок для ношения на ноге, в который помещаются инструменты или пустые магазины.
+ent-BF14ClothingWebbingVestBlack = разгрузочный жилет
+    .desc = Жилет с местом для пяти небольших предметов. Не вмещает магазины и взрывчатку.
+ent-BF14ClothingWebbingVestWhite = { ent-BF14ClothingWebbingVestBlack }
+    .desc = { ent-BF14ClothingWebbingVestBlack.desc }
+ent-BF14ClothingWebbingDumpPouchBlackFilledUSP45 = { ent-BF14ClothingWebbingDumpPouchBlack }
+    .desc = { ent-BF14ClothingWebbingDumpPouchBlack.desc }
+ent-BF14ClothingWebbingVestBlackFilledGlowsticksBlue = { ent-BF14ClothingWebbingVestBlack }
+    .desc = { ent-BF14ClothingWebbingVestBlack.desc }
+ent-BF14ClothingWebbingVestBlackFilledGlowsticksRed = { ent-BF14ClothingWebbingVestBlack }
+    .desc = { ent-BF14ClothingWebbingVestBlack.desc }
+ent-BF14ClothingWebbingVestBlackFilledGlowsticksGreen = { ent-BF14ClothingWebbingVestBlack }
+    .desc = { ent-BF14ClothingWebbingVestBlack.desc }

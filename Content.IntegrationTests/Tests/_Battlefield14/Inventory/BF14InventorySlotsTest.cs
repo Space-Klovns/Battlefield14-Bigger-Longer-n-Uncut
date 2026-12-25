@@ -1,6 +1,10 @@
 #nullable enable
+using System.Linq;
 using Content.IntegrationTests.Fixtures;
 using Content.Shared.Inventory;
+using Content.Shared.Storage;
+using Content.Shared.Storage.EntitySystems;
+using Robust.Shared.Containers;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
@@ -31,6 +35,13 @@ public sealed class BF14InventorySlotsTest : GameTest
   - type: Item
   - type: Clothing
     slots: [ HEAD ]
+
+- type: entity
+  id: BF14TestSlotJumpsuit
+  components:
+  - type: Item
+  - type: Clothing
+    slots: [ INNERCLOTHING ]
 
 - type: entity
   id: BF14TestSlotWebbing
@@ -65,6 +76,61 @@ public sealed class BF14InventorySlotsTest : GameTest
         ["balaclava", "leftarmband", "rightarmband", "helmetcover", "helmetattachment", "suitstorage2", "webbing"];
 
     [Test]
+    public async Task WebbingVestEquipsAndRejectsMagazine()
+    {
+        var server = Pair.Server;
+        var testMap = await Pair.CreateTestMap();
+        var inventory = server.System<InventorySystem>();
+        var storage = server.System<SharedStorageSystem>();
+
+        await server.WaitAssertion(() =>
+        {
+            var origin = new EntityCoordinates(testMap.MapUid, 0, 0);
+            var human = SSpawnAtPosition(Human, origin);
+            var vest = SSpawnAtPosition("BF14ClothingWebbingVestBlack", origin);
+            var magazine = SSpawnAtPosition("BF14MagazinePistolUSP45", origin);
+            var glowstick = SSpawnAtPosition("GlowstickGreen", origin);
+            Assert.That(storage.CanInsert(vest, magazine, out _), Is.False);
+            Assert.That(storage.CanInsert(vest, glowstick, out _), Is.True);
+            Assert.That(inventory.TryEquip(human, SSpawnAtPosition("BF14TestSlotJumpsuit", origin), "jumpsuit", silent: true, force: true), Is.True);
+            Assert.That(inventory.TryEquip(human, vest, "webbing", silent: true), Is.True);
+
+            var filled = SSpawnAtPosition("BF14ClothingWebbingVestBlackFilledGlowsticksGreen", origin);
+            var contents = SEntMan.GetComponent<StorageComponent>(filled).Container.ContainedEntities;
+            Assert.That(contents.Count, Is.EqualTo(10));
+            Assert.That(contents.All(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "GlowstickGreen"), Is.True);
+        });
+    }
+
+    [Test]
+    public async Task FilledBayonetSheathsContainCorrectKnifeAndEquip()
+    {
+        var server = Pair.Server;
+        var testMap = await Pair.CreateTestMap();
+        var inventory = server.System<InventorySystem>();
+        var containers = server.System<SharedContainerSystem>();
+        var cases = new[]
+        {
+            ("BF14ClothingArmbandSheathKnifeM7", "FHKnifeM7"),
+            ("BF14ClothingArmbandSheathKnife6h3", "FHKnife6h3"),
+            ("BF14ClothingArmbandSheathKnife6h4", "FHKnife6h4"),
+        };
+
+        await server.WaitAssertion(() =>
+        {
+            var origin = new EntityCoordinates(testMap.MapUid, 0, 0);
+            foreach (var (sheathId, knifeId) in cases)
+            {
+                var human = SSpawnAtPosition(Human, origin);
+                var sheath = SSpawnAtPosition(sheathId, origin);
+                var knife = containers.GetContainer(sheath, "item").ContainedEntities.Single();
+                Assert.That(SEntMan.GetComponent<MetaDataComponent>(knife).EntityPrototype?.ID, Is.EqualTo(knifeId));
+                Assert.That(inventory.TryEquip(human, sheath, "leftarmband", silent: true), Is.True, sheathId);
+            }
+        });
+    }
+
+    [Test]
     public async Task HumanHasEveryNewSlot()
     {
         var server = Pair.Server;
@@ -83,7 +149,7 @@ public sealed class BF14InventorySlotsTest : GameTest
     }
 
     [Test]
-    public async Task WebbingNeedsOuterClothing()
+    public async Task WebbingNeedsJumpsuit()
     {
         var server = Pair.Server;
         var testMap = await Pair.CreateTestMap();
@@ -95,11 +161,14 @@ public sealed class BF14InventorySlotsTest : GameTest
             var humanUid = SSpawnAtPosition(Human, origin);
             var webbingUid = SSpawnAtPosition(_webbing, origin);
             Assert.That(inventorySystem.TryEquip(humanUid, webbingUid, "webbing", silent: true), Is.False,
-                "webbing went on with no outer clothing");
+                "webbing went on with no jumpsuit");
 
             Assert.That(inventorySystem.TryEquip(humanUid, SSpawnAtPosition(_outer, origin), "outerClothing", silent: true, force: true), Is.True);
+            Assert.That(inventorySystem.TryEquip(humanUid, webbingUid, "webbing", silent: true), Is.False,
+                "outer clothing alone allowed webbing");
+            Assert.That(inventorySystem.TryEquip(humanUid, SSpawnAtPosition("BF14TestSlotJumpsuit", origin), "jumpsuit", silent: true, force: true), Is.True);
             Assert.That(inventorySystem.TryEquip(humanUid, webbingUid, "webbing", silent: true), Is.True,
-                "webbing did not go on over outer clothing");
+                "webbing did not go on with a jumpsuit");
         });
     }
 

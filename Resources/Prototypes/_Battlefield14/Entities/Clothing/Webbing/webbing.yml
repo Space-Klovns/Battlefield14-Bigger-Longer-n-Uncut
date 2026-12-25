@@ -1,0 +1,135 @@
+- type: entity
+  parent: BaseStorageItem
+  id: BF14ClothingBaseWebbingStorage
+  abstract: true
+  components:
+  - type: Item
+    size: Large
+  - type: Clothing
+    slots: WEBBING
+    quickEquip: false
+  - type: Storage
+    grid:
+    - 0,0,1,2
+    maxItemSize: Normal
+  - type: UseDelay
+    delay: 0.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.8
+
+- type: entity
+  parent: BF14ClothingBaseWebbingStorage
+  id: BF14ClothingWebbingDumpPouchBlack
+  name: black dump pouch
+  description: A small bag which you can strap on your leg, able to store medium sized items, like tools, or empty magazines.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Accessories/dumppouchblack.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Accessories/dumppouchblack.rsi
+    slots: WEBBING
+    clothingVisuals:
+      webbing:
+      - state: equipped-ARMBANDLEFT
+
+- type: entity
+  parent: BF14ClothingBaseWebbingStorage
+  id: BF14ClothingWebbingVestBlack
+  name: webbing vest
+  description: A vest with enough room for five small items. Cannot store magazines or explosives.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Webbing/tgmc.rsi
+    state: vest_black
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Webbing/tgmc.rsi
+    slots: WEBBING
+  - type: Storage
+    grid:
+    - 0,0,4,1
+    maxItemSize: Small
+    blacklist:
+      tags:
+      - BF14Magazine
+      - BF14Grenade
+      - Grenade
+      - BF14BreachingCharge
+      - BF14Cartridge40x46mmGrenade
+    storageOpenSound:
+      collection: BF14MagpouchOpen
+      params:
+        volume: -1
+        variation: 0.125
+    storageCloseSound:
+      collection: BF14MagpouchOpen
+      params:
+        volume: -1
+        variation: 0.125
+    storageInsertSound:
+      collection: BF14MagpouchInsert
+      params:
+        volume: -1
+        variation: 0.125
+    storageRemoveSound:
+      collection: BF14MagpouchRemove
+      params:
+        volume: -1
+        variation: 0.125
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlack
+  id: BF14ClothingWebbingVestWhite
+  components:
+  - type: Sprite
+    state: vest_white
+
+- type: entity
+  parent: BF14ClothingWebbingDumpPouchBlack
+  id: BF14ClothingWebbingDumpPouchBlackFilledUSP45
+  suffix: Filled, USP45
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazinePistolUSP45
+      amount: 3
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlack
+  id: BF14ClothingWebbingVestBlackFilledGlowsticksBase
+  abstract: true
+  components:
+  - type: Storage
+    # Klovnstation glowsticks use two cells, so preserve the source fill of ten.
+    grid:
+    - 0,0,9,1
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlackFilledGlowsticksBase
+  id: BF14ClothingWebbingVestBlackFilledGlowsticksBlue
+  suffix: Filled, glowsticks, blue
+  components:
+  - type: StorageFill
+    contents:
+    - id: GlowstickBlue
+      amount: 10
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlackFilledGlowsticksBase
+  id: BF14ClothingWebbingVestBlackFilledGlowsticksRed
+  suffix: Filled, glowsticks, red
+  components:
+  - type: StorageFill
+    contents:
+    - id: GlowstickRed
+      amount: 10
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlackFilledGlowsticksBase
+  id: BF14ClothingWebbingVestBlackFilledGlowsticksGreen
+  suffix: Filled, glowsticks, green
+  components:
+  - type: StorageFill
+    contents:
+    - id: GlowstickGreen
+      amount: 10
