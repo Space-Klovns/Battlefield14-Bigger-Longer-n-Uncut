@@ -41,3 +41,6 @@ ent-BF14MagazineBox762x54rBig = bulk ammunition box (7.62x54mmR)
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\Guns\Ammunition\Boxes\rifle.yml
 ent-BF14MagazineBox762x54r = ammunition pack (7.62x54mmR)
     .desc = { "" }
+
+ent-BF14MagazineBox9x39 = ammunition pack (9x39mm)
+    .desc = { "" }

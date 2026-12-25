@@ -41,3 +41,6 @@ ent-BF14MagazineBox762x54rBig = большой ящик патронов (7,62x5
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\Guns\Ammunition\Boxes\rifle.yml
 ent-BF14MagazineBox762x54r = пачка патронов (7,62x54 мм R)
     .desc = { ent-BaseItem.desc }
+
+ent-BF14MagazineBox9x39 = пачка патронов (9x39 мм)
+    .desc = { ent-BaseItem.desc }

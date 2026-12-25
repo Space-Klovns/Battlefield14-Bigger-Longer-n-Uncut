@@ -292,3 +292,15 @@
     steps: 4
     zeroVisible: false
   - type: Appearance
+
+- type: entity
+  parent: BF14MagazineBox
+  id: BF14MagazineBox9x39
+  name: ammunition pack (9x39mm)
+  components:
+  - type: BallisticAmmoProvider
+    capacity: 60
+    proto: BF14CartridgeRifle9x39
+    whitelist:
+      tags:
+      - BF14CartridgeRifle9x39
