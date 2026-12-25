@@ -1,7 +1,28 @@
 - type: entity
+  id: BF14BaseLandMine
+  parent: BaseLandMine
+  abstract: true
+  components:
+  # BF14 mines are already armed when spawned and their sprites have no toggle layer.
+  - type: ItemToggle
+    activated: true
+    onActivate: false
+  - !Remove type: GenericVisualizer
+  - !Remove type: EmissiveLayers
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:TriggerBehavior
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
   name: PFM-1
   description: "An anti-personnel land mine, placed in batches by mortars or other scattering systems. It is ARMED. Use a multitool to link it to a device. Self destructs after 40 hours."
-  parent: BaseLandMine
+  parent: BF14BaseLandMine
   id: BF14LandMinePFM1
   suffix: Armed, Placed
   components:
@@ -61,3 +82,105 @@
   - type: SpawnOnTrigger
     proto: BF14LandMinePFM1
   - type: DeleteOnTrigger
+
+- type: entity
+  name: TM-62
+  description: An anti-tank mine. It is armed; disarm it with a multitool or its context menu.
+  parent: BF14BaseLandMine
+  id: BF14LandMineTM62
+  suffix: Armed, Placed
+  components:
+  - type: Sprite
+    drawdepth: Items
+    sprite: _Battlefield14/Objects/Weapons/Landmines/TM62.rsi
+    layers:
+    - state: base
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    maxIntensity: 10
+    intensitySlope: 3
+    totalIntensity: 120
+    canCreateVacuum: true
+  - type: StepTrigger
+    requiredTriggeredSpeed: 2.5
+    stepOn: true
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports: [ Trigger ]
+  - type: Construction
+    graph: BF14TM62Disarm
+    node: start
+    deconstructionTarget: start
+  - type: DisassembleOnAltVerb
+    prototypeToSpawn: BF14TM62Item
+    disassembleTime: 15
+
+- type: entity
+  parent: BaseItem
+  id: BF14TM62Item
+  name: TM-62
+  description: A disarmed anti-tank mine. Use it on a tile to place and arm it.
+  suffix: Disarmed, Placeable
+  components:
+  - type: Sprite
+    drawdepth: Items
+    sprite: _Battlefield14/Objects/Weapons/Landmines/TM62.rsi
+    state: icon
+  - type: Item
+    size: Normal
+  - type: SpawnAfterInteract
+    prototype: BF14LandMineTM62
+    doAfter: 3
+    removeOnInteract: true
+
+- type: entity
+  name: M16A2 APM
+  description: An armed bouncing anti-personnel mine. Disarm it with a multitool or its context menu.
+  parent: BF14BaseLandMine
+  id: BF14LandMineM16A2APM
+  suffix: Armed, Placed
+  components:
+  - type: Sprite
+    drawdepth: Items
+    sprite: _Battlefield14/Objects/Weapons/Landmines/M16.rsi
+    layers:
+    - state: base
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: BF14HandGrenade
+    maxIntensity: 6
+    intensitySlope: 3
+    totalIntensity: 30
+    canCreateVacuum: false
+  - type: StepTrigger
+    requiredTriggeredSpeed: 2.5
+    stepOn: false
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports: [ Trigger ]
+  - type: Construction
+    graph: BF14M16A2APMDisarm
+    node: start
+    deconstructionTarget: start
+  - type: DisassembleOnAltVerb
+    prototypeToSpawn: BF14LandMineM16A2APMItem
+    disassembleTime: 15
+
+- type: entity
+  parent: BaseItem
+  id: BF14LandMineM16A2APMItem
+  name: M16A2 APM
+  description: A disarmed bouncing anti-personnel mine. Use it on a tile to place and arm it.
+  suffix: Disarmed, Placeable
+  components:
+  - type: Sprite
+    drawdepth: Items
+    sprite: _Battlefield14/Objects/Weapons/Landmines/M16.rsi
+    state: icon
+  - type: Item
+    size: Small
+  - type: SpawnAfterInteract
+    prototype: BF14LandMineM16A2APM
+    doAfter: 3
+    removeOnInteract: true
