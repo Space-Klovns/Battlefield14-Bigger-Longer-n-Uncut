@@ -4,6 +4,11 @@
   parent: ClothingUniformBase
   id: BF14ClothingUniformBaseNATO
   abstract: true
+  components:
+  - type: ClothingGrantComponent
+    component:
+    - type: BF14ConquestFaction
+      faction: Nato
 #  components:
 ##  - type: Faction
 ##    factionId: "Nato"
@@ -23,6 +28,11 @@
   parent: ClothingUniformBase
   id: BF14ClothingUniformBasePACT
   abstract: true
+  components:
+  - type: ClothingGrantComponent
+    component:
+    - type: BF14ConquestFaction
+      faction: Warpact
 #  components:
 ##  - type: Faction
 ##    factionId: "Warpact"
