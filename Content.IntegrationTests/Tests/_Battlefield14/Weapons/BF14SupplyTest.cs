@@ -13,6 +13,20 @@ public sealed class BF14SupplyTest : GameTest
 {
     public override PoolSettings PoolSettings => PsDisconnected;
 
+    [TestPrototypes]
+    private const string Prototypes = @"
+- type: entity
+  id: BF14TestAssaultBeltFilled
+  parent: BF14ClothingBeltAssault
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazinePistolGlock20
+      amount: 2
+    - id: BF14MagazineRifleG36
+      amount: 5
+";
+
     [Test]
     public async Task RestoredCasesSpawnTheirContents()
     {
@@ -21,6 +35,9 @@ public sealed class BF14SupplyTest : GameTest
         await server.WaitAssertion(() =>
         {
             var origin = new EntityCoordinates(map.MapUid, 0, 0);
+            var belt = SSpawnAtPosition("BF14TestAssaultBeltFilled", origin);
+            Assert.That(SEntMan.GetComponent<StorageComponent>(belt).Container.ContainedEntities.Count, Is.EqualTo(7),
+                "the assault belt should fit the source blue rifleman's magazines");
             var umpCase = SSpawnAtPosition("BF14WeaponCaseLongDEUMP45", origin);
             var contents = SEntMan.GetComponent<StorageComponent>(umpCase).Container.ContainedEntities;
             Assert.That(contents.Count, Is.EqualTo(6));

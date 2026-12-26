@@ -41,3 +41,5 @@ ent-BF14ClothingBeltBrap = Brap
 # Resources\Prototypes\_Battlefield14\Entities\Clothing\Belt\belts.yml
 ent-BF14ClothingBeltBrap2 = Brap2
     .desc = { ent-BF14ClothingBeltMilitaryWebbingIkea.desc }
+ent-BF14ClothingBeltAssault = assault belt
+    .desc = A tactical assault belt.
