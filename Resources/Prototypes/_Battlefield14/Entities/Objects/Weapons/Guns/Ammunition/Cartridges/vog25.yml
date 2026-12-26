@@ -1,0 +1,91 @@
+# BF14-BLU: direct-fire cartridges adapted from Battlefield14. Indirect-fire shell support is still to be ported.
+- type: entity
+  id: BF14CartridgeGrenadeVOG25HEFrag
+  parent: BF14BaseCartridge40x46Explosive
+  name: VOG-25
+  description: A Soviet-era caseless fragmentation grenade. GRAU index 7P17. Arms after five tiles.
+  components:
+  - type: Tag
+    tags:
+    - Cartridge
+    - BF14Grenade
+    - BF14CartridgeGrenadeVOG25
+  - type: CartridgeAmmo
+    deleteOnSpawn: true
+    proto: BF14BulletVOG25HEFragArmingDistance
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/vog25.rsi
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+
+- type: entity
+  id: BF14CartridgeGrenadeVOG25Thermobaric
+  parent: BF14CartridgeGrenadeVOG25HEFrag
+  name: VG-40TB
+  description: A caseless thermobaric projected grenade. Arms after five tiles.
+  components:
+  - type: CartridgeAmmo
+    proto: BF14BulletVOG25ThermobaricArmingDistance
+  - type: Sprite
+    layers:
+    - state: vg40
+      map: ["enum.AmmoVisualLayers.Base"]
+
+- type: entity
+  id: BF14CartridgeGrenadeVOG25ChemicalSmoke
+  parent: BF14CartridgeGrenadeVOG25HEFrag
+  name: GRD-40 Gvozd
+  description: A caseless grenade packed with CS gas. Arms after five tiles.
+  suffix: CS gas
+  components:
+  - type: CartridgeAmmo
+    proto: BF14BulletVOG25ChemicalSmokeArmingDistance
+  - type: Sprite
+    layers:
+    - state: gvozd
+      map: ["enum.AmmoVisualLayers.Base"]
+
+- type: entity
+  id: BF14CartridgeGrenadeVOG25Flashbang
+  parent: BF14CartridgeGrenadeVOG25HEFrag
+  name: VG-40SZ
+  description: A caseless projected flashbang grenade. Arms after five tiles.
+  components:
+  - type: CartridgeAmmo
+    proto: BF14BulletVOG25FlashbangArmingDistance
+  - type: Sprite
+    layers:
+    - state: vg40
+      map: ["enum.AmmoVisualLayers.Base"]
+
+- type: entity
+  id: BF14CartridgeGrenadeVOG25Illumination
+  parent: BF14CartridgeGrenadeVOG25HEFrag
+  name: VSG-25
+  description: A caseless illumination grenade. GRAU index 7P58.
+  suffix: flare
+  components:
+  - type: CartridgeAmmo
+    proto: BF14BulletVOG25Illumination
+  - type: Sprite
+    layers:
+    - state: flare
+      map: ["enum.AmmoVisualLayers.Base"]
+
+- type: entity
+  id: BF14CartridgeGrenadeVOG25IlluminationPara
+  parent: BF14CartridgeGrenadeVOG25HEFrag
+  name: VG-40OP
+  description: A parachute flare grenade that deploys after approximately sixteen tiles.
+  suffix: paraflare
+  components:
+  - type: CartridgeAmmo
+    proto: BF14BulletVOG25IlluminationPara
+  - type: Sprite
+    layers:
+    - state: paraflare
+      map: ["enum.AmmoVisualLayers.Base"]
+
+- type: Tag
+  id: BF14CartridgeGrenadeVOG25

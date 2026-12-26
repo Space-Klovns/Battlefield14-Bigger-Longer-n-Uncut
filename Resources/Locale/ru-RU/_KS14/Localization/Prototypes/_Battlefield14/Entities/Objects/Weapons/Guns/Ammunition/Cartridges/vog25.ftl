@@ -1,0 +1,12 @@
+ent-BF14CartridgeGrenadeVOG25HEFrag = ВОГ-25
+    .desc = Советская безгильзовая осколочная граната. Индекс ГРАУ 7П17. Взводится через пять клеток.
+ent-BF14CartridgeGrenadeVOG25Thermobaric = ВГ-40ТБ
+    .desc = Безгильзовая термобарическая граната. Взводится через пять клеток.
+ent-BF14CartridgeGrenadeVOG25ChemicalSmoke = ГРД-40 «Гвоздь»
+    .desc = Безгильзовая граната, наполненная газом CS. Взводится через пять клеток.
+ent-BF14CartridgeGrenadeVOG25Flashbang = ВГ-40СЗ
+    .desc = Безгильзовая светошумовая граната. Взводится через пять клеток.
+ent-BF14CartridgeGrenadeVOG25Illumination = ВСГ-25
+    .desc = Безгильзовая осветительная граната. Индекс ГРАУ 7П58.
+ent-BF14CartridgeGrenadeVOG25IlluminationPara = ВГ-40ОП
+    .desc = Осветительная граната с парашютом, раскрывающимся примерно через шестнадцать клеток.

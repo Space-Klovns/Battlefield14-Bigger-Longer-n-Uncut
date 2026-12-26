@@ -1,0 +1,12 @@
+ent-BF14CartridgeGrenadeVOG25HEFrag = VOG-25
+    .desc = A Soviet-era caseless fragmentation grenade. GRAU index 7P17. Arms after five tiles.
+ent-BF14CartridgeGrenadeVOG25Thermobaric = VG-40TB
+    .desc = A caseless thermobaric projected grenade. Arms after five tiles.
+ent-BF14CartridgeGrenadeVOG25ChemicalSmoke = GRD-40 Gvozd
+    .desc = A caseless grenade packed with CS gas. Arms after five tiles.
+ent-BF14CartridgeGrenadeVOG25Flashbang = VG-40SZ
+    .desc = A caseless projected flashbang grenade. Arms after five tiles.
+ent-BF14CartridgeGrenadeVOG25Illumination = VSG-25
+    .desc = A caseless illumination grenade. GRAU index 7P58.
+ent-BF14CartridgeGrenadeVOG25IlluminationPara = VG-40OP
+    .desc = A parachute flare grenade that deploys after approximately sixteen tiles.
