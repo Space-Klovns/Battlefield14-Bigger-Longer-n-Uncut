@@ -6,6 +6,7 @@ using Content.Shared._KS14.PopupLocalization;
 using Content.Shared.DoAfter;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
+using Content.Shared.Station.Components;
 using Content.Shared.Verbs;
 using Robust.Shared.Player;
 using Robust.Shared.Map;
@@ -100,13 +101,15 @@ public sealed partial class BF14ConquestSystem : EntitySystem
         var managers = EntityQueryEnumerator<BF14ConquestManagerComponent, TransformComponent>();
         while (managers.MoveNext(out var managerUid, out var manager, out var managerTransform))
         {
-            if (!manager.Enabled || managerTransform.MapID == MapId.Nullspace)
+            if (!manager.Enabled)
                 continue;
 
+            TryComp<StationDataComponent>(managerUid, out var station);
             var points = EntityQueryEnumerator<BF14ConquestPointComponent, TransformComponent>();
             while (points.MoveNext(out _, out var point, out var pointTransform))
             {
-                if (pointTransform.MapID != managerTransform.MapID || point.Owner == BF14ConquestFaction.Invalid)
+                if (point.Owner == BF14ConquestFaction.Invalid ||
+                    !IsOnManagerMap(pointTransform.MapID, managerTransform, station))
                     continue;
 
                 manager.Tickets.TryAdd(point.Owner, 1f);
@@ -139,5 +142,29 @@ public sealed partial class BF14ConquestSystem : EntitySystem
                 break;
             }
         }
+    }
+
+    /// <summary>
+    /// Source BF14 maps put the manager on the station, which has no map transform. Its grids identify the maps it owns.
+    /// Managers placed directly on a map also work, which is useful for maps without a station.
+    /// </summary>
+    private bool IsOnManagerMap(MapId pointMap, TransformComponent managerTransform, StationDataComponent? station)
+    {
+        if (pointMap == MapId.Nullspace)
+            return false;
+
+        if (managerTransform.MapID == pointMap)
+            return true;
+
+        if (station == null)
+            return false;
+
+        foreach (var grid in station.Grids)
+        {
+            if (TryComp<TransformComponent>(grid, out var gridTransform) && gridTransform.MapID == pointMap)
+                return true;
+        }
+
+        return false;
     }
 }

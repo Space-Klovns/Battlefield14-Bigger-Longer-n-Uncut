@@ -1,8 +1,10 @@
 using Content.IntegrationTests.Fixtures;
 using Content.Server._KS14.Battlefield14.Conquest;
+using Content.Server.Station.Systems;
 using Content.Shared._KS14.Battlefield14.Conquest;
 using Content.Shared.Interaction;
 using Content.Shared.Inventory;
+using Content.Shared.Station.Components;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 
@@ -28,7 +30,7 @@ public sealed class BF14ConquestTest : GameTest
     public async Task UniformCapturesAndScoresForItsFaction()
     {
         var map = await Pair.CreateTestMap();
-        EntityUid point = default, manager = default, wearer = default;
+        EntityUid point = default, manager = default, station = default, wearer = default;
         await Server.WaitPost(() =>
         {
             var coordinates = new MapCoordinates(0, 0, map.MapId);
@@ -39,6 +41,10 @@ public sealed class BF14ConquestTest : GameTest
 
             point = SEntMan.SpawnEntity("BF14TestConquestPoint", coordinates);
             manager = SEntMan.SpawnEntity("BF14ConquestManager", coordinates);
+            station = SSpawn(null);
+            SEntMan.AddComponent<StationDataComponent>(station);
+            SEntMan.AddComponent<BF14ConquestManagerComponent>(station);
+            SEntMan.System<StationSystem>().AddGridToStation(station, map.Grid);
             SEntMan.EventBus.RaiseLocalEvent(point, new ActivateInWorldEvent(wearer, point, complex: true));
         });
 
@@ -47,6 +53,7 @@ public sealed class BF14ConquestTest : GameTest
         {
             Assert.That(SComp<BF14ConquestPointComponent>(point).Owner, Is.EqualTo(BF14ConquestFaction.Nato));
             Assert.That(SComp<BF14ConquestManagerComponent>(manager).Tickets[BF14ConquestFaction.Nato], Is.GreaterThan(1f));
+            Assert.That(SComp<BF14ConquestManagerComponent>(station).Tickets[BF14ConquestFaction.Nato], Is.GreaterThan(1f));
         });
     }
 }
