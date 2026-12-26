@@ -1,6 +1,6 @@
 # Battlefield14 integration and source comparison
 
-Snapshot: Klovnstation master `4435c455e3ba99222390312ea6d1128af8c9e1a0`; Battlefield14 source main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`; local repository origin master `24ca46ad5d`. The local branch merged Klovnstation and the newer BF14 repository changes; integration uses merges to retain PR history. Merge `d82a488a84` incorporates this Klovnstation revision, and the private prototype submodule is checked out at its pinned revision `b8ef1ff554693dccc6eca45939d335d3b87cd568`.
+Snapshot: Klovnstation master `44b1ef364b74c9a9662bac0e73d67729b7e652a9`; Battlefield14 source main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`; local repository origin master `24ca46ad5d`. The local branch merged Klovnstation and the newer BF14 repository changes; integration uses merges to retain PR history. Merge `2eb0c72eea` incorporates this Klovnstation revision, and the private prototype submodule is checked out at its pinned revision `b8ef1ff554693dccc6eca45939d335d3b87cd568`.
 
 ## Existing local work
 
@@ -71,6 +71,7 @@ Source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (PR #661) is cited by t
 - [x] After restoring the VOG-25 cartridges and pouches, the DebugOpt solution built with zero errors and 3,917 warnings; the supply test passed with all 44 filled pouches. Firing and indirect fire have not been tested.
 - [x] After restoring conquest factions, capture points and scoring, the DebugOpt solution built with zero errors; one focused test passed for uniform equip, capture and scoring. Source map and game-mode integration, victory and interrupted capture remain unverified.
 - [x] Conquest managers on station entities now score points on their station grids' maps, matching source map placement. The KOTH point's collision, beacon and pinpointer components are restored. The DebugOpt solution built with zero errors; the focused capture and station-scoring test passed.
+- [x] After merging Klovnstation master `44b1ef364b`, the DebugOpt solution built with zero errors and 3,930 warnings; its focused engine-field compatibility test passed.
 - [ ] Historical Content.Tests result before the latest merges: 463 passed, one skipped. The user requested minimal testing for this update.
 - [ ] Earlier integration results predate the latest merges; the user requested minimal testing for this update. The 74 targeted merge tests, 7,307 prototype/construction tests, 596 map tests, 60 round-flow tests, 2,066 tests in the first Klovnstation-specific shard, 1,674 tests in the second and 621 UI tests passed; the remaining shards have not yet been verified. The round-flow rerun passed after fixing smoke teardown and helmet marker sprite states. Earlier successful shards exercised the previous tree and cannot validate the new BF14 content.
 - [ ] The user requested minimal testing for this update; the Release build and prototype save, map, game-mode and affected gun/inventory tests remain unverified on this latest tree. The previous extraction run was interrupted; its chronometer assertion fix passed in isolation and failed when the production map guard was deliberately removed.
