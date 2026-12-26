@@ -1,0 +1,51 @@
+- type: entity
+  id: BF14ClothingBalaclavaBase
+  parent: ClothingMaskBaseButcherable
+  abstract: true
+  components:
+  - type: Clothing
+    quickEquip: true
+    slots: [ BALACLAVA ]
+  - type: Butcherable
+    spawned:
+    - id: MaterialCloth1
+      amount: 2
+  - type: Solution
+    solution:
+      maxVol: 10
+      reagents:
+      - ReagentId: Fiber
+        Quantity: 10
+  - type: Tag
+    tags: [ ClothMade ]
+  - type: StaticPrice
+    price: 400
+  - type: HideLayerClothing
+    slots:
+    - Hair
+    - Snout
+    - HeadTop
+    - HeadSide
+
+- type: entity
+  id: BF14ClothingBalaclavaMilitarySkull
+  parent: BF14ClothingBalaclavaBase
+  name: skull balaclava
+  description: A synthetic balaclava with a skull printed on it.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Mask/skullbalaclava.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Mask/skullbalaclava.rsi
+    clothingVisuals:
+      balaclava:
+      - state: equipped-BALACLAVA
+  - type: Item
+    size: Normal
+    shape:
+    - 0,0,0,1
+  - type: IdentityBlocker
+  - type: HideLayerClothing
+    slots:
+    - Snout
+    - Hair

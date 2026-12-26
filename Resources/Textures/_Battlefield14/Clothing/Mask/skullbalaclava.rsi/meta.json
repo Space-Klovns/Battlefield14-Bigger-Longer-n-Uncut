@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "license": "CC-BY-3.0",
+  "copyright": "Taken from foundation 19, edited by JoeHammad; taken from PunishedJoe/Battlefield14 at 12cc6629d25b9a067df2d8b5bdc45aa08f1819dc",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon"
+    },
+    {
+      "name": "equipped-MASK",
+      "directions": 4
+    },
+    {
+      "name": "equipped-BALACLAVA",
+      "directions": 4
+    }
+  ]
+}
