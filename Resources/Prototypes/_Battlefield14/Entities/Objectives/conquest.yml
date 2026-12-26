@@ -1,0 +1,82 @@
+# Battlefield14 capture points use uniform-granted factions and score through a manager on the same map.
+- type: entity
+  id: BF14ConquestManager
+  name: conquest manager
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BF14ConquestManager
+
+- type: entity
+  id: BF14BaseCapturePoint
+  parent: BaseStructure
+  abstract: true
+  name: capture point
+  description: A strategic location that can be captured and controlled by factions.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: InteractionOutline
+  - type: Sprite
+    sprite: _Civ14/Objects/obj32x64.rsi
+    layers:
+    - state: fob_flipped
+      offset: 0, 0.5
+    drawdepth: OverMobs
+    noRot: true
+  - type: BF14ConquestPoint
+  - type: PointLight
+    enabled: true
+    radius: 1.5
+    energy: 2.5
+    color: "#43a20d"
+    netsync: false
+
+- type: entity
+  id: BF14CapturePoint
+  parent: BF14BaseCapturePoint
+
+- type: entity
+  id: BF14CapturePointEngineering
+  parent: BF14BaseCapturePoint
+  name: engineering control point
+
+- type: entity
+  id: BF14CapturePointMedical
+  parent: BF14BaseCapturePoint
+  name: medical control point
+
+- type: entity
+  id: BF14CapturePointBridge
+  parent: BF14BaseCapturePoint
+  name: bridge control point
+  components:
+  - type: BF14ConquestPoint
+    ticketValue: 3
+
+- type: entity
+  id: BF14CapturePointBridge20Minutes
+  parent: BF14CapturePointBridge
+  suffix: 30 tickets per second
+  components:
+  - type: BF14ConquestPoint
+    ticketValue: 30
+
+- type: entity
+  id: BF14CapturePointSecurity
+  parent: BF14BaseCapturePoint
+  name: security control point
+
+- type: entity
+  id: BF14CapturePointCargo
+  parent: BF14BaseCapturePoint
+  name: cargo control point
+
+- type: entity
+  id: BF14CapturePointAtmospherics
+  parent: BF14BaseCapturePoint
+  name: atmospherics control point
+
+- type: entity
+  id: BF14CapturePointResearch
+  parent: BF14BaseCapturePoint
+  name: research control point

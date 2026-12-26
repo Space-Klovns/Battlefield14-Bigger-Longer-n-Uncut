@@ -1,0 +1,52 @@
+using Content.IntegrationTests.Fixtures;
+using Content.Server._KS14.Battlefield14.Conquest;
+using Content.Shared._KS14.Battlefield14.Conquest;
+using Content.Shared.Interaction;
+using Content.Shared.Inventory;
+using Robust.Shared.GameObjects;
+using Robust.Shared.Map;
+
+namespace Content.IntegrationTests.Tests._Battlefield14.Conquest;
+
+[TestFixture]
+[TestOf(typeof(BF14ConquestSystem))]
+public sealed class BF14ConquestTest : GameTest
+{
+    public override PoolSettings PoolSettings => PsDisconnected;
+
+    [TestPrototypes]
+    private const string Prototypes = @"
+- type: entity
+  id: BF14TestConquestPoint
+  parent: BF14CapturePoint
+  components:
+  - type: BF14ConquestPoint
+    captureTime: 0.1
+";
+
+    [Test]
+    public async Task UniformCapturesAndScoresForItsFaction()
+    {
+        var map = await Pair.CreateTestMap();
+        EntityUid point = default, manager = default, wearer = default;
+        await Server.WaitPost(() =>
+        {
+            var coordinates = new MapCoordinates(0, 0, map.MapId);
+            wearer = SEntMan.SpawnEntity("MobHuman", coordinates);
+            var uniform = SEntMan.SpawnEntity("BF14ClothingUniformJumpsuitCamoUS", coordinates);
+            Assert.That(SEntMan.System<InventorySystem>().TryEquip(wearer, uniform, "jumpsuit", silent: true, force: true));
+            Assert.That(SComp<BF14ConquestFactionComponent>(wearer).Faction, Is.EqualTo(BF14ConquestFaction.Nato));
+
+            point = SEntMan.SpawnEntity("BF14TestConquestPoint", coordinates);
+            manager = SEntMan.SpawnEntity("BF14ConquestManager", coordinates);
+            SEntMan.EventBus.RaiseLocalEvent(point, new ActivateInWorldEvent(wearer, point, complex: true));
+        });
+
+        await Pair.RunTicksSync(30);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(SComp<BF14ConquestPointComponent>(point).Owner, Is.EqualTo(BF14ConquestFaction.Nato));
+            Assert.That(SComp<BF14ConquestManagerComponent>(manager).Tickets[BF14ConquestFaction.Nato], Is.GreaterThan(1f));
+        });
+    }
+}
