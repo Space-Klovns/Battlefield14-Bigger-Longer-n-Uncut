@@ -1,6 +1,6 @@
 # Battlefield14 integration and source comparison
 
-Snapshot: Klovnstation master `038304e4a4df882a1c39290418a113e17b23e7bf`; Battlefield14 source main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`; local repository origin master `24ca46ad5d`. The local branch merged Klovnstation and the newer BF14 repository changes; integration uses merges to retain PR history. Merge `e3dca01742` incorporates this Klovnstation revision, and the private prototype submodule is checked out at its pinned revision `b8ef1ff554693dccc6eca45939d335d3b87cd568`.
+Snapshot: Klovnstation master `79adbe7aaebf885b0bc9667a2856202b7ec25409`; Battlefield14 source main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`; local repository origin master `24ca46ad5d`. The local branch merged Klovnstation and the newer BF14 repository changes; integration uses merges to retain PR history. Merge `a246643638` incorporates this Klovnstation revision, and the private prototype submodule is checked out at its pinned revision `b8ef1ff554693dccc6eca45939d335d3b87cd568`.
 
 ## Existing local work
 
@@ -66,6 +66,7 @@ Source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (PR #661) is cited by t
 - [x] After restoring the CMB MK3A2 variant, the normal DebugOpt solution built with zero errors and 3,319 warnings. A focused check verified that its signal light activates without changing the held sprite or preventing grenade priming. Its rendered appearance remains unverified.
 - [x] After merging Klovnstation master `43f9842ec6`, the normal DebugOpt solution rebuilt with zero errors and 490 warnings. Three focused checks passed: Battlefield14 attachment recoil, Klovnstation one-handed spread, and the raid-watch merge conflict.
 - [x] After merging Klovnstation master `038304e4a4`, the DebugOpt solution built with zero errors and 3,852 warnings; the focused AK bayonet mount/removal check passed.
+- [x] After merging Klovnstation master `79adbe7aaa`, the DebugOpt solution built with zero errors and 3,911 warnings; the focused fragmentation collision test passed.
 - [ ] Historical Content.Tests result before the latest merges: 463 passed, one skipped. The user requested minimal testing for this update.
 - [ ] Earlier integration results predate the latest merges; the user requested minimal testing for this update. The 74 targeted merge tests, 7,307 prototype/construction tests, 596 map tests, 60 round-flow tests, 2,066 tests in the first Klovnstation-specific shard, 1,674 tests in the second and 621 UI tests passed; the remaining shards have not yet been verified. The round-flow rerun passed after fixing smoke teardown and helmet marker sprite states. Earlier successful shards exercised the previous tree and cannot validate the new BF14 content.
 - [ ] The user requested minimal testing for this update; the Release build and prototype save, map, game-mode and affected gun/inventory tests remain unverified on this latest tree. The previous extraction run was interrupted; its chronometer assertion fix passed in isolation and failed when the production map guard was deliberately removed.
