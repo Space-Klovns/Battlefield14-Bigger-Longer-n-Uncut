@@ -41,3 +41,76 @@
     layers:
     - state: crypt_silver
     - state: nano_label
+- type: entity
+  parent: BF14EncryptionKeyUS
+  id: BF14EncryptionKeyDE
+  name: DE communications encryption key
+  description: An encryption key for German communications.
+  components:
+  - type: EncryptionKey
+    channels: [ BF14DERadio ]
+    defaultChannel: BF14DERadio
+
+- type: entity
+  parent: BF14EncryptionKeyUS
+  id: BF14EncryptionKeyScav
+  name: scavenger communications encryption key
+  description: An encryption key for scavenger communications.
+  components:
+  - type: EncryptionKey
+    channels: [ BF14ScavRadio ]
+    defaultChannel: BF14ScavRadio
+
+- type: entity
+  parent: BF14EncryptionKeyUS
+  id: BF14EncryptionKeyAlpha
+  name: alpha fireteam encryption key
+  components:
+  - type: EncryptionKey
+    channels: [ BF14AlphaRadio ]
+    defaultChannel: BF14AlphaRadio
+
+- type: entity
+  parent: BF14EncryptionKeyUS
+  id: BF14EncryptionKeyBravo
+  name: bravo fireteam encryption key
+  components:
+  - type: EncryptionKey
+    channels: [ BF14BravoRadio ]
+    defaultChannel: BF14BravoRadio
+
+- type: entity
+  parent: BF14EncryptionKeyUS
+  id: BF14EncryptionKeyCharlie
+  name: charlie fireteam encryption key
+  components:
+  - type: EncryptionKey
+    channels: [ BF14CharlieRadio ]
+    defaultChannel: BF14CharlieRadio
+
+- type: entity
+  parent: BF14EncryptionKeyRU
+  id: BF14EncryptionKeyZarya
+  name: zarya fireteam encryption key
+  components:
+  - type: EncryptionKey
+    channels: [ BF14ZaryaRadio ]
+    defaultChannel: BF14ZaryaRadio
+
+- type: entity
+  parent: BF14EncryptionKeyRU
+  id: BF14EncryptionKeyOlga
+  name: olga fireteam encryption key
+  components:
+  - type: EncryptionKey
+    channels: [ BF14OlgaRadio ]
+    defaultChannel: BF14OlgaRadio
+
+- type: entity
+  parent: BF14EncryptionKeyRU
+  id: BF14EncryptionKeyVlad
+  name: vlad fireteam encryption key
+  components:
+  - type: EncryptionKey
+    channels: [ BF14VladRadio ]
+    defaultChannel: BF14VladRadio

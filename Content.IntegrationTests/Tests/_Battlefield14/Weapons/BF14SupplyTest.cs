@@ -49,6 +49,14 @@ public sealed class BF14SupplyTest : GameTest
             Assert.That(ruChannels.Channels.Contains("Common"), Is.True);
             Assert.That(usChannels.DefaultChannel, Is.EqualTo("BF14USRadio"));
             Assert.That(ruChannels.DefaultChannel, Is.EqualTo("BF14RURadio"));
+            var deCommand = SSpawnAtPosition("BF14ClothingHeadsetAltDECommand", origin);
+            var ruCommand = SSpawnAtPosition("BF14ClothingHeadsetAltRUCommand", origin);
+            var deCommandChannels = SEntMan.GetComponent<EncryptionKeyHolderComponent>(deCommand);
+            var ruCommandChannels = SEntMan.GetComponent<EncryptionKeyHolderComponent>(ruCommand);
+            Assert.That(deCommandChannels.DefaultChannel, Is.EqualTo("BF14DERadio"));
+            Assert.That(deCommandChannels.Channels.Contains("BF14CharlieRadio"), Is.True);
+            Assert.That(ruCommandChannels.DefaultChannel, Is.EqualTo("BF14RURadio"));
+            Assert.That(ruCommandChannels.Channels.Contains("BF14VladRadio"), Is.True);
             var umpCase = SSpawnAtPosition("BF14WeaponCaseLongDEUMP45", origin);
             var contents = SEntMan.GetComponent<StorageComponent>(umpCase).Container.ContainedEntities;
             Assert.That(contents.Count, Is.EqualTo(6));

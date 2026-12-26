@@ -7,6 +7,72 @@
   longRange: true
 
 - type: radioChannel
+  id: BF14DERadio
+  name: bf14-radio-de
+  # 'x' is already used by the xenoborg channel.
+  keycode: 'j'
+  frequency: 1220
+  color: "#943aaa"
+  longRange: true
+
+- type: radioChannel
+  id: BF14ScavRadio
+  name: bf14-radio-scav
+  # 'b' is already used by the binary channel.
+  keycode: 'q'
+  frequency: 1290
+  color: "#fca503"
+  longRange: true
+
+- type: radioChannel
+  id: BF14AlphaRadio
+  name: bf14-radio-alpha
+  keycode: '1'
+  frequency: 1211
+  color: "#5e75ff"
+  longRange: true
+
+- type: radioChannel
+  id: BF14BravoRadio
+  name: bf14-radio-bravo
+  keycode: '2'
+  frequency: 1212
+  color: "#c6e935"
+  longRange: true
+
+- type: radioChannel
+  id: BF14CharlieRadio
+  name: bf14-radio-charlie
+  keycode: '3'
+  frequency: 1213
+  color: "#20c839"
+  longRange: true
+
+- type: radioChannel
+  id: BF14ZaryaRadio
+  name: bf14-radio-zarya
+  keycode: '5'
+  frequency: 1231
+  color: "#ff4646"
+  longRange: true
+
+- type: radioChannel
+  id: BF14OlgaRadio
+  name: bf14-radio-olga
+  keycode: '6'
+  frequency: 1232
+  color: "#cfcfcf"
+  longRange: true
+
+- type: radioChannel
+  id: BF14VladRadio
+  name: bf14-radio-vlad
+  keycode: '7'
+  frequency: 1233
+  color: "#e3a131"
+  longRange: true
+
+- type: radioChannel
   id: BF14RURadio
   name: bf14-radio-ru
   # Klovnstation reserves the source's 'z' shortcut for the mothership channel.

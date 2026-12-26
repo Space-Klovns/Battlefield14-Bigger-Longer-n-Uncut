@@ -47,3 +47,76 @@
     sprite: _Battlefield14/Clothing/Ears/Headsets/ru_alt.rsi
   - type: Clothing
     sprite: _Battlefield14/Clothing/Ears/Headsets/ru_alt.rsi
+- type: entity
+  parent: BF14ClothingHeadsetAltUS
+  id: BF14ClothingHeadsetAltUSCommand
+  name: US command over-ear headset
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - BF14EncryptionKeyUS
+      - EncryptionKeyCommon
+      - BF14EncryptionKeyAlpha
+      - BF14EncryptionKeyBravo
+      - BF14EncryptionKeyCharlie
+
+- type: entity
+  parent: BF14ClothingHeadsetAltUS
+  id: BF14ClothingHeadsetAltDE
+  name: DE over-ear headset
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - BF14EncryptionKeyDE
+      - EncryptionKeyCommon
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Ears/Headsets/de_alt.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Ears/Headsets/de_alt.rsi
+
+- type: entity
+  parent: BF14ClothingHeadsetAltDE
+  id: BF14ClothingHeadsetAltDECommand
+  name: DE command over-ear headset
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - BF14EncryptionKeyDE
+      - EncryptionKeyCommon
+      - BF14EncryptionKeyAlpha
+      - BF14EncryptionKeyBravo
+      - BF14EncryptionKeyCharlie
+
+- type: entity
+  parent: BF14ClothingHeadsetAltRU
+  id: BF14ClothingHeadsetAltRUCommand
+  name: RU command over-ear headset
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - BF14EncryptionKeyRU
+      - EncryptionKeyCommon
+      - BF14EncryptionKeyZarya
+      - BF14EncryptionKeyOlga
+      - BF14EncryptionKeyVlad
+
+- type: entity
+  parent: ClothingHeadsetAlt
+  id: BF14ClothingHeadsetAltScav
+  name: scavenger over-ear headset
+  components:
+  - type: EncryptionKeyHolder
+    keySlots: 5
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - BF14EncryptionKeyScav
+      - EncryptionKeyCommon
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/security.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/security.rsi
