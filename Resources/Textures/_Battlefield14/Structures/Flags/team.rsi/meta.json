@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Made by WillyBillyGilly for Battlefield14; taken from PunishedJoe/Battlefield14 at 12cc6629d25b9a067df2d8b5bdc45aa08f1819dc",
+  "size": {
+    "x": 48,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "blueteam"
+    },
+    {
+      "name": "redteam"
+    }
+  ]
+}

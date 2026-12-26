@@ -1,0 +1,71 @@
+- type: entity
+  id: BF14BlueTeamFlag
+  parent: BaseFlag
+  name: blue team flag
+  description: A flag marking the blue team's position.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Structures/Flags/team.rsi
+    state: blueteam
+  - type: DisassembleOnAltVerb
+    prototypeToSpawn: BF14BlueTeamFlagFolded
+    disassembleTime: 3
+
+- type: entity
+  id: BF14RedTeamFlag
+  parent: BaseFlag
+  name: red team flag
+  description: A flag marking the red team's position.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Structures/Flags/team.rsi
+    state: redteam
+  - type: DisassembleOnAltVerb
+    prototypeToSpawn: BF14RedTeamFlagFolded
+    disassembleTime: 3
+
+- type: entity
+  id: BF14BlueTeamFlagFolded
+  parent: BaseItem
+  name: blue team flag
+  description: A folded flag marking the blue team's position.
+  components:
+  - type: Sprite
+    sprite: Clothing/Multiple/towel.rsi
+    layers:
+    - state: icon
+      color: "#004282"
+  - type: Item
+    size: Small
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#004282"
+      right:
+      - state: inhand-right
+        color: "#004282"
+  - type: SpawnAfterInteract
+    prototype: BF14BlueTeamFlag
+    doAfter: 3
+    removeOnInteract: true
+
+- type: entity
+  id: BF14RedTeamFlagFolded
+  parent: BF14BlueTeamFlagFolded
+  name: red team flag
+  description: A folded flag marking the red team's position.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#b70f0f"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#b70f0f"
+      right:
+      - state: inhand-right
+        color: "#b70f0f"
+  - type: SpawnAfterInteract
+    prototype: BF14RedTeamFlag
