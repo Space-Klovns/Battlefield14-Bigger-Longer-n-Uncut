@@ -346,6 +346,46 @@
       amount: 6
 
 - type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledVOG25
+  suffix: Filled, VOG-25
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14CartridgeGrenadeVOG25HEFrag
+      amount: 6
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledVOG25Thermobaric
+  suffix: Filled, VG-40TB
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14CartridgeGrenadeVOG25Thermobaric
+      amount: 6
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledVOG25Illumination
+  suffix: Filled, VSG-25
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14CartridgeGrenadeVOG25Illumination
+      amount: 6
+
+- type: entity
+  parent: BF14PouchGrenades
+  id: BF14PouchGrenadesFilledVOG25IlluminationPara
+  suffix: Filled, VG-40OP
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14CartridgeGrenadeVOG25IlluminationPara
+      amount: 6
+
+- type: entity
   parent: BF14PouchFlares
   id: BF14PouchFlaresFilled
   suffix: Filled

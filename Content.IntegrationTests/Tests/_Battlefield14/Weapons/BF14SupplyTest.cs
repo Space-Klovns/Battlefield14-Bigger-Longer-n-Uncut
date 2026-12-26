@@ -58,7 +58,7 @@ public sealed class BF14SupplyTest : GameTest
                 }
             }
             Assert.That(checkedKits, Is.GreaterThanOrEqualTo(70));
-            Assert.That(checkedPouches, Is.GreaterThanOrEqualTo(40));
+            Assert.That(checkedPouches, Is.GreaterThanOrEqualTo(44));
         });
     }
 }
