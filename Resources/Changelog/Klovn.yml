@@ -3925,3 +3925,105 @@ Entries:
       message: Flood infectors can travel through the station's vents and pipes.
   id: 325
   time: '2026-12-25T18:38:11.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Ore receivers no longer lose small shares of ore, and start again by
+        themselves after a pause.
+    - type: Fix
+      message: Different emitters no longer share a label on linked sensor consoles.
+    - type: Fix
+      message: Sensor readouts and sensor names now follow your language.
+    - type: Fix
+      message: Very long ships flying alongside are now picked up by sensors.
+    - type: Fix
+      message: The fax LLM no longer gets stuck after one bad answer.
+  id: 326
+  time: '2026-12-25T19:07:28.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Special rooms on raid maps are no longer sometimes sealed off from the
+        rest of the map.
+  id: 327
+  time: '2026-12-25T23:39:16.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: Whispers hidden from chat are no longer read aloud by text-to-speech.
+    - type: Fix
+      message: >-
+        Mass driver consoles no longer list the same driver twice, and idle mass
+        drivers draw their full idle power from the start.
+    - type: Fix
+      message: >-
+        A refused execution no longer stops you from executing anyone
+        afterwards.
+  id: 328
+  time: '2026-12-26T01:09:01.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: Fixed a client crash when a shot of yours got stuck in something.
+    - type: Fix
+      message: Your own shots are no longer invisible to you after being reflected.
+    - type: Fix
+      message: Point-blank shots no longer fly on after hitting.
+    - type: Fix
+      message: >-
+        Chemical rounds fired together no longer add their chemicals to each
+        other's pellets.
+  id: 329
+  time: '2026-12-26T02:37:46.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Admins: Set Outfit now gives a job's full gear, including what belongs
+        in the bag.
+    - type: Fix
+      message: >-
+        Admins: Set Outfit no longer deletes what is inside a cursed bag, and no
+        longer renames the target.
+    - type: Tweak
+      message: >-
+        Admins: Set Outfit drops what the target is holding, and tells you what
+        it couldn't give them.
+  id: 330
+  time: '2026-12-26T04:15:14.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: Voice through a vehicle's hull is kept in replays you record.
+    - type: Fix
+      message: The voice page says when signing in took too long instead of retrying.
+    - type: Tweak
+      message: >-
+        Admins: vcunmute works on players who have left, by name or user id, and
+        vcmutes lists names.
+  id: 331
+  time: '2026-12-26T05:16:18.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        The server no longer sends players the invisible stand-ins it uses for
+        lag compensation.
+  id: 332
+  time: '2026-12-26T07:01:17.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: The Chemicals and Drinks guidebook pages open faster.
+  id: 333
+  time: '2026-12-26T07:02:40.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Operatives that dive while running no longer end up off to the side of
+        where they meant to go.
+  id: 334
+  time: '2026-12-26T08:52:30.0000000+00:00'
