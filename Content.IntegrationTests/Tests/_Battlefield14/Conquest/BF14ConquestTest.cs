@@ -35,9 +35,14 @@ public sealed class BF14ConquestTest : GameTest
         {
             var coordinates = new MapCoordinates(0, 0, map.MapId);
             wearer = SEntMan.SpawnEntity("MobHuman", coordinates);
-            var uniform = SEntMan.SpawnEntity("BF14ClothingUniformJumpsuitCamoUS", coordinates);
+            var uniform = SEntMan.SpawnEntity("BF14ClothingUniformJumpsuitMilitaryColorBlueTDM", coordinates);
             Assert.That(SEntMan.System<InventorySystem>().TryEquip(wearer, uniform, "jumpsuit", silent: true, force: true));
             Assert.That(SComp<BF14ConquestFactionComponent>(wearer).Faction, Is.EqualTo(BF14ConquestFaction.Nato));
+
+            var redWearer = SEntMan.SpawnEntity("MobHuman", coordinates);
+            var redUniform = SEntMan.SpawnEntity("BF14ClothingUniformJumpsuitMilitaryColorRedReconTDM", coordinates);
+            Assert.That(SEntMan.System<InventorySystem>().TryEquip(redWearer, redUniform, "jumpsuit", silent: true, force: true));
+            Assert.That(SComp<BF14ConquestFactionComponent>(redWearer).Faction, Is.EqualTo(BF14ConquestFaction.Warpact));
 
             point = SEntMan.SpawnEntity("BF14TestConquestPoint", coordinates);
             manager = SEntMan.SpawnEntity("BF14ConquestManager", coordinates);

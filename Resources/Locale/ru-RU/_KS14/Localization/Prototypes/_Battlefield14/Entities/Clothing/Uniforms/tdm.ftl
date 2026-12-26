@@ -1,0 +1,10 @@
+ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM = белая форма бойца
+    .desc = Опознавательная форма, которую нельзя снять.
+ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM = синяя форма бойца
+    .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM.desc }
+ent-BF14ClothingUniformJumpsuitMilitaryColorBlueReconTDM = { ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM }
+    .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM.desc }
+ent-BF14ClothingUniformJumpsuitMilitaryColorRedTDM = красная форма бойца
+    .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM.desc }
+ent-BF14ClothingUniformJumpsuitMilitaryColorRedReconTDM = { ent-BF14ClothingUniformJumpsuitMilitaryColorRedTDM }
+    .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorRedTDM.desc }

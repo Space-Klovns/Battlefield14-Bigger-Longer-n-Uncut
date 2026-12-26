@@ -350,55 +350,54 @@
 
 #region TDM
 
-#- type: entity
-#  parent: ClothingUniformBase
-#  id: BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM
-#  description: unremovable identification suit
-#  name: white goon uniform
-#  suffix: Unremoveable
-#  components:
-#  - type: Unremoveable
-#  - type: Sprite
-#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/whitegoon1.rsi
-#  - type: Clothing
-#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/whitegoon1.rsi
-#
-##- type: entity
-##  parent: [ClothingUniformJumpsuitMilitaryColorWhiteTDM, BF14ClothingUniformBaseNATO ]
-##  id: BF14ClothingUniformJumpsuitMilitaryColorBlueTDM
-##  name: blue goon uniform
-##  components:
-##  - type: Sprite
-##    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon1.rsi
-##  - type: Clothing
-##    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon1.rsi
-#
-#- type: entity
-#  parent: ClothingUniformJumpsuitMilitaryColorBlueTDM
-#  id: BF14ClothingUniformJumpsuitMilitaryColorBlueReconTDM
-#  components:
-#  - type: Sprite
-#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon2.rsi
-#  - type: Clothing
-#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon2.rsi
-#
-##- type: entity
-##  parent: [ClothingUniformJumpsuitMilitaryColorWhiteTDM, BF14ClothingUniformBasePACT ]
-##  id: BF14ClothingUniformJumpsuitMilitaryColorRedTDM
-##  description: unremovable identification suit
-##  name: red goon uniform
-##  components:
-##  - type: Sprite
-##    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon1.rsi
-##  - type: Clothing
-##    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon1.rsi
-#
-#- type: entity
-#  parent: ClothingUniformJumpsuitMilitaryColorRedTDM
-#  id: BF14ClothingUniformJumpsuitMilitaryColorRedReconTDM
-#  description: unremovable identification suit
-#  components:
-#  - type: Sprite
-#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon2.rsi
-#  - type: Clothing
-#    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon2.rsi
+- type: entity
+  parent: ClothingUniformBase
+  id: BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM
+  description: An identification uniform that cannot be removed.
+  name: white goon uniform
+  suffix: Unremoveable
+  components:
+  - type: Unremoveable
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/whitegoon1.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/whitegoon1.rsi
+
+- type: entity
+  parent: [ BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM, BF14ClothingUniformBaseNATO ]
+  id: BF14ClothingUniformJumpsuitMilitaryColorBlueTDM
+  name: blue goon uniform
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon1.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon1.rsi
+
+- type: entity
+  parent: BF14ClothingUniformJumpsuitMilitaryColorBlueTDM
+  id: BF14ClothingUniformJumpsuitMilitaryColorBlueReconTDM
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon2.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/bluegoon2.rsi
+
+- type: entity
+  parent: [ BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM, BF14ClothingUniformBasePACT ]
+  id: BF14ClothingUniformJumpsuitMilitaryColorRedTDM
+  name: red goon uniform
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon1.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon1.rsi
+
+- type: entity
+  parent: BF14ClothingUniformJumpsuitMilitaryColorRedTDM
+  id: BF14ClothingUniformJumpsuitMilitaryColorRedReconTDM
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon2.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/redgoon2.rsi
+

@@ -1,0 +1,10 @@
+ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM = white goon uniform
+    .desc = An identification uniform that cannot be removed.
+ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM = blue goon uniform
+    .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM.desc }
+ent-BF14ClothingUniformJumpsuitMilitaryColorBlueReconTDM = { ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM }
+    .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM.desc }
+ent-BF14ClothingUniformJumpsuitMilitaryColorRedTDM = red goon uniform
+    .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM.desc }
+ent-BF14ClothingUniformJumpsuitMilitaryColorRedReconTDM = { ent-BF14ClothingUniformJumpsuitMilitaryColorRedTDM }
+    .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorRedTDM.desc }
