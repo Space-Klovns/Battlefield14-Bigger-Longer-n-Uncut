@@ -1,6 +1,7 @@
 #nullable enable
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
+using Content.Shared.Radio.Components;
 using Content.Shared.Storage;
 using Content.Shared.Storage.Components;
 using Robust.Shared.GameObjects;
@@ -38,6 +39,16 @@ public sealed class BF14SupplyTest : GameTest
             var belt = SSpawnAtPosition("BF14TestAssaultBeltFilled", origin);
             Assert.That(SEntMan.GetComponent<StorageComponent>(belt).Container.ContainedEntities.Count, Is.EqualTo(7),
                 "the assault belt should fit the source blue rifleman's magazines");
+            var usHeadset = SSpawnAtPosition("BF14ClothingHeadsetAltUS", origin);
+            var ruHeadset = SSpawnAtPosition("BF14ClothingHeadsetAltRU", origin);
+            var usChannels = SEntMan.GetComponent<EncryptionKeyHolderComponent>(usHeadset);
+            var ruChannels = SEntMan.GetComponent<EncryptionKeyHolderComponent>(ruHeadset);
+            Assert.That(usChannels.Channels.Contains("BF14USRadio"), Is.True);
+            Assert.That(ruChannels.Channels.Contains("BF14RURadio"), Is.True);
+            Assert.That(usChannels.Channels.Contains("Common"), Is.True);
+            Assert.That(ruChannels.Channels.Contains("Common"), Is.True);
+            Assert.That(usChannels.DefaultChannel, Is.EqualTo("BF14USRadio"));
+            Assert.That(ruChannels.DefaultChannel, Is.EqualTo("BF14RURadio"));
             var umpCase = SSpawnAtPosition("BF14WeaponCaseLongDEUMP45", origin);
             var contents = SEntMan.GetComponent<StorageComponent>(umpCase).Container.ContainedEntities;
             Assert.That(contents.Count, Is.EqualTo(6));

@@ -1,0 +1,10 @@
+bf14-radio-us = US
+bf14-radio-ru = Russia
+ent-BF14EncryptionKeyUS = US communications encryption key
+    .desc = An encryption key for US communications.
+ent-BF14EncryptionKeyRU = RU communications encryption key
+    .desc = An encryption key for Russian communications.
+ent-BF14ClothingHeadsetAltUS = US over-ear headset
+    .desc = An updated, modular intercom that fits over the head. Takes encryption keys.
+ent-BF14ClothingHeadsetAltRU = RU over-ear headset
+    .desc = An updated, modular intercom that fits over the head. Takes encryption keys.

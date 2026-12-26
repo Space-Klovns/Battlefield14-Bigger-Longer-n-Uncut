@@ -1,0 +1,16 @@
+- type: radioChannel
+  id: BF14USRadio
+  name: bf14-radio-us
+  keycode: 'w'
+  frequency: 1210
+  color: "#2948ff"
+  longRange: true
+
+- type: radioChannel
+  id: BF14RURadio
+  name: bf14-radio-ru
+  # Klovnstation reserves the source's 'z' shortcut for the mothership channel.
+  keycode: 'k'
+  frequency: 1230
+  color: "#d30000"
+  longRange: true

@@ -14,3 +14,36 @@
       sprite: Clothing/Ears/Headsets/security.rsi
     - type: Clothing
       sprite: Clothing/Ears/Headsets/security.rsi
+- type: entity
+  parent: ClothingHeadsetAlt
+  id: BF14ClothingHeadsetAltUS
+  name: US over-ear headset
+  components:
+  - type: EncryptionKeyHolder
+    keySlots: 5
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - BF14EncryptionKeyUS
+      - EncryptionKeyCommon
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Ears/Headsets/us_alt.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Ears/Headsets/us_alt.rsi
+
+- type: entity
+  parent: ClothingHeadsetAlt
+  id: BF14ClothingHeadsetAltRU
+  name: RU over-ear headset
+  components:
+  - type: EncryptionKeyHolder
+    keySlots: 5
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - BF14EncryptionKeyRU
+      - EncryptionKeyCommon
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Ears/Headsets/ru_alt.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Ears/Headsets/ru_alt.rsi

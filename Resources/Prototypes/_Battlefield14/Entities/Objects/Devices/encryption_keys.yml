@@ -12,3 +12,32 @@
       layers:
         - state: crypt_silver
         - state: nano_label
+- type: entity
+  parent: EncryptionKey
+  id: BF14EncryptionKeyUS
+  name: US communications encryption key
+  description: An encryption key for US communications.
+  components:
+  - type: EncryptionKey
+    channels:
+    - BF14USRadio
+    defaultChannel: BF14USRadio
+  - type: Sprite
+    layers:
+    - state: crypt_silver
+    - state: nano_label
+
+- type: entity
+  parent: EncryptionKey
+  id: BF14EncryptionKeyRU
+  name: RU communications encryption key
+  description: An encryption key for Russian communications.
+  components:
+  - type: EncryptionKey
+    channels:
+    - BF14RURadio
+    defaultChannel: BF14RURadio
+  - type: Sprite
+    layers:
+    - state: crypt_silver
+    - state: nano_label
