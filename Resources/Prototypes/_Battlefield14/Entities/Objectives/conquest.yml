@@ -8,21 +8,44 @@
 
 - type: entity
   id: BF14BaseCapturePoint
-  parent: BaseStructure
   abstract: true
   name: capture point
   description: A strategic location that can be captured and controlled by factions.
   placement:
     mode: SnapgridCenter
   components:
+  - type: Clickable
   - type: InteractionOutline
   - type: Sprite
     sprite: _Civ14/Objects/obj32x64.rsi
     layers:
     - state: fob_flipped
       offset: 0, 0.5
+      map: [ "enum.DamageStateVisualLayers.Base" ]
     drawdepth: OverMobs
     noRot: true
+  - type: RandomSprite
+    available:
+    - enum.DamageStateVisualLayers.Base:
+        fob: ""
+        fob_flipped: ""
+  - type: Appearance
+  - type: Transform
+    anchored: true
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - TableLayer
+        - LowImpassable
   - type: BF14ConquestPoint
   - type: PointLight
     enabled: true
@@ -30,10 +53,23 @@
     energy: 2.5
     color: "#43a20d"
     netsync: false
+  - type: NavMapBeacon
+    defaultText: bf14-conquest-point-beacon
+    color: "#FFFF00"
+  - type: WarpPoint
+    location: capture point
 
 - type: entity
   id: BF14CapturePoint
   parent: BF14BaseCapturePoint
+
+- type: entity
+  id: BF14CapturePointDeathmatchKOTH
+  parent: BF14BaseCapturePoint
+  suffix: KOTH
+  components:
+  - type: NukeDisk # The source maps use nuclear pinpointers to locate the hill.
+  - type: ArrivalsBlacklist
 
 - type: entity
   id: BF14CapturePointEngineering

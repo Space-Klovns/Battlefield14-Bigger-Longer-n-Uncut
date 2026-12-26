@@ -1,4 +1,5 @@
 bf14-conquest-capture-verb = Захватить точку
+bf14-conquest-point-beacon = Контрольная точка
 bf14-conquest-no-faction = Для захвата этой точки нужна форма фракции.
 bf14-conquest-already-owned = Ваша фракция уже контролирует эту точку.
 bf14-conquest-started = Захват начат.
@@ -16,6 +17,8 @@ bf14-conquest-winner = { $faction ->
 ent-BF14BaseCapturePoint = контрольная точка
     .desc = Стратегическая позиция, которую могут захватить и удерживать фракции.
 ent-BF14CapturePoint = { ent-BF14BaseCapturePoint }
+    .desc = { ent-BF14BaseCapturePoint.desc }
+ent-BF14CapturePointDeathmatchKOTH = { ent-BF14BaseCapturePoint }
     .desc = { ent-BF14BaseCapturePoint.desc }
 ent-BF14CapturePointEngineering = контрольная точка инженерного отдела
     .desc = { ent-BF14BaseCapturePoint.desc }

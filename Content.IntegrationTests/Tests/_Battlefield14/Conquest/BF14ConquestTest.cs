@@ -20,7 +20,7 @@ public sealed class BF14ConquestTest : GameTest
     private const string Prototypes = @"
 - type: entity
   id: BF14TestConquestPoint
-  parent: BF14CapturePoint
+  parent: BF14CapturePointDeathmatchKOTH
   components:
   - type: BF14ConquestPoint
     captureTime: 0.1
