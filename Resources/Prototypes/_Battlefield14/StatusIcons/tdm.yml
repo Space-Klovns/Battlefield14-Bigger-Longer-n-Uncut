@@ -1,0 +1,36 @@
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNATORifleman
+  icon:
+    sprite: /Textures/_Battlefield14/Interface/Misc/class_icons.rsi
+    state: natoinfantry
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNATOSpecialForces
+  icon:
+    sprite: /Textures/_Battlefield14/Interface/Misc/class_icons.rsi
+    state: natospecialforces
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNATORecon
+  icon:
+    sprite: /Textures/_Battlefield14/Interface/Misc/class_icons.rsi
+    state: natorecon
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconPACTRifleman
+  icon:
+    sprite: /Textures/_Battlefield14/Interface/Misc/class_icons.rsi
+    state: pactinfantry
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconPACTSpecialForces
+  icon:
+    sprite: /Textures/_Battlefield14/Interface/Misc/class_icons.rsi
+    state: pactspecialforces
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconPACTRecon
+  icon:
+    sprite: /Textures/_Battlefield14/Interface/Misc/class_icons.rsi
+    state: pactrecon

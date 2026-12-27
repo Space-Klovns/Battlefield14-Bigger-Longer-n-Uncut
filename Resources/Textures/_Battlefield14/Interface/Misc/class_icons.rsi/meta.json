@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "license": "CC-BY-NC-SA-4.0",
+  "copyright": "Made by JoeHammad; reduced to the six team role icons",
+  "size": {
+    "x": 8,
+    "y": 8
+  },
+  "states": [
+    {
+      "name": "natoinfantry"
+    },
+    {
+      "name": "natorecon"
+    },
+    {
+      "name": "natospecialforces"
+    },
+    {
+      "name": "pactinfantry"
+    },
+    {
+      "name": "pactrecon"
+    },
+    {
+      "name": "pactspecialforces"
+    }
+  ]
+}
