@@ -28,6 +28,29 @@
     - HeadSide
 
 - type: entity
+  id: BF14ClothingBalaclavaMilitary
+  parent: BF14ClothingBalaclavaBase
+  name: military balaclava
+  description: A breathable synthetic balaclava for concealing the wearer's face.
+  components:
+  - type: Sprite
+    sprite: Clothing/Mask/ninja.rsi
+  - type: Clothing
+    sprite: Clothing/Mask/ninja.rsi
+    clothingVisuals:
+      balaclava:
+      - state: equipped-MASK
+  - type: Item
+    size: Normal
+    shape:
+    - 0,0,0,1
+  - type: IdentityBlocker
+  - type: HideLayerClothing
+    slots:
+    - Snout
+    - Hair
+
+- type: entity
   id: BF14ClothingBalaclavaMilitarySkull
   parent: BF14ClothingBalaclavaBase
   name: skull balaclava
