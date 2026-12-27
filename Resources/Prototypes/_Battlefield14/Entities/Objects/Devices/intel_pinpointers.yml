@@ -1,0 +1,35 @@
+- type: entity
+  id: BF14PinpointerBlueIntel
+  parent: PinpointerBase
+  name: blue pinpointer
+  description: Tracks the KOTH capture point and the blue team's intel when it is outside the safe.
+  components:
+  - type: Sprite
+    layers:
+    - state: pinpointer
+      color: "#4273df"
+      map: [ "enum.PinpointerLayers.Base" ]
+    - state: pinonnull
+      map: [ "enum.PinpointerLayers.Screen" ]
+      shader: unshaded
+      visible: false
+  - type: Pinpointer
+    component: ArrivalsBlacklist
+
+- type: entity
+  id: BF14PinpointerRedIntel
+  parent: PinpointerBase
+  name: red pinpointer
+  description: Tracks the KOTH capture point and the red team's intel when it is outside the safe.
+  components:
+  - type: Sprite
+    layers:
+    - state: pinpointer
+      color: "#df4242"
+      map: [ "enum.PinpointerLayers.Base" ]
+    - state: pinonnull
+      map: [ "enum.PinpointerLayers.Screen" ]
+      shader: unshaded
+      visible: false
+  - type: Pinpointer
+    component: NukeDisk
