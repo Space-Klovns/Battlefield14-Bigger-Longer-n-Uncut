@@ -1,0 +1,169 @@
+# KOTH floor tiles adapted from Nuclear14; placement variants are weights in Klovnstation.
+- type: tile
+  id: FloorMS13MetalGrate
+  name: bf14-tile-floorms13metalgrate
+  sprite: /Textures/_Nuclear14/Tiles/ms13/Steel/steel_grate.png
+  variants: 8
+  placementVariants: [1, 1, 1, 1, 1, 1, 1, 1]
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  itemDrop: FloorTileItemMetalGrate
+  footstepSounds:
+    collection: N14FootstepMetalHollow
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorMS13MetalIndustrial
+  name: bf14-tile-floorms13metalindustrial
+  sprite: /Textures/_Nuclear14/Tiles/ms13/Steel/steel_industrial.png
+  variants: 8
+  placementVariants: [1, 1, 1, 1, 1, 1, 1, 1]
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  itemDrop: FloorTileItemMetalIndustrial
+  footstepSounds:
+    collection: N14FootstepMetalHollow
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorMS13MetalSolid
+  name: bf14-tile-floorms13metalsolid
+  sprite: /Textures/_Nuclear14/Tiles/ms13/Steel/steel_solid.png
+  variants: 4
+  placementVariants: [1, 1, 1, 1]
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  itemDrop: FloorTileItemMetalSolid
+  footstepSounds:
+    collection: N14FootstepMetalSolid
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorMS13TileBlackFull
+  name: bf14-tile-floorms13tileblackfull
+  sprite: /Textures/_Nuclear14/Tiles/ms13/Full/tileblackfull.png
+  variants: 8
+  placementVariants: [1, 1, 1, 1, 1, 1, 1, 1]
+  baseTurf: Plating
+  isSubfloor: false
+  footstepSounds:
+    collection: FootstepFloor
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorMS13TileBrown
+  name: bf14-tile-floorms13tilebrown
+  sprite: /Textures/_Nuclear14/Tiles/ms13/Small/tilebrown.png
+  variants: 8
+  placementVariants: [1, 1, 1, 1, 1, 1, 1, 1]
+  baseTurf: Plating
+  isSubfloor: false
+  footstepSounds:
+    collection: FootstepFloor
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorMS13TileConcreteSmall
+  name: bf14-tile-floorms13tileconcretesmall
+  sprite: /Textures/_Nuclear14/Tiles/ms13/Concrete/tileconcretesmall.png
+  variants: 3
+  placementVariants: [1, 1, 1]
+  baseTurf: Plating
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepConcrete
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorMS13TileGreyLarge
+  name: bf14-tile-floorms13tilegreylarge
+  sprite: /Textures/_Nuclear14/Tiles/ms13/Large/tilegreylarge.png
+  variants: 8
+  placementVariants: [1, 1, 1, 1, 1, 1, 1, 1]
+  baseTurf: Plating
+  isSubfloor: false
+  footstepSounds:
+    collection: FootstepFloor
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorMS13TileNavyLarge
+  name: bf14-tile-floorms13tilenavylarge
+  sprite: /Textures/_Nuclear14/Tiles/ms13/Large/tilenavylarge.png
+  variants: 8
+  placementVariants: [1, 1, 1, 1, 1, 1, 1, 1]
+  baseTurf: Plating
+  isSubfloor: false
+  footstepSounds:
+    collection: FootstepFloor
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: N14FloorRoadBottom
+  name: bf14-tile-n14floorroadbottom
+  sprite: /Textures/_Nuclear14/Tiles/roadbottom.png
+  baseTurf: Plating
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepFloor
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: N14FloorRoadOuterMiddlePath
+  name: bf14-tile-n14floorroadoutermiddlepath
+  sprite: /Textures/_Nuclear14/Tiles/roadoutermiddle.png
+  baseTurf: Plating
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepFloor
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: N14FloorRoadTop
+  name: bf14-tile-n14floorroadtop
+  sprite: /Textures/_Nuclear14/Tiles/roadtop.png
+  baseTurf: Plating
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepFloor
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorWasteland
+  name: bf14-tile-floorwasteland
+  sprite: /Textures/_Nuclear14/Tiles/wasteland.png
+  variants: 4
+  placementVariants: [1, 1, 1, 1]
+  baseTurf: Space
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true

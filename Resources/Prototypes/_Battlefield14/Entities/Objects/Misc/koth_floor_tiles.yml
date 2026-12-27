@@ -1,0 +1,41 @@
+- type: entity
+  id: FloorTileItemMetalIndustrial
+  parent: FloorTileItemBase
+  name: industrial floor tile
+  components:
+  - type: Sprite
+    state: wood
+  - type: Item
+    heldPrefix: wood
+  - type: FloorTile
+    outputs: [ FloorWasteland, FloorMS13MetalIndustrial ]
+  - type: Stack
+    stackType: FloorTileMetalIndustrial
+
+- type: entity
+  id: FloorTileItemMetalGrate
+  parent: FloorTileItemBase
+  name: metal grate floor tile
+  components:
+  - type: Sprite
+    state: wood
+  - type: Item
+    heldPrefix: wood
+  - type: FloorTile
+    outputs: [ FloorWasteland, FloorMS13MetalGrate ]
+  - type: Stack
+    stackType: FloorTileMetalGrate
+
+- type: entity
+  id: FloorTileItemMetalSolid
+  parent: FloorTileItemBase
+  name: solid metal floor tile
+  components:
+  - type: Sprite
+    state: wood
+  - type: Item
+    heldPrefix: wood
+  - type: FloorTile
+    outputs: [ FloorWasteland, FloorMS13MetalSolid ]
+  - type: Stack
+    stackType: FloorTileMetalSolid

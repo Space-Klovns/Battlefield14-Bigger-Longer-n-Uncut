@@ -1,0 +1,15 @@
+bf14-tile-floorms13metalgrate = metal grate floor
+bf14-tile-floorms13metalindustrial = industrial metal floor
+bf14-tile-floorms13metalsolid = solid metal floor
+bf14-tile-floorms13tileblackfull = black floor tile
+bf14-tile-floorms13tilebrown = brown floor tile
+bf14-tile-floorms13tileconcretesmall = concrete floor tile
+bf14-tile-floorms13tilegreylarge = large grey floor tile
+bf14-tile-floorms13tilenavylarge = large navy floor tile
+bf14-tile-n14floorroadbottom = road bottom
+bf14-tile-n14floorroadoutermiddlepath = road outer path
+bf14-tile-n14floorroadtop = road top
+bf14-tile-floorwasteland = wasteland
+bf14-stack-metal-industrial = industrial floor tile
+bf14-stack-metal-grate = metal grate floor tile
+bf14-stack-metal-solid = solid metal floor tile

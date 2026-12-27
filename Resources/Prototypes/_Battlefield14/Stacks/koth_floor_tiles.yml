@@ -1,0 +1,14 @@
+- type: stack
+  id: FloorTileMetalIndustrial
+  name: bf14-stack-metal-industrial
+  spawn: FloorTileItemMetalIndustrial
+
+- type: stack
+  id: FloorTileMetalGrate
+  name: bf14-stack-metal-grate
+  spawn: FloorTileItemMetalGrate
+
+- type: stack
+  id: FloorTileMetalSolid
+  name: bf14-stack-metal-solid
+  spawn: FloorTileItemMetalSolid

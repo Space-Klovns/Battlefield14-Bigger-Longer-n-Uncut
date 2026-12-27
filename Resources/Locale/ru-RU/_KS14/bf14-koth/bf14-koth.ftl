@@ -1,0 +1,15 @@
+bf14-tile-floorms13metalgrate = металлическая напольная решётка
+bf14-tile-floorms13metalindustrial = промышленный металлический пол
+bf14-tile-floorms13metalsolid = сплошной металлический пол
+bf14-tile-floorms13tileblackfull = чёрная напольная плитка
+bf14-tile-floorms13tilebrown = коричневая напольная плитка
+bf14-tile-floorms13tileconcretesmall = бетонная напольная плитка
+bf14-tile-floorms13tilegreylarge = крупная серая плитка
+bf14-tile-floorms13tilenavylarge = крупная тёмно-синяя плитка
+bf14-tile-n14floorroadbottom = нижний край дороги
+bf14-tile-n14floorroadoutermiddlepath = внешний край дороги
+bf14-tile-n14floorroadtop = верхний край дороги
+bf14-tile-floorwasteland = пустошь
+bf14-stack-metal-industrial = промышленная напольная плитка
+bf14-stack-metal-grate = металлическая напольная решётка
+bf14-stack-metal-solid = сплошная металлическая плитка
