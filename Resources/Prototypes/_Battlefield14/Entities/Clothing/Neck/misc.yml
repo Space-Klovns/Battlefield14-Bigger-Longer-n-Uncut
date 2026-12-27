@@ -22,3 +22,41 @@
         color: "#cfcf00"
         shader: unshaded
   - type: Appearance
+
+- type: entity
+  parent: BF14ClothingNeckIFFYellow
+  id: BF14ClothingNeckIFFBlue
+  name: IFF blue strobe
+  components:
+  - type: Sprite
+    layers:
+    - state: icon-off
+    - state: icon-on
+      color: "#0055cc"
+      shader: unshaded
+  - type: Clothing
+    clothingVisuals:
+      neck:
+      - state: equipped-NECK-off
+      - state: equipped-NECK-on
+        color: "#0055cc"
+        shader: unshaded
+
+- type: entity
+  parent: BF14ClothingNeckIFFYellow
+  id: BF14ClothingNeckIFFRed
+  name: IFF red strobe
+  components:
+  - type: Sprite
+    layers:
+    - state: icon-off
+    - state: icon-on
+      color: "#990000"
+      shader: unshaded
+  - type: Clothing
+    clothingVisuals:
+      neck:
+      - state: equipped-NECK-off
+      - state: equipped-NECK-on
+        color: "#990000"
+        shader: unshaded
