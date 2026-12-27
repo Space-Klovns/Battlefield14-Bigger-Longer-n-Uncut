@@ -1,0 +1,19 @@
+# Resources/Prototypes/_Battlefield14/Entities/Structures/Platforms/koth_platforms.yml
+ent-CMPlatformBase = platform
+    .desc = A square metal surface resting on four legs.
+ent-CMPlatformBaseBroken = destroyed platform
+    .desc = A square metal surface resting on four legs. It has been destroyed.
+ent-CMPlatformBaseDestructible = platform
+    .desc = A square metal surface resting on four legs.
+ent-CMPlatformBroken = destroyed platform
+    .desc = A square metal surface resting on four legs. It has been destroyed.
+ent-CMPlatform = platform
+    .desc = A square metal surface resting on four legs.
+ent-CMPlatformCorner = platform
+    .desc = A square metal surface resting on four legs.
+ent-RMCPlatformCornerSmall = platform
+    .desc = A square metal surface resting on four legs.
+ent-RMCPlatformStairLeft = platform
+    .desc = A square metal surface resting on four legs.
+ent-RMCPlatformStairRight = platform
+    .desc = A square metal surface resting on four legs.

@@ -1,0 +1,195 @@
+# Platform variants from RMC14, with current damage components.
+- type: entity
+  abstract: true
+  id: CMPlatformBase
+  name: platform
+  description: A square metal surface resting on four legs.
+  components:
+#  - type: VehicleSmashable
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _RMC14/Structures/platforms.rsi
+  - type: InteractionOutline
+  - type: Clickable
+  - type: Climbable
+    delay: 0.25
+  - type: Tag
+    tags:
+    - Platform
+
+- type: entity
+  abstract: true
+  id: CMPlatformBaseBroken
+  name: destroyed platform
+  description: A square metal surface resting on four legs. It has been destroyed.
+  components:
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _RMC14/Structures/platforms.rsi
+  - type: InteractionOutline
+  - type: Clickable
+
+- type: entity
+  abstract: true
+  parent: CMPlatformBase
+  id: CMPlatformBaseDestructible
+  components:
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+      - trigger:
+          !type:DamageTrigger
+          damage: 110 # Excessive damage
+        behaviors:
+          - !type:DoActsBehavior
+            acts: ["Destruction"]
+      - trigger:
+          !type:DamageTrigger
+          damage: 90
+        behaviors:
+          - !type:ChangeConstructionNodeBehavior
+            node: platformBroken
+          - !type:DoActsBehavior
+            acts: ["Breakage"]
+
+- type: entity
+  parent: CMPlatformBaseBroken
+  id: CMPlatformBroken
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wall
+  components:
+  - type: Physics
+    canCollide: false
+  - type: Sprite
+    state: platform_broken
+  - type: Construction
+    graph: CMPlatformBaseDestructible
+    node: platformBroken
+
+- type: entity
+  parent: CMPlatformBaseDestructible
+  id: CMPlatform
+  name: platform
+  description: A square metal surface resting on four legs.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wall
+  components:
+  - type: Physics
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.49,-0.49,0.49,-0.36"
+        density: 1500
+        mask:
+        - TableMask
+        layer:
+        - TableLayer
+  - type: Sprite
+    state: platform
+  - type: Construction
+    graph: CMPlatformBaseDestructible
+    node: start
+
+- type: entity
+  parent: CMPlatformBaseDestructible
+  id: CMPlatformCorner
+  name: platform
+  description: A square metal surface resting on four legs.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wall
+  components:
+  - type: Physics
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.49,-0.49,0.49,-0.36"
+        density: 1500
+        mask:
+        - TableMask
+        layer:
+        - TableLayer
+      fix2:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "0.36,-0.49,0.49,0.49"
+        density: 1500
+        mask:
+        - TableMask
+        layer:
+        - TableLayer
+  - type: Sprite
+    state: platform_corner
+  - type: Climbable
+
+- type: entity
+  parent: CMPlatformBase
+  id: RMCPlatformCornerSmall
+  name: platform
+  description: A square metal surface resting on four legs.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wall
+  components:
+  - type: Physics
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+      - trigger:
+          !type:DamageTrigger
+          damage: 45 # Excessive damage
+        behaviors:
+          - !type:DoActsBehavior
+            acts: ["Destruction"]
+      - trigger:
+          !type:DamageTrigger
+          damage: 30
+        behaviors:
+          - !type:ChangeConstructionNodeBehavior
+            node: platformBroken
+          - !type:DoActsBehavior
+            acts: ["Breakage"]
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.49,0.36,-0.36,0.49"
+        density: 1500
+        mask:
+        - TableMask
+        layer:
+        - TableLayer
+  - type: Sprite
+    state: platform_deco
+  - type: Climbable
+
+- type: entity
+  parent: CMPlatform
+  id: RMCPlatformStairRight
+  components:
+  - type: Sprite
+    state: platform_stair
+
+- type: entity
+  parent: CMPlatform
+  id: RMCPlatformStairLeft
+  components:
+  - type: Sprite
+    state: platform_stair_alt

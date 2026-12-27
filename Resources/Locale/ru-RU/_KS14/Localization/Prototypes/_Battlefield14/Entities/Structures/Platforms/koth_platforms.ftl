@@ -1,0 +1,19 @@
+# Resources/Prototypes/_Battlefield14/Entities/Structures/Platforms/koth_platforms.yml
+ent-CMPlatformBase = платформа
+    .desc = Квадратная металлическая поверхность на четырёх ножках.
+ent-CMPlatformBaseBroken = разрушенная платформа
+    .desc = Разрушенная квадратная металлическая платформа.
+ent-CMPlatformBaseDestructible = платформа
+    .desc = Квадратная металлическая поверхность на четырёх ножках.
+ent-CMPlatformBroken = разрушенная платформа
+    .desc = Разрушенная квадратная металлическая платформа.
+ent-CMPlatform = платформа
+    .desc = Квадратная металлическая поверхность на четырёх ножках.
+ent-CMPlatformCorner = платформа
+    .desc = Квадратная металлическая поверхность на четырёх ножках.
+ent-RMCPlatformCornerSmall = платформа
+    .desc = Квадратная металлическая поверхность на четырёх ножках.
+ent-RMCPlatformStairLeft = платформа
+    .desc = Квадратная металлическая поверхность на четырёх ножках.
+ent-RMCPlatformStairRight = платформа
+    .desc = Квадратная металлическая поверхность на четырёх ножках.

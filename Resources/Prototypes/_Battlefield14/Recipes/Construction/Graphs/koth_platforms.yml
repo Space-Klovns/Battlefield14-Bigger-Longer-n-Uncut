@@ -1,0 +1,7 @@
+- type: constructionGraph
+  id: CMPlatformBaseDestructible
+  start: start
+  graph:
+  - node: start
+  - node: platformBroken
+    entity: CMPlatformBroken
