@@ -1,0 +1,78 @@
+# Indestructible Nuclear14 wall variants used by the source KOTH map.
+- type: entity
+  id: N14WallBrickAltSlantedIndestructible
+  parent: BaseWall
+  name: brick wall
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/brickalt.rsi
+  - type: Icon
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/brickalt.rsi
+  - type: IconSmooth
+    key: walls
+    base: slantedbrickalt
+
+- type: entity
+  id: N14WallBrickGraySlantedIndestructible
+  parent: BaseWall
+  name: brick wall
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/brickgray.rsi
+  - type: Icon
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/brickgray.rsi
+  - type: IconSmooth
+    key: walls
+    base: slantedbrickgray
+
+- type: entity
+  id: N14WallMetalSlantedIndestructible
+  parent: BaseWall
+  name: metal wall
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/metal.rsi
+  - type: Icon
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/metal.rsi
+  - type: IconSmooth
+    key: walls
+    base: slantedmetal
+
+- type: entity
+  id: N14WallMetalRustSlantedIndestructible
+  parent: BaseWall
+  name: rusted metal wall
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/rustmetal.rsi
+  - type: Icon
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/rustmetal.rsi
+  - type: IconSmooth
+    key: walls
+    base: slantedrustmetal
+
+- type: entity
+  id: N14WallScrapBlueSlantedIndestructible
+  parent: BaseWall
+  name: blue scrap wall
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/scrapblue.rsi
+  - type: Icon
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/scrapblue.rsi
+  - type: IconSmooth
+    key: walls
+    base: slantedscrap
+
+- type: entity
+  id: N14WallScrapRedSlantedIndestructible
+  parent: BaseWall
+  name: red scrap wall
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/scrapred.rsi
+  - type: Icon
+    sprite: _Nuclear14/Structures/Walls/ms13/slanted/scrapred.rsi
+  - type: IconSmooth
+    key: walls
+    base: slantedscrap
