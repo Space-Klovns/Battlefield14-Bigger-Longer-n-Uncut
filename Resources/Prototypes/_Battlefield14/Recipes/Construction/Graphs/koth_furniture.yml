@@ -1,0 +1,98 @@
+# The KOTH variants of the source graphs; other Nuclear14 furniture is not yet ported.
+- type: constructionGraph
+  id: N14TableRecipes
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: TableWoodSettler
+      completed:
+      - !type:SnapToGrid
+        southRotation: true
+      conditions:
+      - !type:EntityAnchored {}
+      steps:
+      - material: WoodPlank
+        amount: 2
+        doAfter: 2
+  - node: TableWoodSettler
+    entity: N14TableWoodSettler
+
+- type: constructionGraph
+  id: N14SeatKoth
+  start: start
+  graph:
+  - node: start
+    actions:
+    - !type:DestroyEntity {}
+    edges:
+    - to: N14ChairMetalRed
+      steps:
+      - material: Steel
+        amount: 1
+        doAfter: 1
+    - to: N14ChairOfficeBlue
+      steps:
+      - material: Steel
+        amount: 1
+        doAfter: 1
+      - material: Cloth
+        amount: 1
+  - node: N14ChairMetalRed
+    entity: N14ChairMetalRed
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: SheetSteel1
+        amount: 1
+      steps:
+      - tool: Screwing
+        doAfter: 1
+  - node: N14ChairOfficeBlue
+    entity: N14ChairOfficeBlue
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: SheetSteel1
+        amount: 1
+      - !type:SpawnPrototype
+        prototype: MaterialCloth1
+        amount: 1
+      steps:
+      - tool: Screwing
+        doAfter: 1
+
+- type: constructionGraph
+  id: N14BedKoth
+  start: start
+  graph:
+  - node: start
+    actions:
+    - !type:DestroyEntity {}
+    edges:
+    - to: bed
+      completed:
+      - !type:SnapToGrid {}
+      steps:
+      - material: Steel
+        amount: 2
+        doAfter: 1
+      - material: Cloth
+        amount: 6
+        doAfter: 2
+  - node: bed
+    entity: N14Bed
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: SheetSteel1
+        amount: 2
+      - !type:SpawnPrototype
+        prototype: MaterialCloth1
+        amount: 6
+      steps:
+      - tool: Screwing
+        doAfter: 1

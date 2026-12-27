@@ -1,0 +1,139 @@
+- type: entity
+  id: N14FreeTableBase
+  parent: BaseStructure
+  abstract: true
+  name: table
+  description: A square piece of metal standing on four metal legs.
+  components:
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+  - type: PlaceableSurface
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 55
+        mask: [ TableMask ]
+        layer: [ TableLayer ]
+  - type: Sprite
+    netsync: false
+  - type: Climbable
+  - type: Bonkable
+    bonkDamage:
+      types:
+        Blunt: 4
+  - type: Clickable
+
+- type: entity
+  id: N14TableDeskMetalDirty
+  parent: N14FreeTableBase
+  name: metal desk
+  description: A metal desk for working at. Sturdy.
+  suffix: dirty
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Furniture/64x64_furniture.rsi
+    state: desk_metal
+    offset: 0.5, 0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.35,0,1.35,0.45"
+        density: 55
+        mask: [ TableMask ]
+        layer: [ TableLayer ]
+
+- type: entity
+  id: N14TableDeskWoodSmall
+  parent: N14FreeTableBase
+  name: end table
+  description: A wooden end table.
+  suffix: small
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Furniture/64x64_furniture.rsi
+    state: desk_wood_small
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.15,-0.25,0.25,0.25"
+        density: 55
+        mask: [ TableMask ]
+        layer: [ TableLayer ]
+
+- type: entity
+  id: N14TableWoodSettler
+  parent: Table
+  name: wooden table
+  description: A wooden table used by settlers.
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Furniture/Tables/table_settler.rsi
+  - type: Icon
+    sprite: _Nuclear14/Structures/Furniture/Tables/table_settler.rsi
+  - type: Construction
+    graph: N14TableRecipes
+    node: start
+
+- type: entity
+  id: N14ChairMetalRed
+  parent: Chair
+  description: A metal chair for sitting on.
+  suffix: red
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Furniture/chairs.rsi
+    state: metal_chair_red
+  - type: Construction
+    graph: N14SeatKoth
+    node: N14ChairMetalRed
+
+- type: entity
+  id: N14ChairOfficeBlue
+  parent: OfficeChairBase
+  name: office chair
+  suffix: blue
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Furniture/chairs.rsi
+    state: office_chair_blue
+  - type: Construction
+    graph: N14SeatKoth
+    node: N14ChairOfficeBlue
+
+- type: entity
+  id: N14Bed
+  parent: Bed
+  name: bed
+  description: A clean mattress for sleeping on.
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Structures/Furniture/bedsandchairs.rsi
+    state: bed
+  - type: Construction
+    graph: N14BedKoth
+    node: bed

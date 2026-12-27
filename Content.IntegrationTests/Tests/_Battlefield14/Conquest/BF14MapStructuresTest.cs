@@ -53,6 +53,16 @@ public sealed class BF14MapStructuresTest : GameTest
             hit.DamageDict.Add((ProtoId<DamageTypePrototype>) "Blunt", FixedPoint2.New(100));
             SEntMan.System<DamageableSystem>().TryChangeDamage(door, hit, out var dealt);
             Assert.That(dealt.GetTotal(), Is.EqualTo(FixedPoint2.Zero));
+
+            foreach (var id in new[]
+                     {
+                         "N14TableDeskMetalDirty", "N14TableDeskWoodSmall", "N14TableWoodSettler",
+                         "N14ChairMetalRed", "N14ChairOfficeBlue", "N14Bed",
+                     })
+            {
+                var furniture = SEntMan.SpawnEntity(id, map.GridCoords);
+                Assert.That(SEntMan.HasComponent<FixturesComponent>(furniture), Is.True, id);
+            }
         });
     }
 }
