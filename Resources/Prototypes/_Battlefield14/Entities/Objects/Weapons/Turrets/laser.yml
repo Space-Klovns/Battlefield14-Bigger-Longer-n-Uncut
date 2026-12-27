@@ -4,6 +4,26 @@
   abstract: true
   name: laser turret
   components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.45,0.25,0.45"
+        density: 60
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: Reflect
+    reflectProb: 0.8
+    reflects:
+    - Energy
+  - type: MobState
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      500: Dead
   - type: Sprite
     sprite: _KS14/Objects/Weapons/Guns/Turrets/turrets.rsi
     drawdepth: Mobs
@@ -29,8 +49,6 @@
   - type: BatteryAmmoProvider
     proto: RedHeavyLaser
     fireCost: 1
-  - type: Destructible
-    thresholds: []
 
 - type: entity
   id: BF14WeaponTurretLaserIndestructibleNato
