@@ -1,0 +1,74 @@
+- type: entity
+  id: BF14ClothingOuterArmorPCVRecharging
+  parent: [ ClothingOuterArmorBase, GeigerCounterClothing, ShowSecurityIcons, BF14BaseIntegratedOxygenSupply ]
+  name: powered combat vest
+  description: A combat vest with a rechargeable energy shield, geiger counter, and integrated oxygen supply.
+  suffix: Deathmatch
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/pcv.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/pcv.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.70
+        Slash: 0.60
+        Piercing: 0.60
+        Heat: 0.65
+        Shock: 0.20
+        Caustic: 0.20
+        Radiation: 0.00
+  - type: ExplosionResistance
+    damageCoefficient: 0.65
+  - type: ItemToggle
+    predictable: false
+    soundActivate:
+      path: /Audio/Weapons/ebladeon.ogg
+    soundDeactivate:
+      path: /Audio/Misc/cryo_warning.ogg
+    soundFailToActivate:
+      path: /Audio/Machines/button.ogg
+  - type: UseDelay
+    delay: 0.5
+  - type: PointLight
+    enabled: false
+    radius: 1.4
+    energy: 2
+    color: "#3ACCFF"
+  - type: ItemTogglePointLight
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Shield
+  - type: Battery
+    maxCharge: 20
+    startingCharge: 20
+  - type: BatterySelfRecharger
+    autoRechargeRate: 5
+  - type: ExaminableBattery
+  - type: BF14PoweredVest
+    shieldModifier:
+      coefficients:
+        Blunt: 1.2
+        Slash: 1.2
+        Piercing: 0.3
+        Heat: 1.5
+    wearerModifier:
+      coefficients:
+        Blunt: 0
+        Slash: 0
+        Piercing: 0
+        Heat: 0
+  - type: ClothingSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.85
+  - type: HeldSpeedModifier
+
+- type: entity
+  id: BF14ClothingOuterArmorPCVExtendedRecharging
+  parent: BF14ClothingOuterArmorPCVRecharging
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/pcvextended.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/OuterClothing/Armor/pcvextended.rsi
