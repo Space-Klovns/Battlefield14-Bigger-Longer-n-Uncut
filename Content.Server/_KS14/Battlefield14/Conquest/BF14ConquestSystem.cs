@@ -1,3 +1,4 @@
+using System.Linq;
 using Content.Server._KS14.Announcements;
 using Content.Server.Popups;
 using Content.Server.RoundEnd;
@@ -130,17 +131,14 @@ public sealed partial class BF14ConquestSystem : EntitySystem
                 manager.NextCheck = _timing.CurTime + manager.CheckFrequency;
             }
 
-            foreach (var (faction, tickets) in manager.Tickets)
-            {
-                if (tickets < manager.MaxTickets)
-                    continue;
+            var winner = manager.Tickets.MaxBy(entry => entry.Value);
+            if (winner.Value < manager.MaxTickets)
+                continue;
 
-                manager.Enabled = false;
-                _announcements.AnnounceLine(Filter.Broadcast(),
-                    KsPopupMessage.Create("bf14-conquest-winner", ("faction", faction)), null, Color.Yellow);
-                _roundEnd.EndRound(TimeSpan.FromMinutes(2));
-                break;
-            }
+            manager.Enabled = false;
+            _announcements.AnnounceLine(Filter.Broadcast(),
+                KsPopupMessage.Create("bf14-conquest-winner", ("faction", winner.Key)), null, Color.Yellow);
+            _roundEnd.EndRound(TimeSpan.FromMinutes(2));
         }
     }
 
