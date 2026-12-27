@@ -1,0 +1,36 @@
+- type: entity
+  id: BF14BiofoamCanister
+  parent: ChemicalMedipen
+  name: biofoam canister
+  description: A military-grade canister of biofoam. Wait fifteen seconds before another dose to avoid an overdose.
+  components:
+  - type: Item
+    size: Small
+  - type: Sprite
+    sprite: _HaloSSE/Objects/Specific/Medical/biofoam.rsi
+    layers:
+    - state: biofoam
+      map: [ "enum.SolutionContainerLayers.Fill" ]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 1
+    changeColor: false
+    emptySpriteName: biofoam_empty
+  - type: Solution
+    solution:
+      maxVol: 10
+      reagents:
+      - ReagentId: Biofoam
+        Quantity: 10
+
+- type: entity
+  id: BF14BiofoamCanisterRed
+  parent: BF14BiofoamCanister
+  description: A civilian-grade canister of biofoam. Wait fifteen seconds before another dose to avoid an overdose.
+  suffix: URF
+  components:
+  - type: Sprite
+    layers:
+    - state: urf
+      map: [ "enum.SolutionContainerLayers.Fill" ]
+  - type: SolutionContainerVisuals
+    emptySpriteName: urf_empty
