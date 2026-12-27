@@ -4,6 +4,7 @@ using Content.Server.Station.Systems;
 using Content.Shared._KS14.Battlefield14.Conquest;
 using Content.Shared.Interaction;
 using Content.Shared.Inventory;
+using Content.Shared.NPC.Systems;
 using Content.Shared.Station.Components;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
@@ -33,6 +34,12 @@ public sealed class BF14ConquestTest : GameTest
         EntityUid point = default, manager = default, station = default, wearer = default;
         await Server.WaitPost(() =>
         {
+            var factions = SEntMan.System<NpcFactionSystem>();
+            var usmc = "BF14USMC";
+            var nato = "BF14NATO";
+            var vdv = "BF14VDV";
+            Assert.That(factions.IsFactionFriendly(usmc, nato), Is.True);
+            Assert.That(factions.IsFactionHostile(usmc, vdv), Is.True);
             var coordinates = new MapCoordinates(0, 0, map.MapId);
             wearer = SEntMan.SpawnEntity("MobHuman", coordinates);
             var uniform = SEntMan.SpawnEntity("BF14ClothingUniformJumpsuitMilitaryColorBlueTDM", coordinates);

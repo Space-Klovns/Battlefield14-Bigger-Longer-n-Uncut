@@ -1,0 +1,51 @@
+# Battlefield14 faction relationships. Unlisted factions remain neutral in Klovnstation's faction system.
+- type: npcFaction
+  id: BF14NATO
+  friendly: [ BF14USMC, BF14USPD, BF14BW ]
+  hostile: [ BF14PACT, BF14VDV, BF14FSB ]
+
+- type: npcFaction
+  id: BF14USMC
+  friendly: [ BF14NATO, BF14USPD, BF14BW ]
+  hostile: [ BF14PACT, BF14VDV, BF14FSB ]
+
+- type: npcFaction
+  id: BF14USPD
+  friendly: [ BF14NATO, BF14USMC, BF14BW ]
+  hostile: [ BF14PACT, BF14VDV, BF14FSB ]
+
+- type: npcFaction
+  id: BF14BW
+  friendly: [ BF14NATO, BF14USMC, BF14USPD ]
+  hostile: [ BF14PACT, BF14VDV, BF14FSB ]
+
+- type: npcFaction
+  id: BF14PACT
+  friendly: [ BF14VDV, BF14FSB ]
+  hostile: [ BF14NATO, BF14USMC, BF14BW ]
+
+- type: npcFaction
+  id: BF14VDV
+  friendly: [ BF14PACT, BF14FSB ]
+  hostile: [ BF14NATO, BF14USMC, BF14USPD, BF14BW ]
+
+- type: npcFaction
+  id: BF14FSB
+  friendly: [ BF14PACT, BF14VDV ]
+  hostile: [ BF14NATO, BF14USMC, BF14USPD, BF14BW ]
+
+- type: npcFaction
+  id: BF14NATOFighter
+  hostile: [ BF14PACTFighter ]
+
+- type: npcFaction
+  id: BF14PACTFighter
+  hostile: [ BF14NATOFighter ]
+
+- type: npcFaction
+  id: BF14NATOWarship
+  hostile: [ BF14PACTWarship ]
+
+- type: npcFaction
+  id: BF14PACTWarship
+  hostile: [ BF14NATOWarship ]
