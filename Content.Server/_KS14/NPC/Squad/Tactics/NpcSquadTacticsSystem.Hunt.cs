@@ -124,8 +124,8 @@ public sealed partial class NpcSquadTacticsSystem
     private bool CheckCutOff(NpcSquadGroup group, NpcPendingDisturbanceComponent disturbanceComponent, NpcHunt hunt, EntityUid walkerUid)
     {
         disturbanceComponent.CheckedReachable = true;
-        return TryPrepareSealedRoom(group, hunt, walkerUid, disturbanceComponent.Coordinates) ||
-            IsSealedIn(group, walkerUid, disturbanceComponent.Coordinates);
+        return _npcChargeSiteSystem.TryPrepareSealedRoom(group, hunt, walkerUid, disturbanceComponent.Coordinates) ||
+            _npcChargeSiteSystem.IsSealedIn(group, walkerUid, disturbanceComponent.Coordinates);
     }
 
     /// <summary>
@@ -370,7 +370,7 @@ public sealed partial class NpcSquadTacticsSystem
     /// <summary>
     ///     The tiles a route round the room must keep off: its floor and its doorways. A new set, for the caller to keep.
     /// </summary>
-    private static HashSet<Vector2i> GetAvoidTiles(NpcHunt hunt)
+    internal static HashSet<Vector2i> GetAvoidTiles(NpcHunt hunt)
     {
         var avoidTiles = new HashSet<Vector2i>(hunt.RoomTiles);
         avoidTiles.UnionWith(hunt.ThresholdTiles);
@@ -444,6 +444,7 @@ public sealed partial class NpcSquadTacticsSystem
     private void AssignEntrances(NpcSquadGroup group, NpcHunt hunt)
     {
         hunt.StagedMembers.Clear();
+        hunt.Followers.Clear();
 
         if (!_npcGridSystem.TryGetGrid(hunt.GridUid, out var grid))
             return;
@@ -452,6 +453,7 @@ public sealed partial class NpcSquadTacticsSystem
         var tooFar = FindDetours(hunt, costs.Routes, costs.Methods, costs.EntranceToTarget, group.Settings);
 
         PickEntrances(group, hunt, costs, tooFar);
+        PickFollowers(group, hunt, grid);
     }
 
     /// <summary>
@@ -557,7 +559,8 @@ public sealed partial class NpcSquadTacticsSystem
         _freeMembers.Clear();
         for (var m = 0; m < group.Members.Count; m++)
         {
-            _freeMembers.Add(group.Members[m]);
+            if (group.Members[m] != hunt.HeldBackUid)
+                _freeMembers.Add(group.Members[m]);
         }
 
         while (_freeMembers.Count > 0)
@@ -733,7 +736,9 @@ public sealed partial class NpcSquadTacticsSystem
             if (!hunt.StagedMembers.TryGetValue(memberUid, out var staging) || hunt.GridUid is not { } gridUid)
             {
                 // Joined since, or no way round to any way in: it searches once the rest go in.
-                _npcSquadOrderSystem.ClearOrder(memberUid, group.IssuerUid);
+                if (!TryOrderFollower(group, memberUid, hunt))
+                    _npcSquadOrderSystem.ClearOrder(memberUid, group.IssuerUid);
+
                 continue;
             }
 
@@ -834,7 +839,10 @@ public sealed partial class NpcSquadTacticsSystem
         foreach (var memberUid in group.Members)
         {
             if (!hunt.StagedMembers.TryGetValue(memberUid, out var staging))
+            {
+                TryOrderFollower(group, memberUid, hunt);
                 continue;
+            }
 
             var entrance = hunt.Entrances[staging.EntranceIndex];
 
@@ -934,7 +942,10 @@ public sealed partial class NpcSquadTacticsSystem
         foreach (var memberUid in group.Members)
         {
             if (!hunt.StagedMembers.TryGetValue(memberUid, out var staging))
+            {
+                TryOrderFollower(group, memberUid, hunt);
                 continue;
+            }
 
             var entrance = hunt.Entrances[staging.EntranceIndex];
             OrderAtEntrance(group, memberUid, entrance, NpcOrderKind.Enter, useEntry: true);
@@ -975,14 +986,14 @@ public sealed partial class NpcSquadTacticsSystem
             hunt.ShutOutCoordinates = entrance.StageCoordinates;
         }
 
-        if (hunt.ShutOutCoordinates == null && TryFindNearestOutside(hunt, walkerUid, group.Settings, out var coordinates, out _))
+        if (hunt.ShutOutCoordinates == null && _npcChargeSiteSystem.TryFindNearestOutside(hunt, walkerUid, group.Settings, out var coordinates, out _))
             hunt.ShutOutCoordinates = coordinates;
 
         // Further off than that, the floor just outside the room's wall, worked out from the room's side. Without it they held where
         //      they stood: a squad that landed a long way from a walled-in hostile, as the Field Commander's do, stood there, with
         //      nothing else it could plan (the hold round a spot inside the room has no way there), until something sent it
         //      elsewhere. Held there, it is near enough to blow its way in the next time it hears of it.
-        if (hunt.ShutOutCoordinates == null && TryFindOutsideFromRoom(group, hunt, walkerUid, out var outsideCoordinates))
+        if (hunt.ShutOutCoordinates == null && _npcChargeSiteSystem.TryFindOutsideFromRoom(group, hunt, walkerUid, out var outsideCoordinates))
             hunt.ShutOutCoordinates = outsideCoordinates;
 
         if (hunt.ShutOutCoordinates is not { } spot)
