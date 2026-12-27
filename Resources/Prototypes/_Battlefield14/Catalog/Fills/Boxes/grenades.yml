@@ -1,0 +1,17 @@
+- type: entity
+  id: BF14BoxGrenadesRDG2
+  parent: BoxMagazine
+  name: box of RDG-2 smoke grenades
+  description: A box full of RDG-2 smoke grenades.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,3,3
+  - type: StorageFill
+    contents:
+    - id: BF14SmokeGrenadeRURDG
+      amount: 8
+  - type: Sprite
+    layers:
+    - state: box_security
+    - state: flashbang

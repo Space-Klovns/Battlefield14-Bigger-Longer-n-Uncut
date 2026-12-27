@@ -2,11 +2,15 @@
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.Light.EntitySystems;
+using Content.Shared.Chemistry.EntitySystems;
+using Content.Shared.Chemistry.Reagent;
+using Content.Shared.FixedPoint;
 using Content.Shared.Inventory;
 using Content.Shared.Light.Components;
 using Content.Shared.Radio.Components;
 using Content.Shared.Storage;
 using Content.Shared.Storage.Components;
+using Robust.Shared.Containers;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 
@@ -84,6 +88,23 @@ public sealed class BF14SupplyTest : GameTest
             Assert.That(rounds.Count, Is.EqualTo(8));
             Assert.That(rounds.All(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID ==
                                           "BF14Cartridge40x46mmChemicalSmokeInfantry"), Is.True);
+
+            var rdgBox = SSpawnAtPosition("BF14BoxGrenadesRDG2", origin);
+            var grenades = SComp<StorageComponent>(rdgBox).Container.ContainedEntities;
+            Assert.That(grenades.Count, Is.EqualTo(8));
+            Assert.That(grenades.All(uid => SComp<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14SmokeGrenadeRURDG"));
+
+            var boots = SSpawnAtPosition("BF14ClothingShoesBootsJackFilledRU", origin);
+            var knife = SEntMan.System<SharedContainerSystem>().GetContainer(boots, "item").ContainedEntities.Single();
+            Assert.That(SComp<MetaDataComponent>(knife).EntityPrototype?.ID, Is.EqualTo("FHKnife6h4"));
+
+            var solutions = SEntMan.System<SharedSolutionContainerSystem>();
+            foreach (var id in new[] { "BF14BiofoamCanister", "BF14BiofoamCanisterRed" })
+            {
+                var canister = SSpawnAtPosition(id, origin);
+                Assert.That(solutions.TryGetSolution(canister, "hypospray", out _, out var solution));
+                Assert.That(solution!.GetReagentQuantity(new ReagentId("Biofoam", null)), Is.EqualTo(FixedPoint2.New(10)));
+            }
 
             var checkedKits = 0;
             var checkedPouches = 0;

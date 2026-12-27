@@ -1,0 +1,9 @@
+- type: entity
+  id: BF14ClothingShoesBootsJackFilledRU
+  parent: ClothingShoesBootsJack
+  suffix: Filled, RU, 6h4
+  components:
+  - type: ContainerFill
+    containers:
+      item:
+      - FHKnife6h4
