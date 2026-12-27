@@ -1,0 +1,190 @@
+# BF14 team speech, adapted to Klovnstation language prototypes.
+- type: ksLanguage
+  id: BF14LangRed
+  color: "#f5484a"
+  obfuscation: !type:KsSyllableObfuscation
+    minSyllables: 1
+    maxSyllables: 1
+    syllables:
+      - blyat
+      - blyad
+      - suka
+      - nahui
+      - pidor
+      - chmo
+      - duan
+      - kolobok
+      - balalayka
+      - medved'
+      - vodka
+      - nyet
+      - den'gi
+      - pivo
+      - ebat'
+      - ueban
+      - shlyuha
+      - zalupa
+      - moshonka
+      - putin
+      - moskva
+      - piterburg
+      - hohli
+      - hohol
+      - pendosi
+      - pendos
+      - amerikosi
+      - amerikos
+      - veschi
+      - klizma
+      - voronka
+      - krokodil
+      - kolot'sa
+      - kolyus'
+      - narkota
+      - narkoman
+      - viblyadok
+      - gitler kaput
+      - na berlin
+      - zet
+      - zov
+      - goyda
+      - uhilant
+      - uhilanti
+      - maydan
+      - koroche
+      - tipo
+      - emmm
+      - aga
+      - baza
+      - krinj
+      - pozdnyakov podpisat'sya
+      - dvuhsotiy
+      - tryohsotiy
+      - obnuleniye
+      - bochki-pechenki
+      - za nashih
+      - svoih ne brosaem
+      - sosi
+      - chlen
+      - falos
+      - varenik
+      - pizda
+      - pizdyen'
+      - pelmen
+      - polotence
+      - sperma
+      - koncha
+      - tushenka
+      - kolbosa
+      - sirok
+      - tvorozhok
+      - epshteyn
+      - tramp
+      - litl-sent-jeymz
+      - sosiska v teste
+      - pirozhok
+      - vokzal
+      - shkola
+      - vzriv
+      - terroristi
+      - terrorist
+      - bucha
+      - beslan
+      - allah svinya
+      - allah babah
+      - osloeb
+
+- type: ksLanguage
+  id: BF14LangBlue
+  color: "#5874f4"
+  obfuscation: !type:KsSyllableObfuscation
+    minSyllables: 1
+    maxSyllables: 1
+    syllables:
+      - blyat
+      - blyad
+      - suka
+      - nahui
+      - pidor
+      - chmo
+      - duan
+      - kolobok
+      - balalayka
+      - medved'
+      - vodka
+      - nyet
+      - den'gi
+      - pivo
+      - ebat'
+      - ueban
+      - shlyuha
+      - zalupa
+      - moshonka
+      - putin
+      - moskva
+      - piterburg
+      - hohli
+      - hohol
+      - pendosi
+      - pendos
+      - amerikosi
+      - amerikos
+      - veschi
+      - klizma
+      - voronka
+      - krokodil
+      - kolot'sa
+      - kolyus'
+      - narkota
+      - narkoman
+      - viblyadok
+      - gitler kaput
+      - na berlin
+      - zet
+      - zov
+      - goyda
+      - uhilant
+      - uhilanti
+      - maydan
+      - koroche
+      - tipo
+      - emmm
+      - aga
+      - baza
+      - krinj
+      - pozdnyakov podpisat'sya
+      - dvuhsotiy
+      - tryohsotiy
+      - obnuleniye
+      - bochki-pechenki
+      - za nashih
+      - svoih ne brosaem
+      - sosi
+      - chlen
+      - falos
+      - varenik
+      - pizda
+      - pizdyen'
+      - pelmen
+      - polotence
+      - sperma
+      - koncha
+      - tushenka
+      - kolbosa
+      - sirok
+      - tvorozhok
+      - epshteyn
+      - tramp
+      - litl-sent-jeymz
+      - sosiska v teste
+      - pirozhok
+      - vokzal
+      - shkola
+      - vzriv
+      - terroristi
+      - terrorist
+      - bucha
+      - beslan
+      - allah svinya
+      - allah babah
+      - osloeb
