@@ -1,0 +1,77 @@
+- type: entity
+  id: BF14BaseWeaponTurretLaser
+  parent: BaseWeaponTurret
+  abstract: true
+  name: laser turret
+  components:
+  - type: Sprite
+    sprite: _KS14/Objects/Weapons/Guns/Turrets/turrets.rsi
+    drawdepth: Mobs
+    layers:
+    - state: laser_lethal
+  - type: HTN
+    rootTask:
+      task: LaserTurretCompound
+  - type: Battery
+    maxCharge: 500
+    startingCharge: 500
+  - type: BatterySelfRecharger
+    autoRechargeRate: 5
+  - type: Gun
+    fireRate: 1.5
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/laser.ogg
+      params:
+        variation: 0.125
+  - type: BatteryAmmoProvider
+    proto: RedHeavyLaser
+    fireCost: 1
+  - type: Destructible
+    thresholds: []
+
+- type: entity
+  id: BF14WeaponTurretLaserIndestructibleNato
+  parent: BF14BaseWeaponTurretLaser
+  categories: [ HideSpawnMenu ]
+  suffix: NATO
+  components:
+  - type: NpcFactionMember
+    factions: [ BF14NATO ]
+
+- type: entity
+  id: BF14WeaponTurretLaserIndestructiblePact
+  parent: BF14BaseWeaponTurretLaser
+  categories: [ HideSpawnMenu ]
+  suffix: PACT
+  components:
+  - type: NpcFactionMember
+    factions: [ BF14PACT ]
+
+- type: entity
+  id: BF14SpawnMobWeaponTurretLaserNato
+  parent: MarkerBase
+  name: NATO laser turret spawner
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _KS14/Objects/Weapons/Guns/Turrets/turrets.rsi
+      state: laser_lethal
+  - type: ConditionalSpawner
+    prototypes: [ BF14WeaponTurretLaserIndestructibleNato ]
+
+- type: entity
+  id: BF14SpawnMobWeaponTurretLaserPact
+  parent: MarkerBase
+  name: PACT laser turret spawner
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _KS14/Objects/Weapons/Guns/Turrets/turrets.rsi
+      state: laser_lethal
+  - type: ConditionalSpawner
+    prototypes: [ BF14WeaponTurretLaserIndestructiblePact ]
