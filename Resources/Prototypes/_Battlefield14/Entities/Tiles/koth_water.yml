@@ -1,0 +1,11 @@
+- type: entity
+  id: N14FloorWaterDirtyEntity
+  parent: FloorWaterEntity
+  name: water
+  description: A real thirst quencher.
+  components:
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: N14FootstepWater
+      params:
+        volume: 8

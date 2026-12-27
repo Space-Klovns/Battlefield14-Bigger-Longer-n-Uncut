@@ -44,3 +44,13 @@
     - /Audio/_Nuclear14/Effects/Footsteps/Dirt/dirt7.ogg
     - /Audio/_Nuclear14/Effects/Footsteps/Dirt/dirt8.ogg
     - /Audio/_Nuclear14/Effects/Footsteps/Dirt/dirt9.ogg
+
+- type: soundCollection
+  id: N14FootstepWater
+  files:
+    - /Audio/_Nuclear14/Effects/Footsteps/Water/water1.ogg
+    - /Audio/_Nuclear14/Effects/Footsteps/Water/water2.ogg
+    - /Audio/_Nuclear14/Effects/Footsteps/Water/water3.ogg
+    - /Audio/_Nuclear14/Effects/Footsteps/Water/water4.ogg
+    - /Audio/_Nuclear14/Effects/Footsteps/Water/water5.ogg
+    - /Audio/_Nuclear14/Effects/Footsteps/Water/water6.ogg
