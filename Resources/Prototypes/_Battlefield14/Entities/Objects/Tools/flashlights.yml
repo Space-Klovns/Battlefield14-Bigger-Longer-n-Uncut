@@ -1,0 +1,101 @@
+- type: lightMask
+  id: BF14FocusedFlashlightCone
+  maskPath: /Textures/_Battlefield14/Effects/LightMasks/cone_focused.png
+  lightCones:
+  - direction: 0
+    innerWidth: 30
+    outerWidth: 60
+
+- type: entity
+  id: BF14FlashlightMilitaryUS
+  parent: BaseItem
+  name: military flashlight
+  description: It lights the way to freedom.
+  components:
+  - type: Tag
+    tags:
+    - Flashlight
+    - SecBeltEquip
+  - type: HandheldLight
+    addPrefix: false
+    blinkingBehaviourId: blinking
+    radiatingBehaviourId: radiating
+  - type: LightBehaviour
+    behaviours:
+    - !type:FadeBehaviour
+      id: radiating
+      maxDuration: 2.0
+      startValue: 3.0
+      endValue: 2.0
+      isLooped: true
+      reverseWhenFinished: true
+    - !type:PulseBehaviour
+      id: blinking
+      interpolate: Nearest
+      maxDuration: 1.0
+      startValue: 0.1
+      endValue: 2.0
+      isLooped: true
+  - type: ToggleableVisuals
+    spriteLayer: light
+    inhandVisuals:
+      left:
+      - state: inhand-left-light
+        shader: unshaded
+      right:
+      - state: inhand-right-light
+        shader: unshaded
+  - type: ItemTogglePointLight
+  - type: PowerCellSlot
+    cellSlotId: cell_slot
+  - type: ContainerContainer
+    containers:
+      cell_slot: !type:ContainerSlot
+  - type: ItemSlots
+    slots:
+      cell_slot:
+        name: power-cell-slot-component-slot-name-default
+        startingItem: PowerCellMedium
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Tools/flashlightmilitary.rsi
+    layers:
+    - state: flashlight
+    - state: flashlight-overlay
+      shader: unshaded
+      visible: false
+      map: [ "light" ]
+  - type: Item
+    sprite: _Battlefield14/Objects/Tools/flashlightmilitary.rsi
+  - type: PointLight
+    enabled: false
+    lightMask: BF14FocusedFlashlightCone
+    autoRot: true
+    radius: 8
+    netsync: false
+  - type: Appearance
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - Belt
+    - Neck
+    - suitStorage
+    - ARMBANDLEFT
+    - ARMBANDRIGHT
+    - SUITSTORAGE2
+
+- type: entity
+  id: BF14FlashlightMilitaryAlt
+  parent: BF14FlashlightMilitaryUS
+  name: military flashlight
+  description: A robust flashlight that can be mounted nearly anywhere.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Tools/flashlightmilitaryalt.rsi
+    layers:
+    - state: flashlight
+    - state: flashlight-overlay
+      shader: unshaded
+      visible: false
+      map: [ "light" ]
+  - type: Item
+    sprite: _Battlefield14/Objects/Tools/flashlightmilitaryalt.rsi

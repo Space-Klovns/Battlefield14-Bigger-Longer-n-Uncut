@@ -1,6 +1,9 @@
 #nullable enable
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
+using Content.Server.Light.EntitySystems;
+using Content.Shared.Inventory;
+using Content.Shared.Light.Components;
 using Content.Shared.Radio.Components;
 using Content.Shared.Storage;
 using Content.Shared.Storage.Components;
@@ -36,6 +39,17 @@ public sealed class BF14SupplyTest : GameTest
         await server.WaitAssertion(() =>
         {
             var origin = new EntityCoordinates(map.MapUid, 0, 0);
+            var wearer = SSpawnAtPosition("MobHuman", origin);
+            var inventory = SEntMan.System<InventorySystem>();
+            var lights = SEntMan.System<HandheldLightSystem>();
+            var standardLight = SSpawnAtPosition("BF14FlashlightMilitaryUS", origin);
+            var alternateLight = SSpawnAtPosition("BF14FlashlightMilitaryAlt", origin);
+            Assert.That(inventory.TryEquip(wearer, standardLight, "leftarmband", silent: true));
+            Assert.That(inventory.TryEquip(wearer, alternateLight, "rightarmband", silent: true));
+            Assert.That(lights.TurnOn(wearer, (standardLight, SComp<HandheldLightComponent>(standardLight))), Is.True);
+            Assert.That(lights.TurnOn(wearer, (alternateLight, SComp<HandheldLightComponent>(alternateLight))), Is.True);
+            Assert.That(SComp<Robust.Server.GameObjects.PointLightComponent>(standardLight).Enabled, Is.True);
+            Assert.That(SComp<Robust.Server.GameObjects.PointLightComponent>(alternateLight).Enabled, Is.True);
             var belt = SSpawnAtPosition("BF14TestAssaultBeltFilled", origin);
             Assert.That(SEntMan.GetComponent<StorageComponent>(belt).Container.ContainedEntities.Count, Is.EqualTo(7),
                 "the assault belt should fit the source blue rifleman's magazines");
