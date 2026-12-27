@@ -1,0 +1,123 @@
+- type: department
+  id: TDMBlue
+  name: bf14-department-tdm-blue
+  description: bf14-department-tdm-blue-description
+  color: "#203564"
+  weight: 6
+  roles: [ TDMBlue, TDMBluePointman, TDMBlueMarksman ]
+
+- type: department
+  id: TDMRed
+  name: bf14-department-tdm-red
+  description: bf14-department-tdm-red-description
+  color: "#a02829"
+  weight: 7
+  roles: [ TDMRed, TDMRedPointman, TDMRedMarksman ]
+
+- type: job
+  id: TDMBlue
+  name: bf14-job-tdm-blue
+  description: bf14-job-tdm-blue-description
+  playTimeTracker: JobTDMBlue
+  displayWeight: 4
+  startingGear: BF14TDMGearBlue
+  alwaysUseSpawner: true
+  icon: JobIconNATORifleman
+  access: [ Maintenance ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangBlue ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14USMC ]
+
+- type: job
+  id: TDMBluePointman
+  name: bf14-job-tdm-blue-pointman
+  description: bf14-job-tdm-blue-pointman-description
+  playTimeTracker: JobTDMBluePointman
+  displayWeight: 5
+  startingGear: BF14TDMGearBluePointman
+  alwaysUseSpawner: true
+  icon: JobIconNATOSpecialForces
+  access: [ Maintenance ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangBlue ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14USMC ]
+
+- type: job
+  id: TDMBlueMarksman
+  name: bf14-job-tdm-blue-marksman
+  description: bf14-job-tdm-blue-marksman-description
+  playTimeTracker: JobTDMBlueMarksman
+  displayWeight: 6
+  startingGear: BF14TDMGearBlueMarksman
+  alwaysUseSpawner: true
+  icon: JobIconNATORecon
+  access: [ Maintenance ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangBlue ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14USMC ]
+
+- type: job
+  id: TDMRed
+  name: bf14-job-tdm-red
+  description: bf14-job-tdm-red-description
+  playTimeTracker: JobTDMRed
+  displayWeight: 1
+  startingGear: BF14TDMGearRed
+  alwaysUseSpawner: true
+  icon: JobIconPACTRifleman
+  access: [ Maintenance ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangRed ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14VDV ]
+
+- type: job
+  id: TDMRedPointman
+  name: bf14-job-tdm-red-pointman
+  description: bf14-job-tdm-red-pointman-description
+  playTimeTracker: JobTDMRedPointman
+  displayWeight: 2
+  startingGear: BF14TDMGearRedPointman
+  alwaysUseSpawner: true
+  icon: JobIconPACTSpecialForces
+  access: [ Maintenance ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangRed ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14VDV ]
+
+- type: job
+  id: TDMRedMarksman
+  name: bf14-job-tdm-red-marksman
+  description: bf14-job-tdm-red-marksman-description
+  playTimeTracker: JobTDMRedMarksman
+  displayWeight: 3
+  startingGear: BF14TDMGearRedMarksman
+  alwaysUseSpawner: true
+  icon: JobIconPACTRecon
+  access: [ Maintenance ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangRed ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14VDV ]

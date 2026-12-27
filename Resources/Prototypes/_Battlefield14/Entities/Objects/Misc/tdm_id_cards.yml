@@ -1,0 +1,27 @@
+- type: entity
+  id: BF14USMCRiflemanIDCard
+  parent: IDCardStandard
+  name: Marine Corps ID card
+  suffix: rifleman
+  components:
+  - type: Sprite
+    layers:
+    - state: silver
+  - type: Item
+    heldPrefix: silver
+  - type: PresetIdCard
+    job: TDMBlue
+
+- type: entity
+  id: BF14VDVRiflemanIDCard
+  parent: IDCardStandard
+  name: VDV ID card
+  suffix: rifleman
+  components:
+  - type: Sprite
+    layers:
+    - state: silver
+  - type: Item
+    heldPrefix: silver
+  - type: PresetIdCard
+    job: TDMRed

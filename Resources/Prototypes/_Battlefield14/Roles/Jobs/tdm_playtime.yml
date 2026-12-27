@@ -1,0 +1,12 @@
+- type: playTimeTracker
+  id: JobTDMBlue
+- type: playTimeTracker
+  id: JobTDMBluePointman
+- type: playTimeTracker
+  id: JobTDMBlueMarksman
+- type: playTimeTracker
+  id: JobTDMRed
+- type: playTimeTracker
+  id: JobTDMRedPointman
+- type: playTimeTracker
+  id: JobTDMRedMarksman

@@ -1,0 +1,269 @@
+- type: startingGear
+  id: BF14TDMGearBlue # for joining from the lobby
+  equipment:
+    id: BF14USMCRiflemanIDCard
+    jumpsuit: BF14ClothingUniformJumpsuitMilitaryColorBlueTDM
+    head: BF14ClothingHeadHatHelmetUSFAST
+    balaclava: BF14ClothingBalaclavaMilitary
+    ears: BF14ClothingHeadsetAltUS
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: BF14ClothingOuterArmorPCVExtendedRecharging
+    belt: BF14ClothingBeltAssault
+    shoes: ClothingShoesBootsJackFilled
+    back: BF14ClothingBackpackButtpackSurplus
+    neck: BF14ClothingNeckIFFBlue
+    leftarmband: BF14FlashlightMilitaryUS
+#    suitstorage: WeaponRifleDEG36K
+    pocket1: BF14WeaponPistolATGlock20
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - BF14BiofoamCanister
+    - CrowbarRed
+    - BF14DefensiveGrenadeUSM67
+    - Tourniquet
+    - BF14PinpointerBlueIntel
+    belt:
+    - BF14MagazinePistolGlock20
+    - BF14MagazinePistolGlock20
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG36
+
+- type: startingGear
+  id: BF14TDMGearBlueAlt # for admin spawn
+  equipment:
+    id: BF14USMCRiflemanIDCard
+    jumpsuit: BF14ClothingUniformJumpsuitMilitaryColorBlueTDM
+    head: BF14ClothingHeadHatHelmetUSFAST
+    balaclava: BF14ClothingBalaclavaMilitary
+    ears: BF14ClothingHeadsetAltUS
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: BF14ClothingOuterArmorPCVExtendedRecharging
+    belt: BF14ClothingBeltAssault
+    shoes: ClothingShoesBootsJackFilled
+    back: BF14ClothingBackpackButtpackSurplus
+    neck: BF14ClothingNeckIFFBlue
+    leftarmband: BF14FlashlightMilitaryUS
+    suitstorage: BF14WeaponRifleDEG36K
+    pocket1: BF14WeaponPistolATGlock20
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - BF14BiofoamCanister
+    - CrowbarRed
+    - BF14DefensiveGrenadeUSM67
+    - Tourniquet
+    - BF14PinpointerBlueIntel
+    belt:
+    - BF14MagazinePistolGlock20
+    - BF14MagazinePistolGlock20
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG36
+
+- type: startingGear
+  id: BF14TDMGearBluePointman
+  equipment:
+    id: BF14USMCRiflemanIDCard
+    jumpsuit: BF14ClothingUniformJumpsuitMilitaryColorBlueTDM
+    head: BF14ClothingHeadHatHelmetUSFASTMandible
+    balaclava: BF14ClothingBalaclavaMilitary
+    ears: BF14ClothingHeadsetAltUS
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: BF14ClothingOuterArmorPCVRecharging
+    belt: BF14ClothingBeltAssault
+    shoes: ClothingShoesBootsJackFilled
+    back: BF14ClothingBackpackButtpackSurplus
+    neck: BF14ClothingNeckIFFBlue
+    leftarmband: BF14FlashlightMilitaryUS
+    suitstorage: BF14WeaponSubmachinegunDEMP5A4
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - BF14BiofoamCanister
+    - CrowbarRed
+    - BF14FlashbangGrenadeUSM84
+    - BF14FlashbangGrenadeUSM84
+    - Tourniquet
+    - BF14PinpointerBlueIntel
+    belt:
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunMP5
+
+- type: startingGear
+  id: BF14TDMGearBlueMarksman
+  equipment:
+    id: BF14USMCRiflemanIDCard
+    jumpsuit: BF14ClothingUniformJumpsuitMilitaryColorBlueReconTDM
+    mask: ClothingMaskNeckGaiter
+    head: BF14ClothingHeadHatBoonie
+    ears: BF14ClothingHeadsetAltUS
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: BF14ClothingOuterArmorPCVRecharging
+    belt: BF14ClothingBeltAssault
+    shoes: ClothingShoesBootsJackFilled
+    back: BF14ClothingBackpackButtpackSurplus
+    neck: BF14ClothingNeckIFFBlue
+    leftarmband: BF14FlashlightMilitaryUS
+    suitstorage: BF14WeaponSniperUSM14EBR
+    pocket1: BF14WeaponPistolATGlock20
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - BF14BiofoamCanister
+    - CrowbarRed
+    - BF14SmokeGrenadeUSM18
+    - Tourniquet
+    - BF14PinpointerBlueIntel
+    belt:
+    - BF14MagazinePistolGlock20
+    - BF14MagazinePistolGlock20
+    - BF14MagazineRifleM14
+    - BF14MagazineRifleM14
+    - BF14MagazineRifleM14
+    - BF14MagazineRifleM14
+    - BF14MagazineRifleM14
+
+- type: startingGear
+  id: BF14TDMGearRed # for joining from the lobby
+  equipment:
+    id: BF14VDVRiflemanIDCard
+    jumpsuit: BF14ClothingUniformJumpsuitMilitaryColorRedTDM
+    head: BF14ClothingHeadHatHelmetUSFAST
+    balaclava: BF14ClothingBalaclavaMilitary
+    ears: BF14ClothingHeadsetAltRU
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: BF14ClothingOuterArmorPCVExtendedRecharging
+    belt: BF14ClothingBeltAssault
+    shoes: BF14ClothingShoesBootsJackFilledRU
+    back: BF14ClothingBackpackButtpackSurplus
+    neck: BF14ClothingNeckIFFRed
+    leftarmband: BF14FlashlightMilitaryAlt
+#    suitstorage: WeaponRifleRUAK74M
+    pocket1: BF14WeaponPistolATGlock20
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - BF14BiofoamCanisterRed
+    - CrowbarRed
+    - BF14DefensiveGrenadeUSM67
+    - Tourniquet
+    - BF14PinpointerRedIntel
+    belt:
+    - BF14MagazinePistolGlock20
+    - BF14MagazinePistolGlock20
+    - BF14MagazineRifleAK74Black
+    - BF14MagazineRifleAK74Black
+    - BF14MagazineRifleAK74Black
+    - BF14MagazineRifleAK74Black
+    - BF14MagazineRifleAK74Black
+
+- type: startingGear
+  id: BF14TDMGearRedAlt # for admin spawn
+  equipment:
+    id: BF14VDVRiflemanIDCard
+    jumpsuit: BF14ClothingUniformJumpsuitMilitaryColorRedTDM
+    head: BF14ClothingHeadHatHelmetUSFAST
+    balaclava: BF14ClothingBalaclavaMilitary
+    ears: BF14ClothingHeadsetAltRU
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: BF14ClothingOuterArmorPCVExtendedRecharging
+    belt: BF14ClothingBeltAssault
+    shoes: BF14ClothingShoesBootsJackFilledRU
+    back: BF14ClothingBackpackButtpackSurplus
+    neck: BF14ClothingNeckIFFRed
+    leftarmband: BF14FlashlightMilitaryAlt
+    suitstorage: BF14WeaponRifleRUAK74M
+    pocket1: BF14WeaponPistolATGlock20
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - BF14BiofoamCanisterRed
+    - CrowbarRed
+    - BF14DefensiveGrenadeUSM67
+    - Tourniquet
+    - BF14PinpointerRedIntel
+    belt:
+    - BF14MagazinePistolGlock20
+    - BF14MagazinePistolGlock20
+    - BF14MagazineRifleAK74Black
+    - BF14MagazineRifleAK74Black
+    - BF14MagazineRifleAK74Black
+    - BF14MagazineRifleAK74Black
+    - BF14MagazineRifleAK74Black
+
+- type: startingGear
+  id: BF14TDMGearRedPointman
+  equipment:
+    id: BF14VDVRiflemanIDCard
+    jumpsuit: BF14ClothingUniformJumpsuitMilitaryColorRedTDM
+    head: BF14ClothingHeadHatHelmetUSFASTMandible
+    balaclava: BF14ClothingBalaclavaMilitary
+    ears: BF14ClothingHeadsetAltUS
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: BF14ClothingOuterArmorPCVRecharging
+    belt: BF14ClothingBeltAssault
+    shoes: ClothingShoesBootsJackFilled
+    back: BF14ClothingBackpackButtpackSurplus
+    neck: BF14ClothingNeckIFFRed
+    leftarmband: BF14FlashlightMilitaryUS
+    suitstorage: BF14WeaponSubmachinegunRUVityaz
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - BF14BiofoamCanisterRed
+    - CrowbarRed
+    - BF14FlashbangGrenadeRUZarya
+    - BF14FlashbangGrenadeRUZarya
+    - Tourniquet
+    - BF14PinpointerRedIntel
+    belt:
+    - BF14MagazineSubmachinegunVityaz
+    - BF14MagazineSubmachinegunVityaz
+    - BF14MagazineSubmachinegunVityaz
+    - BF14MagazineSubmachinegunVityaz
+    - BF14MagazineSubmachinegunVityaz
+    - BF14MagazineSubmachinegunVityaz
+
+- type: startingGear
+  id: BF14TDMGearRedMarksman
+  equipment:
+    id: BF14VDVRiflemanIDCard
+    jumpsuit: BF14ClothingUniformJumpsuitMilitaryColorRedReconTDM
+    mask: ClothingMaskNeckGaiter
+    head: BF14ClothingHeadHatBoonie
+    ears: BF14ClothingHeadsetAltUS
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: BF14ClothingOuterArmorPCVRecharging
+    belt: BF14ClothingBeltAssault
+    shoes: ClothingShoesBootsJackFilled
+    back: BF14ClothingBackpackButtpackSurplus
+    neck: BF14ClothingNeckIFFRed
+    leftarmband: BF14FlashlightMilitaryUS
+    suitstorage: BF14WeaponSniperRUSVDS
+    pocket1: BF14WeaponPistolATGlock20
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - BF14BiofoamCanisterRed
+    - CrowbarRed
+    - BF14BoxGrenadesRDG2
+    - Tourniquet
+    - BF14PinpointerRedIntel
+    belt:
+    - BF14MagazinePistolGlock20
+    - BF14MagazinePistolGlock20
+    - BF14MagazineSniperSVD
+    - BF14MagazineSniperSVD
+    - BF14MagazineSniperSVD
+    - BF14MagazineSniperSVD
+    - BF14MagazineSniperSVD

@@ -15,6 +15,12 @@
   - ScenarioNt
   - ScenarioSyndie
   - ScenarioScav
+  - TDMBlue
+  - TDMBluePointman
+  - TDMBlueMarksman
+  - TDMRed
+  - TDMRedPointman
+  - TDMRedMarksman
   # KS14 End
   blacklist:
     components:
