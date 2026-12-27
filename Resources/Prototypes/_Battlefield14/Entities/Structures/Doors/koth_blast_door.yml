@@ -1,0 +1,24 @@
+- type: damageModifierSet
+  id: BF14BlastDoorIndestructible
+  coefficients:
+    Blunt: 0
+    Slash: 0
+    Piercing: 0
+    Heat: 0
+    Structural: 0
+    Shock: 1.2
+  flatReductions:
+    Shock: 10
+
+- type: entity
+  id: BlastDoorIndestructible
+  parent: BlastDoor
+  name: blast door
+  description: An exceptionally tough blast door, good luck blasting through this.
+  suffix: indestructible
+  components:
+  - type: ExplosionResistance
+    damageCoefficient: 0
+  # Armor on a structure no longer handles direct damage; use the damageable's modifier set.
+  - type: Damageable
+    damageModifierSet: BF14BlastDoorIndestructible

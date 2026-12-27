@@ -1,11 +1,18 @@
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.Power.Components;
+using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Climbing.Components;
+using Content.Shared.Damage;
+using Content.Shared.Damage.Prototypes;
+using Content.Shared.Damage.Systems;
+using Content.Shared.FixedPoint;
+using Content.Shared.Movement.Components;
 using Content.Shared.Physics;
 using Content.Shared.Power.EntitySystems;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Physics;
+using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests.Tests._Battlefield14.Conquest;
 
@@ -15,7 +22,7 @@ public sealed class BF14MapStructuresTest : GameTest
     public override PoolSettings PoolSettings => PsDisconnected;
 
     [Test]
-    public async Task PlatformsAndFuseboxSpawnWithSourceSettings()
+    public async Task MapStructuresSpawnWithSourceSettings()
     {
         var map = await Pair.CreateTestMap();
         await Server.WaitAssertion(() =>
@@ -36,6 +43,16 @@ public sealed class BF14MapStructuresTest : GameTest
             var fusebox = SEntMan.SpawnEntity("BF14Fusebox", map.GridCoords);
             Assert.That(SEntMan.System<SharedBatterySystem>().GetCharge(fusebox), Is.EqualTo(50000000f));
             Assert.That(SComp<PowerNetworkBatteryComponent>(fusebox).MaxSupply, Is.EqualTo(15000f));
+
+            var water = SEntMan.SpawnEntity("N14FloorWaterDirtyEntity", map.GridCoords);
+            Assert.That(SComp<SpeedModifierContactsComponent>(water).WalkSpeedModifier, Is.EqualTo(0.5f));
+            Assert.That(SEntMan.System<SharedSolutionContainerSystem>().TryGetSolution(water, "pool", out _, out _));
+
+            var door = SEntMan.SpawnEntity("BlastDoorIndestructible", map.GridCoords);
+            var hit = new DamageSpecifier();
+            hit.DamageDict.Add((ProtoId<DamageTypePrototype>) "Blunt", FixedPoint2.New(100));
+            SEntMan.System<DamageableSystem>().TryChangeDamage(door, hit, out var dealt);
+            Assert.That(dealt.GetTotal(), Is.EqualTo(FixedPoint2.Zero));
         });
     }
 }
