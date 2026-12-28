@@ -1,0 +1,177 @@
+- type: entity
+  name: TDM Timed spawner, Pistol
+  id: BF14TimedSpawnerWeaponPistol
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _Battlefield14/Objects/Weapons/Guns/Pistols/USPmatch.rsi
+          state: icon
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseShortUSM1911
+        - BF14WeaponCaseShortDEUSP9
+        - BF14WeaponCaseShortDEUSPMatch
+        - BF14WeaponCaseShortDEUSP45
+        - BF14WeaponCaseShortBEFiveSeven
+        - BF14WeaponCaseShortRUSR1MP
+        - BF14WeaponCaseShortRUTT33
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, SMG
+  id: BF14TimedSpawnerWeaponSubmachinegun
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/MP5.rsi
+          state: icon-MP5A5
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongUSMAC10
+        - BF14WeaponCaseLongUSMAC10Supp
+        - BF14WeaponCaseLongDEMP5A5
+        - BF14WeaponCaseLongDEMP5SD6
+        - BF14WeaponCaseLongDEMP7
+        - BF14WeaponCaseLongDEUMP45
+        - BF14WeaponCaseLongRUSR2MP
+        - BF14WeaponCaseLongRUPPsh41
+        - BF14WeaponCaseLongRUVityaz
+        - BF14WeaponCaseLongRUVlad
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, RU SMG
+  id: BF14TimedSpawnerWeaponSubmachinegunRU
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: Mobs/Species/Human/parts.rsi
+          state: full
+        - state: ai
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongRUSR2MP
+        - BF14WeaponCaseLongRUPPsh41
+        - BF14WeaponCaseLongRUVityaz
+        - BF14WeaponCaseLongRUVlad
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, DE Rifle
+  id: BF14TimedSpawnerWeaponRifleDE
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/G36.rsi
+          state: icon
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongDEG36
+        - BF14WeaponCaseLongDEG36C
+        - BF14WeaponCaseLongDEG36K
+        - BF14WeaponCaseLongDEG3A3
+        - BF14WeaponCaseLongDEG3A3ZF
+        - BF14WeaponCaseLongDEG3A4
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, RU Rifle
+  id: BF14TimedSpawnerWeaponRifleRU
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+          state: icon-AK74M
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongRUAK74
+        - BF14WeaponCaseLongRUAK74M
+        - BF14WeaponCaseLongRUAK12
+        - BF14WeaponCaseLongRUAKS74U
+        - BF14WeaponCaseLongRUAN94
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, US Machinegun
+  id: BF14TimedSpawnerWeaponMachinegunUS
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: Mobs/Species/Human/parts.rsi
+          state: full
+        - state: ai
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongUSM249Para
+        - BF14WeaponCaseLongUSM240B
+        - BF14WeaponCaseLongUSM60
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, DE Machinegun
+  id: BF14TimedSpawnerWeaponMachinegunDE
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: Mobs/Species/Human/parts.rsi
+          state: full
+        - state: ai
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongDEMG3
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, RU Machinegun
+  id: BF14TimedSpawnerWeaponMachinegunRU
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: Mobs/Species/Human/parts.rsi
+          state: full
+        - state: ai
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongRUPKM
+        - BF14WeaponCaseLongRURP46
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1
