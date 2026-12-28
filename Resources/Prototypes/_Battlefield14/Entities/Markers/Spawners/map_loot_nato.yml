@@ -1,0 +1,141 @@
+# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+
+- type: entity
+  id: RandomWeaponMapMidTierNATO
+  parent: MarkerBase
+  name: mid tier NATO weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponPistolATGlock17
+    - BF14WeaponPistolBEFiveSeven
+    - BF14WeaponRifleUSAR15
+    - BF14WeaponSubmachinegunDEMP5A5
+    - BF14WeaponSubmachinegunDEUMP45
+    - BF14WeaponSubmachinegunUSMAC10
+    - BF14WeaponSubmachinegunATMP9
+    - BF14WeaponRifleUSM16A2
+    - BF14WeaponShotgunUSM590Buckshot
+    - BF14WeaponShotgunUSM870
+    - BF14WeaponSniperUSM40A1
+    chance: 1
+
+- type: entity
+  id: RandomWeaponMapHighTierNATO
+  parent: MarkerBase
+  name: high tier NATO weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponRifleBESCARH
+    - BF14WeaponRifleBESCARL
+    - BF14WeaponRifleBEFAL
+    - BF14WeaponRifleBEFALPara
+    - BF14WeaponRifleDEG3A3
+    - BF14WeaponRifleDEG36
+    - BF14WeaponRifleUSM16A4
+    - BF14WeaponShotgunUSM870
+    - BF14WeaponSubmachinegunUSMAC10Supp
+    - BF14WeaponSubmachinegunDEMP7
+    - BF14WeaponSubmachinegunDEMP5SD6
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapLowTierNATO
+  parent: MarkerBase
+  name: low tier NATO ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14MagazinePistolM9
+    - BF14MagazinePistolM1911
+    - BF14MagazinePistolGlock17
+    - BF14MagazineSubmachinegunMP9
+    - BF14ShellBox12GaugeBreaching
+    - BF14SmokeGrenadeUSM18
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapMidTierNATO
+  parent: MarkerBase
+  name: mid tier NATO ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14MagazinePistolGlock17
+    - BF14MagazinePistolFiveSeven
+    - BF14MagazineBox762x51
+    - BF14MagazineBox556x45
+    - BF14MagazineBox9x19
+    - BF14ShellBox12GaugeBuckshot
+    - BF14MagazineRifleFAL
+    - BF14MagazineRifleSTANAG
+    - BF14MagazineRifleG36
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunUMP45
+    - BF14MagazineSubmachinegunMP9
+    - BF14MagazineSubmachinegunMAC10
+    - BF14SmokeGrenadeUSM18
+    - BF14DefensiveGrenadeUSM67
+    - BF14FlashbangGrenadeUSM84
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapHighTierNATO
+  parent: MarkerBase
+  name: high tier NATO ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ShellBox12GaugeBuckshot
+    - BF14MagazineBox762x51
+    - BF14MagazineBox556x45
+    - BF14MagazineRifleSTANAG
+    - BF14MagazineRifleG36
+    - BF14MagazineRifleG3
+    - BF14MagazineRifleSCARH
+    - BF14MagazineRifleFAL
+    - BF14MagazineRifleFAL30
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunUMP45
+    - BF14MagazineSubmachinegunMAC10
+    - BF14FlashbangGrenadeUSM84
+    - BF14SmokeGrenadeUSM18
+    - BF14OffensiveGrenadeDEDM51
+    - BF14DefensiveGrenadeUSM67
+    chance: 1
