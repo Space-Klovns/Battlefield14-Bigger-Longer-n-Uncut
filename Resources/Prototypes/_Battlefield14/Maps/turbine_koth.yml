@@ -1,0 +1,36 @@
+- type: gameMap
+  id: BF14TurbineKOTH
+  mapName: Turbine hall (KOTH)
+  mapPath: /Maps/_Battlefield14/Deathmatch/turbineKOTH.yml
+  minPlayers: 0
+  maxPlayers: 400
+  randomRotation: false
+  maxRandomOffset: 0
+  stations:
+    BF14TurbineKOTH:
+      stationProto: BF14ObjectiveStation
+      components:
+      - type: StationNameSetup
+        mapNameTemplate: Geothermal turbine hall, New Mexico
+      - type: StationJobs
+        availableJobs:
+          TDMRed: [ -1, -1 ]
+          TDMRedPointman: [ -1, -1 ]
+          TDMRedMarksman: [ -1, -1 ]
+          TDMBlue: [ -1, -1 ]
+          TDMBluePointman: [ -1, -1 ]
+          TDMBlueMarksman: [ -1, -1 ]
+      - type: BF14ConquestManager
+        maxTickets: 300
+
+- type: gameMapPool
+  id: BF14MapPoolTDMObjective
+  maps:
+  - BF14TurbineKOTH
+
+- type: entity
+  id: BF14ObjectiveStation
+  parent: [ BaseStation, BaseStationJobsSpawning, BaseStationRecords ]
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Transform

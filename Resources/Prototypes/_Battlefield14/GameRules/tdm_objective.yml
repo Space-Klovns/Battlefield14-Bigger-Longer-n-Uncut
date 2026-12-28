@@ -1,0 +1,24 @@
+- type: gamePreset
+  id: BF14_TDMObjective
+  alias: [ teamobjective, tdmobjective ]
+  name: bf14-tdm-objective-title
+  description: bf14-tdm-objective-description
+  maxPlayers: 15
+  showInVote: true
+  supportedMaps: BF14MapPoolTDMObjective
+  rules:
+  - BF14TDMObjectiveRule
+
+- type: entity
+  id: BF14TDMObjectiveRule
+  parent: BaseGameRule
+  components:
+  - type: KillCalloutRule
+  - type: PointManager
+  - type: MaxTimeRestartRule
+    roundMaxTime: 901
+    roundEndDelay: 30
+  - type: RespawnDeadRule
+    alwaysRespawnDead: true
+  - type: RespawnTracker
+    respawnDelay: 30
