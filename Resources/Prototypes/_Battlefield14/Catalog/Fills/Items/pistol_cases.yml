@@ -1,0 +1,83 @@
+- type: entity
+  parent: BF14WeaponCaseShort
+  id: BF14WeaponCaseShortUSM1911
+  suffix: M1911
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponPistolUSM1911
+    - id: BF14MagazinePistolM1911
+      amount: 2
+    - id: BF14MagazineBox45ACP
+
+- type: entity
+  parent: BF14WeaponCaseShort
+  id: BF14WeaponCaseShortDEUSP9
+  suffix: USP9
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponPistolDEUSP9
+    - id: BF14MagazinePistolUSP9
+      amount: 2
+    - id: BF14MagazineBox9x19
+
+- type: entity
+  parent: BF14WeaponCaseShort
+  id: BF14WeaponCaseShortDEUSPMatch
+  suffix: USP match
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponPistolDEUSPMatch
+    - id: BF14MagazinePistolUSP9
+      amount: 2
+    - id: BF14MagazineBox9x19
+
+- type: entity
+  parent: BF14WeaponCaseShort
+  id: BF14WeaponCaseShortDEUSP45
+  suffix: USP45
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponPistolDEUSP45
+    - id: BF14MagazinePistolUSP45
+      amount: 2
+    - id: BF14MagazineBox45ACP
+
+- type: entity
+  parent: BF14WeaponCaseShort
+  id: BF14WeaponCaseShortBEFiveSeven
+  suffix: Five-seveN
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponPistolBEFiveSeven
+    - id: BF14MagazinePistolFiveSeven
+      amount: 2
+    - id: BF14MagazineBox57x28
+
+- type: entity
+  parent: BF14WeaponCaseShort
+  id: BF14WeaponCaseShortRUSR1MP
+  suffix: SR1MP
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponPistolRUSR1MP
+    - id: BF14MagazinePistolSR1MP
+      amount: 2
+    - id: BF14MagazineBox9x21
+
+- type: entity
+  parent: BF14WeaponCaseShort
+  id: BF14WeaponCaseShortRUTT33
+  suffix: TT33
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponPistolRUTT33
+    - id: BF14MagazinePistolTT33
+      amount: 2
+    - id: BF14MagazineBox762x25

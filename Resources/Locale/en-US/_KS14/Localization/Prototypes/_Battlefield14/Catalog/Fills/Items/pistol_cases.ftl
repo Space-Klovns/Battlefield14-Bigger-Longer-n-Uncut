@@ -1,0 +1,14 @@
+ent-BF14WeaponCaseShortUSM1911 = { ent-BF14WeaponCaseShort }
+    .desc = { ent-BF14WeaponCaseShort.desc }
+ent-BF14WeaponCaseShortDEUSP9 = { ent-BF14WeaponCaseShort }
+    .desc = { ent-BF14WeaponCaseShort.desc }
+ent-BF14WeaponCaseShortDEUSPMatch = { ent-BF14WeaponCaseShort }
+    .desc = { ent-BF14WeaponCaseShort.desc }
+ent-BF14WeaponCaseShortDEUSP45 = { ent-BF14WeaponCaseShort }
+    .desc = { ent-BF14WeaponCaseShort.desc }
+ent-BF14WeaponCaseShortBEFiveSeven = { ent-BF14WeaponCaseShort }
+    .desc = { ent-BF14WeaponCaseShort.desc }
+ent-BF14WeaponCaseShortRUSR1MP = { ent-BF14WeaponCaseShort }
+    .desc = { ent-BF14WeaponCaseShort.desc }
+ent-BF14WeaponCaseShortRUTT33 = { ent-BF14WeaponCaseShort }
+    .desc = { ent-BF14WeaponCaseShort.desc }

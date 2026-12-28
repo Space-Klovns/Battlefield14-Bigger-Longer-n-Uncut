@@ -36,6 +36,25 @@
 
 - type: entity
   parent: BF14WeaponCaseLong
+  id: BF14WeaponCaseShort
+  name: weapon case
+  description: A reinforced casing for storing sidearms and weapon accessories.
+  suffix: Short
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Storage/Cases/guncaseshort.rsi
+  - type: Item
+    sprite: _Battlefield14/Objects/Storage/Cases/guncaseshort.rsi
+    size: Normal
+    shape:
+    - 0,0,3,3
+  - type: Storage
+    maxItemSize: Normal
+    grid:
+    - 0,0,3,3
+
+- type: entity
+  parent: BF14WeaponCaseLong
   id: BF14WeaponCaseLongDEUMP45
   suffix: UMP45
   components:
