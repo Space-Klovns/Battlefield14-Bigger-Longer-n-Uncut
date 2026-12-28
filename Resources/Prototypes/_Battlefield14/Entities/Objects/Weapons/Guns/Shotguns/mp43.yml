@@ -1,0 +1,54 @@
+- type: entity
+  id: BF14WeaponShotgunRUMP43C1
+  parent: [ BaseItem, BaseGunWieldable ]
+  name: MP-43-C1
+  description: A simple, inexpensive double-barreled shotgun made by Baikal. Uses 12 gauge shells.
+  components:
+  # The source MP-43 artwork prohibits reuse without permission.
+  - type: Item
+    size: Large
+    shape:
+    - 0,0,3,1
+    sprite: Objects/Weapons/Guns/Shotguns/db_shotgun_inhands_64x.rsi
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Shotguns/db_shotgun.rsi
+    layers:
+    - state: icon
+      map: [ "enum.GunVisualLayers.Base" ]
+  - type: Clothing
+    sprite: Objects/Weapons/Guns/Shotguns/db_shotgun.rsi
+    quickEquip: false
+    slots: [ Back, suitStorage ]
+  - type: GunRequiresWield
+  - type: Gun
+    selectedMode: SemiAuto
+    availableModes: [ SemiAuto ]
+    fireRate: 4
+    projectileSpeed: 45
+    soundGunshot:
+      collection: BF14M870Gunshots
+      params:
+        volume: -5
+        variation: 0.125
+  - type: GunSpreadModifier
+    spread: 0.6
+  - type: UseDelay
+    delay: 0.66
+  - type: ContainerContainer
+    containers:
+      revolver-ammo: !type:Container
+  - type: RevolverAmmoProvider
+    whitelist:
+      tags: [ BF14CartridgeShotgun12Gauge ]
+    proto: BF14CartridgeShotgun12GaugeBuckshot
+    capacity: 2
+    chambers: [ true, true ]
+    ammoSlots: [ null, null ]
+    soundEject:
+      path: /Audio/Weapons/Guns/MagOut/revolver_magout.ogg
+    soundInsert:
+      collection: BF14M870ShellIn
+      params:
+        volume: -5
+  - type: Tag
+    tags: [ WeaponShotgunKammerer ]
