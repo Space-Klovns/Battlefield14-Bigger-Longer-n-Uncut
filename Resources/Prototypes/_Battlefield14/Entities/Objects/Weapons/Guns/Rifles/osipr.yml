@@ -1,0 +1,103 @@
+- type: entity
+  id: BF14PulsePlug
+  parent: BaseItem
+  name: pulse plug
+  description: A rechargeable power source for a pulse rifle.
+  components:
+  - type: Item
+    size: Tiny
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/pulseplug.rsi
+    state: base
+  - type: PowerCell
+  - type: Battery
+    maxCharge: 1500
+    startingCharge: 1500
+    pricePerJoule: 0.15
+  - type: BatteryAmmoProvider
+    proto: BF14BulletRiflePulse
+    fireCost: 50
+  - type: Appearance
+  - type: Tag
+    tags:
+    - BF14PulsePlug
+  - type: EmitSoundOnLand
+    sound:
+      collection: BF14CartridgeDrop556x45
+      params:
+        volume: -1
+
+- type: entity
+  id: BF14WeaponRifleCMB
+  parent: BaseItem
+  name: OSIPR
+  description: Overwatch Standard Issue Pulse Rifle.
+  suffix: ar1
+  components:
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AR2.rsi
+    state: icon
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AR2.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AR2.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Item
+    size: Huge
+  - type: Wieldable
+    unwieldOnUse: false
+  - type: GunWieldBonus
+    minAngle: -47
+    maxAngle: -30
+  - type: Gun
+    minAngle: 50
+    maxAngle: 50
+    angleIncrease: 3
+    angleDecay: 80
+    availableModes:
+    - SemiAuto
+    - FullAuto
+    - Burst
+    selectedMode: FullAuto
+    fireRate: 10
+    projectileSpeed: 45
+    shotsPerBurst: 3
+    burstCooldown: 0.3
+    soundGunshot:
+      path: /Audio/_Battlefield14/Weapons/Guns/pulse/ar2_shot.ogg
+      params:
+        variation: 0.1
+    soundEmpty: /Audio/_Battlefield14/Weapons/Guns/pulse/empty.ogg
+  - type: PowerCellSlot
+    cellSlotId: gun_magazine
+  - type: MagazineAmmoProvider
+    autoEject: true
+    soundAutoEject: /Audio/_Battlefield14/Weapons/Guns/pulse/bolt_out.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14PulsePlug
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/pulse/mag_in.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/pulse/mag_out.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - BF14PulsePlug
+        whitelistFailPopup: gun-magazine-whitelist-fail
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+  - type: MagazineVisuals
+    magState: mag
+    steps: 3
+    zeroVisible: true
+  - type: Appearance

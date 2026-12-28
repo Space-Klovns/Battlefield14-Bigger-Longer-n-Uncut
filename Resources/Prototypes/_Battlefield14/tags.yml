@@ -368,3 +368,6 @@
 
 - type: Tag
   id: BF14MagazineSubmachinegunUMP45
+
+- type: Tag
+  id: BF14PulsePlug
