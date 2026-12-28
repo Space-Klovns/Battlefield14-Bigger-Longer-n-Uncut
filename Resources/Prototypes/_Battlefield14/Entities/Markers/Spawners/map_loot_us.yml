@@ -1,0 +1,134 @@
+# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+
+- type: entity
+  id: RandomWeaponMapMidTierUS
+  parent: MarkerBase
+  name: mid tier american weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponPistolILDeagle
+    - BF14WeaponPistolATGlock17
+    - BF14WeaponRifleUSAR15
+    - BF14WeaponSubmachinegunDEMP5A5
+    - BF14WeaponSubmachinegunDEUMP45
+    - BF14WeaponSubmachinegunUSMAC10
+    - BF14WeaponShotgunUS1887Short
+    - BF14WeaponShotgunUSM870
+    - BF14WeaponSniperUSM40A1
+    chance: 1
+
+- type: entity
+  id: RandomWeaponMapHighTierUS
+  parent: MarkerBase
+  name: high tier american weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponRifleUSM16A1
+    - BF14WeaponRifleUSM16A2
+    - BF14WeaponRifleUSRPK16
+    - BF14WeaponShotgunUSM1014
+    - BF14WeaponRifleUSM14
+    - BF14WeaponSubmachinegunDEMP5SD6
+    - BF14WeaponSubmachinegunDEMP510
+    - BF14WeaponSniperUSM40A1
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapLowTierUS
+  parent: MarkerBase
+  name: low tier american ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14MagazinePistolDeagle
+    - BF14MagazinePistolM9
+    - BF14MagazinePistolM1911
+    - BF14MagazinePistolGlock17
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunUMP45
+    - BF14MagazineRifleSTANAGShort
+    - BF14ShellBox12GaugeBuckshot
+    - BF14ShellBox410Bore
+    - BF14SmokeGrenadeUSM18
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapMidTierUS
+  parent: MarkerBase
+  name: mid tier american ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14MagazinePistolDeagle
+    - BF14MagazinePistolGlock17
+    - BF14MagazineBox762x51
+    - BF14MagazineBox556x45
+    - BF14MagazineBox9x19
+    - BF14ShellBox12GaugeBuckshot
+    - BF14MagazineRifleM14
+    - BF14MagazineRifleSTANAG
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunUMP45
+    - BF14MagazineSubmachinegunMAC10
+    - BF14SmokeGrenadeUSM18
+    - BF14FlashbangGrenadeUSM84
+    - BF14DefensiveGrenadeUSM67
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapHighTierUS
+  parent: MarkerBase
+  name: high tier american ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ShellBox12GaugeBuckshot
+    - BF14MagazineBox762x51
+    - BF14MagazineBox556x45
+    - BF14MagazineRifleSTANAG
+    - BF14MagazineSniperM40A5
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunUMP45
+    - BF14MagazineSubmachinegunMAC10
+    - BF14SmokeGrenadeUSM18
+    - BF14FlashbangGrenadeUSM84
+    - BF14OffensiveGrenadeUSMK3A2
+    - BF14DefensiveGrenadeUSM67
+    chance: 1
