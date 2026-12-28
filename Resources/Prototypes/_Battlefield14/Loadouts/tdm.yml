@@ -1,0 +1,109 @@
+# Source TDM riflemen select one longarm; the other classes carry theirs in starting gear.
+- type: loadout
+  id: BF14TDMG36K
+  equipment:
+    suitstorage: BF14WeaponRifleDEG36K
+
+- type: loadout
+  id: BF14TDMXM8
+  equipment:
+    suitstorage: BF14WeaponRifleUSXM8
+
+- type: loadout
+  id: BF14TDMAK74M
+  equipment:
+    suitstorage: BF14WeaponRifleRUAK74M
+
+- type: loadout
+  id: BF14TDMAK12Prototype
+  equipment:
+    suitstorage: BF14WeaponRifleRUAK12Prototype
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: BF14TDMRedVeteran
+
+# The source uses two hours in VDV; this branch has TDM Red roles in its place.
+- type: loadoutEffectGroup
+  id: BF14TDMRedVeteran
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement: !type:DepartmentTimeRequirement
+      department: TDMRed
+      time: 7200
+
+- type: loadoutGroup
+  id: BF14TDMLongarmBlue
+  name: bf14-loadout-group-longarm
+  minLimit: 1
+  maxLimit: 1
+  loadouts: [ BF14TDMG36K, BF14TDMXM8 ]
+
+- type: loadoutGroup
+  id: BF14TDMLongarmRed
+  name: bf14-loadout-group-longarm
+  minLimit: 1
+  maxLimit: 1
+  loadouts: [ BF14TDMAK74M, BF14TDMAK12Prototype ]
+
+- type: loadout
+  id: BF14TDMWebbingDumpPouch
+  equipment:
+    webbing: BF14ClothingWebbingDumpPouchBlack
+
+- type: loadout
+  id: BF14TDMWebbingBlack
+  equipment:
+    webbing: BF14ClothingWebbingVestBlack
+
+- type: loadout
+  id: BF14TDMWebbingWhite
+  equipment:
+    webbing: BF14ClothingWebbingVestWhite
+
+- type: loadout
+  id: BF14TDMWebbingBlueGlowsticks
+  equipment:
+    webbing: BF14ClothingWebbingVestBlackFilledGlowsticksBlue
+
+- type: loadout
+  id: BF14TDMWebbingRedGlowsticks
+  equipment:
+    webbing: BF14ClothingWebbingVestBlackFilledGlowsticksRed
+
+- type: loadoutGroup
+  id: BF14TDMWebbingBlue
+  name: bf14-loadout-group-webbing
+  minLimit: 0
+  maxLimit: 1
+  loadouts: [ BF14TDMWebbingDumpPouch, BF14TDMWebbingBlack, BF14TDMWebbingBlueGlowsticks, BF14TDMWebbingWhite ]
+
+- type: loadoutGroup
+  id: BF14TDMWebbingRed
+  name: bf14-loadout-group-webbing
+  minLimit: 0
+  maxLimit: 1
+  loadouts: [ BF14TDMWebbingDumpPouch, BF14TDMWebbingBlack, BF14TDMWebbingRedGlowsticks, BF14TDMWebbingWhite ]
+
+- type: roleLoadout
+  id: JobTDMBlue
+  groups: [ BF14TDMWebbingBlue, BF14TDMLongarmBlue ]
+
+- type: roleLoadout
+  id: JobTDMBluePointman
+  groups: [ BF14TDMWebbingBlue ]
+
+- type: roleLoadout
+  id: JobTDMBlueMarksman
+  groups: [ BF14TDMWebbingBlue ]
+
+- type: roleLoadout
+  id: JobTDMRed
+  groups: [ BF14TDMWebbingRed, BF14TDMLongarmRed ]
+
+- type: roleLoadout
+  id: JobTDMRedPointman
+  groups: [ BF14TDMWebbingRed ]
+
+- type: roleLoadout
+  id: JobTDMRedMarksman
+  groups: [ BF14TDMWebbingRed ]
