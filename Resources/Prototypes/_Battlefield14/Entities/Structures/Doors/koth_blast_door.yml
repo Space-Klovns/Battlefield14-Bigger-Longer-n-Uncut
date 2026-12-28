@@ -22,3 +22,17 @@
   # Armor on a structure no longer handles direct damage; use the damageable's modifier set.
   - type: Damageable
     damageModifierSet: BF14BlastDoorIndestructible
+
+- type: entity
+  id: BlastDoorExteriorIndestructibleOpen
+  parent: BlastDoorOpen
+  suffix: Indestructible, Open
+  components:
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 10000
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
