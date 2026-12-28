@@ -1,0 +1,138 @@
+# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+
+- type: entity
+  id: RandomWeaponMapMidTierRU
+  parent: MarkerBase
+  name: mid tier russian weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponPistolRUAPS
+    - BF14WeaponRifleRUVPO136
+    - BF14WeaponSubmachinegunRUKedr
+    - BF14WeaponSubmachinegunRUPPsh41
+    - BF14WeaponSubmachinegunRUVityaz
+    - BF14WeaponShotgunRUMP133
+    - BF14WeaponShotgunRUMP43C1
+    - BF14WeaponRifleRUAKMUDraco
+    - BF14WeaponRifleRUSKS
+    - BF14WeaponSniperRUVPO215
+    chance: 1
+
+- type: entity
+  id: RandomWeaponMapHighTierRU
+  parent: MarkerBase
+  name: high tier russian weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponRifleRUAKS74U
+    - BF14WeaponRifleRUAKMS
+    - BF14WeaponRifleRUAKMUDraco
+    - BF14WeaponShotgunRURMB93
+    - BF14WeaponRifleRUOPSKS
+    - BF14WeaponSniperRUVPO215
+    - BF14WeaponSniperRUMagpulMosin
+    - BF14WeaponPistolRevolverRUMP412
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapLowTierRU
+  parent: MarkerBase
+  name: low tier russian ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14MagazinePistolPM
+    - BF14MagazinePistolTT33
+    - BF14MagazinePistolAPS
+    - BF14SpeedLoaderSKS
+    - BF14MagazineBox762x54r
+    - BF14ShellBox12GaugeBuckshot
+    - BF14SmokeGrenadeRURDG
+    - BF14DefensiveGrenadeINDFanta
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapMidTierRU
+  parent: MarkerBase
+  name: mid tier russian ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14MagazinePistolAPS
+    - BF14MagazineBox762x54r
+    - BF14ShellBox12GaugeBuckshot
+    - BF14MagazineBox762x39
+    - BF14MagazineBox9x18
+    - BF14MagazineRifleAKM
+    - BF14MagazineRifleVPO215
+    - BF14MagazineRifleMagpulMosin
+    - BF14MagazineSubmachinegunPPSh
+    - BF14MagazineSubmachinegunKedr
+    - BF14MagazineSubmachinegunVityaz
+    - BF14SpeedLoaderSKS
+    - BF14SmokeGrenadeRURDG
+    - BF14DefensiveGrenadeRUF1
+    - BF14FlashbangGrenadeRUZarya
+    - BF14DefensiveGrenadeINDFanta
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapHighTierRU
+  parent: MarkerBase
+  name: high tier russian ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ShellBox12GaugeBuckshot
+    - BF14MagazineBox545x39
+    - BF14MagazineBox762x39
+    - BF14MagazineRifleAKM
+    - BF14MagazineRifleAK74
+    - BF14MagazineRifleVPO215
+    - BF14MagazineRifleMagpulMosin
+    - BF14MagazineSubmachinegunPPSh
+    - BF14MagazineSubmachinegunKedr
+    - BF14MagazineSubmachinegunVityaz
+    - BF14SpeedLoader357magnum
+    - BF14FlashbangGrenadeRUZarya
+    - BF14SmokeGrenadeRURDG
+    - BF14OffensiveGrenadeRURGD5
+    - BF14DefensiveGrenadeRUF1
+    chance: 1
