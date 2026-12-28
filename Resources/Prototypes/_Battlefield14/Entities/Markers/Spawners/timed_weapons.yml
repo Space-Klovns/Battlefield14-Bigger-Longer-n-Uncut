@@ -200,6 +200,55 @@
       maximumEntitiesSpawned: 1
 
 - type: entity
+  name: TDM Timed spawner, Rifle
+  id: BF14TimedSpawnerWeaponRifle
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AR15/iconstates.rsi
+      state: icon-full-CAR15
+  - type: TimedSpawner
+    prototypes:
+    - BF14WeaponCaseLongUSM14
+    - BF14WeaponCaseLongUSM16A1
+    - BF14WeaponCaseLongUSM16A2
+    - BF14WeaponCaseLongUSM16A3
+    - BF14WeaponCaseLongUSM4A1
+    - BF14WeaponCaseLongUSCAR15
+    - BF14WeaponCaseLongUSCAR15SUPP
+    - BF14WeaponCaseLongUSM27RWK
+    - BF14WeaponCaseLongUSM30MRC
+    - BF14WeaponCaseLongUSM42A5
+    - BF14WeaponCaseLongUSXM8
+    - BF14WeaponCaseLongDEG36
+    - BF14WeaponCaseLongDEG36C
+    - BF14WeaponCaseLongDEG36K
+    - BF14WeaponCaseLongDEG3A3
+    - BF14WeaponCaseLongDEG3A3ZF
+    - BF14WeaponCaseLongDEG3A4
+    - BF14WeaponCaseLongBESCARL
+    - BF14WeaponCaseLongBESCARH
+    - BF14WeaponCaseLongBEF2000
+    - BF14WeaponCaseLongBEFAL
+    - BF14WeaponCaseLongBEFALPara
+    - BF14WeaponCaseLongGBL1A1
+    - BF14WeaponCaseLongCZVZ58
+    - BF14WeaponCaseLongDEMPIKM
+    - BF14WeaponCaseLongDEMPIKMS
+    - BF14WeaponCaseLongRUAK74
+    - BF14WeaponCaseLongRUAK74M
+    - BF14WeaponCaseLongRUAK12
+    - BF14WeaponCaseLongRUAKS74U
+    - BF14WeaponCaseLongRUAN94
+    - BF14WeaponCaseLongCMBOSIPR
+    chance: 1
+    intervalSeconds: 60
+    minimumEntitiesSpawned: 1
+    maximumEntitiesSpawned: 1
+
+- type: entity
   name: TDM Timed spawner, US Rifle
   id: BF14TimedSpawnerWeaponRifleUS
   parent: MarkerBase

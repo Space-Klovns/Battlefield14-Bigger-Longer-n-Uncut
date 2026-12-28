@@ -4,6 +4,7 @@ ent-BF14TimedSpawnerWeaponSubmachinegunDE = TDM timed spawner, DE SMG
 ent-BF14TimedSpawnerWeaponSubmachinegunRU = TDM timed spawner, RU SMG
 ent-BF14TimedSpawnerWeaponShotgun = TDM timed spawner, shotgun
 ent-BF14TimedSpawnerWeaponRifleDE = TDM timed spawner, DE rifle
+ent-BF14TimedSpawnerWeaponRifle = TDM timed spawner, rifle
 ent-BF14TimedSpawnerWeaponRifleUS = TDM timed spawner, US rifle
 ent-BF14TimedSpawnerWeaponRifleRU = TDM timed spawner, RU rifle
 ent-BF14TimedSpawnerWeaponMachinegunUS = TDM timed spawner, US machine gun

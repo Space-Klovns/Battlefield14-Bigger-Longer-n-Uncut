@@ -7,6 +7,7 @@ using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Light.EntitySystems;
 using Content.Shared.Storage;
 using Content.Shared.Weapons.Ranged.Components;
+using Content.Shared.Weapons.Ranged.Events;
 using Robust.Shared.GameObjects;
 
 namespace Content.IntegrationTests.Tests._Battlefield14.Weapons;
@@ -71,6 +72,35 @@ public sealed class BF14TimedWeaponSpawnerTest : GameTest
             Assert.That(SEntMan.HasComponent<LaserPointerComponent>(f2000), Is.True);
             Assert.That(SComp<ChamberMagazineAmmoProviderComponent>(f2000).AutoOpenBoltOnEmpty, Is.False);
             Assert.That(SEntMan.GetComponent<MetaDataComponent>(slots.GetItemOrNull(f2000, "gun_magazine")!.Value).EntityPrototype?.ID, Is.EqualTo("BF14MagazineRifleSTANAG"));
+
+            var osiprCase = SEntMan.SpawnEntity("BF14WeaponCaseLongCMBOSIPR", map.GridCoords);
+            var osiprContents = SComp<StorageComponent>(osiprCase).Container.ContainedEntities;
+            Assert.That(osiprContents, Has.Count.EqualTo(6));
+            Assert.That(osiprContents.Count(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14PulsePlug"), Is.EqualTo(5));
+            var osipr = osiprContents.Single(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14WeaponRifleCMB");
+            var plug = slots.GetItemOrNull(osipr, "gun_magazine");
+            Assert.That(plug, Is.Not.Null);
+            Assert.That(SEntMan.GetComponent<MetaDataComponent>(plug!.Value).EntityPrototype?.ID, Is.EqualTo("BF14PulsePlug"));
+            var ammoCount = new GetAmmoCountEvent();
+            SEntMan.EventBus.RaiseLocalEvent(osipr, ref ammoCount);
+            Assert.That(ammoCount.Count, Is.EqualTo(30));
+            var fire = new TakeAmmoEvent(29, [], map.GridCoords, null);
+            SEntMan.EventBus.RaiseLocalEvent(osipr, fire);
+            Assert.That(fire.Ammo, Has.Count.EqualTo(29));
+            Assert.That(fire.Ammo.All(shot => shot.Entity != null && SEntMan.GetComponent<MetaDataComponent>(shot.Entity.Value).EntityPrototype?.ID == "BF14BulletRiflePulse"), Is.True);
+            ammoCount = new GetAmmoCountEvent();
+            SEntMan.EventBus.RaiseLocalEvent(osipr, ref ammoCount);
+            Assert.That(ammoCount.Count, Is.EqualTo(1));
+            var lastShot = new TakeAmmoEvent(1, [], map.GridCoords, null);
+            SEntMan.EventBus.RaiseLocalEvent(osipr, lastShot);
+            Assert.That(lastShot.Ammo, Has.Count.EqualTo(1));
+            Assert.That(slots.GetItemOrNull(osipr, "gun_magazine"), Is.Null, "empty pulse plug should eject");
+            var rifleMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponRifle", map.GridCoords);
+            var rifleChoices = SComp<TimedSpawnerComponent>(rifleMarker).Prototypes;
+            Assert.That(rifleChoices, Has.Count.EqualTo(32));
+            Assert.That(rifleChoices.Any(id => id.Id == "BF14WeaponCaseLongBEF2000"), Is.True);
+            Assert.That(rifleChoices.Any(id => id.Id == "BF14WeaponCaseLongCZVZ58"), Is.True);
+            Assert.That(rifleChoices.Any(id => id.Id == "BF14WeaponCaseLongCMBOSIPR"), Is.True);
 
             var vzCase = SEntMan.SpawnEntity("BF14WeaponCaseLongCZVZ58", map.GridCoords);
             var vzContents = SComp<StorageComponent>(vzCase).Container.ContainedEntities;
