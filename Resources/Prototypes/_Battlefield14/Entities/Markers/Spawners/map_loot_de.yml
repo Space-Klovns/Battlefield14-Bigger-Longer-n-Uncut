@@ -1,0 +1,121 @@
+# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+
+- type: entity
+  id: RandomWeaponMapMidTieDE
+  parent: MarkerBase
+  name: mid tier german weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponPistolDEP8A1
+    - BF14WeaponRifleDEG36C
+    - BF14WeaponSubmachinegunDEMP5A5
+    - BF14WeaponSubmachinegunDEUMP45
+    - BF14WeaponShotgunUSM870
+    chance: 1
+
+- type: entity
+  id: RandomWeaponMapHighTierDE
+  parent: MarkerBase
+  name: high tier german weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponPistolDEUSPMatch
+    - BF14WeaponRifleDEG36
+    - BF14WeaponRifleDEG3A3
+    - BF14WeaponShotgunUSM870
+    - BF14WeaponSubmachinegunDEMP5SD6
+    - BF14WeaponSniperDEG28
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapLowTierDE
+  parent: MarkerBase
+  name: low tier german ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14MagazinePistolUSP45
+    - BF14MagazinePistolUSP9
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunUMP45
+    - BF14ShellBox12GaugeBuckshot
+    - BF14SmokeGrenadeDEDM45
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapMidTierDE
+  parent: MarkerBase
+  name: mid tier german ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14MagazinePistolUSP45
+    - BF14MagazinePistolUSP9
+    - BF14MagazineBox762x51
+    - BF14MagazineBox556x45
+    - BF14ShellBox12GaugeBuckshot
+    - BF14MagazineRifleG3
+    - BF14MagazineRifleG36
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunUMP45
+    - BF14SmokeGrenadeDEDM45
+    - BF14FlashbangGrenadeUSM84
+    - BF14OffensiveGrenadeDEDM51
+    chance: 1
+
+- type: entity
+  id: RandomAmmoMapHighTierDE
+  parent: MarkerBase
+  name: high tier german ammo
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ShellBox12GaugeBuckshot
+    - BF14MagazineBox762x51
+    - BF14MagazineBox556x45
+    - BF14MagazineRifleG3
+    - BF14MagazineRifleG28
+    - BF14MagazineRifleG36
+    - BF14MagazineSubmachinegunMP5
+    - BF14MagazineSubmachinegunUMP45
+    - BF14SmokeGrenadeDEDM45
+    - BF14FlashbangGrenadeUSM84
+    - BF14DefensiveGrenadeDEDM51
+    chance: 1
