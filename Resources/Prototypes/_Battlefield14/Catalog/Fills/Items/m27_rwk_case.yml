@@ -1,0 +1,10 @@
+- type: entity
+  id: BF14WeaponCaseLongUSM27RWK
+  parent: BF14WeaponCaseLong
+  suffix: M27 RWK
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleUSM27RWK
+    - id: BF14MagazineRifleSTANAG
+      amount: 5

@@ -52,6 +52,16 @@ public sealed class BF14TimedWeaponSpawnerTest : GameTest
 
             var germanMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponSubmachinegunDE", map.GridCoords);
             Assert.That(SComp<TimedSpawnerComponent>(germanMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongDEMP510"), Is.True);
+
+            var m27Case = SEntMan.SpawnEntity("BF14WeaponCaseLongUSM27RWK", map.GridCoords);
+            var m27Contents = SComp<StorageComponent>(m27Case).Container.ContainedEntities;
+            Assert.That(m27Contents, Has.Count.EqualTo(6));
+            Assert.That(m27Contents.Count(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14MagazineRifleSTANAG"), Is.EqualTo(5));
+            var m27 = m27Contents.Single(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14WeaponRifleUSM27RWK");
+            Assert.That(SEntMan.GetComponent<MetaDataComponent>(slots.GetItemOrNull(m27, "gun_magazine")!.Value).EntityPrototype?.ID, Is.EqualTo("BF14MagazineRifleSTANAG"));
+            var usMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponRifleUS", map.GridCoords);
+            Assert.That(SComp<TimedSpawnerComponent>(usMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongUSM27RWK"), Is.True);
+
             var marker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponSubmachinegun", map.GridCoords);
             var timer = SComp<TimedSpawnerComponent>(marker);
             Assert.That(timer.IntervalSeconds, Is.EqualTo(TimeSpan.FromSeconds(60)));
