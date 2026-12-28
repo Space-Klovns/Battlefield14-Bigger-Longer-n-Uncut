@@ -16,7 +16,7 @@ ent-BF14WeaponSubmachinegunUSDOE = Colt 635 DOE
 
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\Guns\SMGs\submachineguns.yml
 ent-BF14WeaponSubmachinegunDEMP5A4 = MP5A4
-    .desc = An MP5A5 rechambered in 10x25mm Auto designed for use by the FBI. Features an automatic bolt hold open. This weapon can be stored on your auxillary suit storage slot.
+    .desc = Featherlight recoil, swag, and a reputation; all you need in a submachinegun. This weapon can be stored on your auxiliary suit storage slot.
 
 # Resources\Prototypes\_Battlefield14\Entities\Objects\Weapons\Guns\SMGs\submachineguns.yml
 ent-BF14WeaponSubmachinegunDEMP5A5 = MP5A5

@@ -1,0 +1,98 @@
+- type: entity
+  id: BF14WeaponSubmachinegunDEMP5A4Flashlight
+  parent: BF14WeaponSubmachinegunDEMP5A4
+  name: MP5A4 (flashlight)
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/MP5.rsi
+    layers:
+    - state: base
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: mag-0
+      map: [ "enum.GunVisualLayers.Mag" ]
+    - state: front-flashlight
+    - state: stock-full
+    - state: flashlight-overlay
+      shader: unshaded
+      visible: false
+      map: [ light ]
+  - type: UnpoweredFlashlight
+  - type: PointLight
+    enabled: false
+    mask: /Textures/_Battlefield14/Effects/LightMasks/cone_focused.png
+    autoRot: true
+    radius: 8
+  - type: GenericVisualizer
+    visuals:
+      enum.UnpoweredFlashlightVisuals.LightOn:
+        light:
+          True: { visible: true }
+          False: { visible: false }
+
+- type: entity
+  id: BF14WeaponSubmachinegunDEMP510
+  parent: BF14WeaponSubmachinegunDEMP5A4Flashlight
+  name: MP5/10
+  description: An MP5A5 rechambered in 10x25mm Auto for use by the FBI. Features an automatic bolt hold open.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/MP5A5.rsi
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/MP5.rsi
+    state: icon-MP510
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/MP5.rsi
+    layers:
+    - state: base
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: mag-10-0
+      map: [ "enum.GunVisualLayers.Mag" ]
+    - state: front-flashlight
+    - state: stock-collapsing
+    - state: flashlight-overlay
+      shader: unshaded
+      visible: false
+      map: [ light ]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/MP5.rsi
+    equippedPrefix: A5
+    clothingVisuals:
+      suitstorage2:
+      - state: A5-equipped-BACKPACK
+  - type: Gun
+    minAngle: 5
+    maxAngle: 10
+    fireRate: 13.3
+    angleIncrease: 1
+    angleDecay: 15
+    projectileSpeed: 35
+    availableModes: [ SemiAuto, FullAuto, Burst ]
+    shotsPerBurst: 2
+    burstCooldown: 0.2
+    soundGunshot:
+      collection: BF14MP5Gunshots
+      params:
+        volume: -5
+  - type: ChamberMagazineAmmoProvider
+    autoOpenBoltOnEmpty: true
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineSubmachinegunMP510
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/MP5/uc_mp5_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/MP5/uc_mp5_magout.ogg
+        priority: 3
+        whitelist:
+          tags: [ BF14MagazinePistolMP510 ]
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgePistol10x25
+        priority: 2
+        whitelist:
+          tags: [ BF14CartridgePistol10x25 ]
+  - type: MagazineVisuals
+    magState: mag-10
+    steps: 1
+    zeroVisible: true
