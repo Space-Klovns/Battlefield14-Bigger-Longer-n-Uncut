@@ -6,6 +6,7 @@ using Content.Server.GameTicking.Presets;
 using Content.Server.Maps;
 using Content.Server.Station.Components;
 using Content.Server.Station.Systems;
+using Content.Shared._KS14.ZLevel;
 using Content.Shared.Maps;
 using Content.Shared.Station.Components;
 using Robust.Shared.EntitySerialization;
@@ -56,8 +57,12 @@ public sealed class BF14TurbineMapTest : GameTest
             var prototypes = SEntMan.EntityQuery<MetaDataComponent>().Select(meta => meta.EntityPrototype?.ID).ToHashSet();
             foreach (var id in new[] { "BF14CapturePointDeathmatchKOTH", "BF14BlueTeamFlag", "BF14RedTeamFlag", "SpawnPointTDMBlue", "SpawnPointTDMRed", "ComputerTabletopFrame" })
                 Assert.That(prototypes, Does.Contain(id), id);
+            var mapUid = SEntMan.System<SharedMapSystem>().GetMapOrInvalid(mapId);
+            Assert.That(SEntMan.System<KsZLevelSystem>().TryGetZLevelBelow(mapUid, out var caves), Is.True, "the caves should load under Turbine");
+            Assert.That(caves, Is.Not.Null);
             SEntMan.DeleteEntity(station.Value);
-            SEntMan.DeleteEntity(SEntMan.System<SharedMapSystem>().GetMapOrInvalid(mapId));
+            SEntMan.DeleteEntity(caves!.Value.Owner);
+            SEntMan.DeleteEntity(mapUid);
         });
     }
 }

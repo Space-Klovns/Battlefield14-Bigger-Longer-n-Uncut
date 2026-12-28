@@ -2596,6 +2596,8 @@ entities:
       seed: 1920940446
     - type: Parallax
       parallax: BF14Bedrock
+    - type: MapLight
+      ambientLightColor: "#adcfd8"
     - type: Roof
       data: {}
     - type: MapAtmosphere
@@ -2603,7 +2605,7 @@ entities:
       mixture:
         volume: 2500
         immutable: True
-        temperature: 293.15
+        temperature: 274.6
         moles:
           Oxygen: 21.82478
           Nitrogen: 82.10312
