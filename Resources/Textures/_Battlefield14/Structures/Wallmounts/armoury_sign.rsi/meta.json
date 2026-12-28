@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "size": { "x": 32, "y": 32 },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "armoury made by GhostPrinceLost, from Battlefield14 Resources/Textures/_NF/Structures/Wallmounts/signs.rsi",
+  "states": [ { "name": "armoury" } ]
+}

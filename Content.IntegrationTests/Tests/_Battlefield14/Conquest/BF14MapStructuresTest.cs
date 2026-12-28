@@ -67,6 +67,9 @@ public sealed class BF14MapStructuresTest : GameTest
                 var furniture = SEntMan.SpawnEntity(id, map.GridCoords);
                 Assert.That(SEntMan.HasComponent<FixturesComponent>(furniture), Is.True, id);
             }
+
+            foreach (var id in new[] { "SmallLightDim", "BlastDoorExteriorIndestructibleOpen", "SignNfsdArmoury" })
+                Assert.That(SEntMan.EntityExists(SEntMan.SpawnEntity(id, map.GridCoords)), Is.True, id);
         });
     }
 

@@ -1,0 +1,9 @@
+- type: entity
+  id: SignNfsdArmoury
+  parent: BaseSign
+  name: armory sign
+  description: A sign that marks the area beyond as a TSFMC armory.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Structures/Wallmounts/armoury_sign.rsi
+    state: armoury
