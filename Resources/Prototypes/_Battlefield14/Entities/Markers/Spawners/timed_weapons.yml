@@ -1,4 +1,27 @@
 - type: entity
+  name: TDM Timed spawner, DE SMG
+  id: BF14TimedSpawnerWeaponSubmachinegunDE
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: TimedSpawner
+    prototypes:
+    - BF14WeaponCaseLongDEMP5A5
+    - BF14WeaponCaseLongDEMP5SD6
+    - BF14WeaponCaseLongDEMP510
+    - BF14WeaponCaseLongDEMP7
+    - BF14WeaponCaseLongDEUMP45
+    chance: 1
+    intervalSeconds: 60
+    minimumEntitiesSpawned: 1
+    maximumEntitiesSpawned: 1
+
+- type: entity
   name: TDM Timed spawner, Pistol
   id: BF14TimedSpawnerWeaponPistol
   parent: MarkerBase

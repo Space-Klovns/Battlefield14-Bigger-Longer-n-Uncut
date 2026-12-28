@@ -2,7 +2,10 @@ using System;
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.Spawners.Components;
+using Content.Shared.Containers.ItemSlots;
+using Content.Shared.Light.EntitySystems;
 using Content.Shared.Storage;
+using Content.Shared.Weapons.Ranged.Components;
 using Robust.Shared.GameObjects;
 
 namespace Content.IntegrationTests.Tests._Battlefield14.Weapons;
@@ -36,6 +39,19 @@ public sealed class BF14TimedWeaponSpawnerTest : GameTest
                 SEntMan.DeleteEntity(weaponCase);
             }
 
+            var mp5Case = SEntMan.SpawnEntity("BF14WeaponCaseLongDEMP510", map.GridCoords);
+            var mp5Contents = SComp<StorageComponent>(mp5Case).Container.ContainedEntities;
+            Assert.That(mp5Contents, Has.Count.EqualTo(6));
+            var mp5 = mp5Contents.Single(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14WeaponSubmachinegunDEMP510");
+            Assert.That(SComp<ChamberMagazineAmmoProviderComponent>(mp5).AutoOpenBoltOnEmpty, Is.True);
+            var slots = SEntMan.System<ItemSlotsSystem>();
+            Assert.That(SEntMan.GetComponent<MetaDataComponent>(slots.GetItemOrNull(mp5, "gun_magazine")!.Value).EntityPrototype?.ID, Is.EqualTo("BF14MagazineSubmachinegunMP510"));
+            Assert.That(SEntMan.GetComponent<MetaDataComponent>(slots.GetItemOrNull(mp5, "gun_chamber")!.Value).EntityPrototype?.ID, Is.EqualTo("BF14CartridgePistol10x25"));
+            SEntMan.System<UnpoweredFlashlightSystem>().TryToggleLight(mp5);
+            Assert.That(SComp<Robust.Server.GameObjects.PointLightComponent>(mp5).Enabled, Is.True);
+
+            var germanMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponSubmachinegunDE", map.GridCoords);
+            Assert.That(SComp<TimedSpawnerComponent>(germanMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongDEMP510"), Is.True);
             var marker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponSubmachinegun", map.GridCoords);
             var timer = SComp<TimedSpawnerComponent>(marker);
             Assert.That(timer.IntervalSeconds, Is.EqualTo(TimeSpan.FromSeconds(60)));

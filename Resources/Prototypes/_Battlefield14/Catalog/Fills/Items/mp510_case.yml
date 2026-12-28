@@ -1,0 +1,10 @@
+- type: entity
+  id: BF14WeaponCaseLongDEMP510
+  parent: BF14WeaponCaseLong
+  suffix: MP5/10
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponSubmachinegunDEMP510
+    - id: BF14MagazineSubmachinegunMP510
+      amount: 5
