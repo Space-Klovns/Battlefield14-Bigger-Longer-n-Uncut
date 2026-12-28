@@ -7,5 +7,6 @@ ent-BF14TimedSpawnerWeaponRifleDE = спавнер немецких винтов
 ent-BF14TimedSpawnerWeaponRifleUS = спавнер американских винтовок TDM по времени
 ent-BF14TimedSpawnerWeaponRifleRU = спавнер российских винтовок TDM по времени
 ent-BF14TimedSpawnerWeaponMachinegunUS = спавнер американских пулемётов TDM по времени
+ent-BF14TimedSpawnerWeaponMachinegun = спавнер пулемётов TDM по времени
 ent-BF14TimedSpawnerWeaponMachinegunDE = спавнер немецких пулемётов TDM по времени
 ent-BF14TimedSpawnerWeaponMachinegunRU = спавнер российских пулемётов TDM по времени

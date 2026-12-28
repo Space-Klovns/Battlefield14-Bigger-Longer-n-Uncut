@@ -251,3 +251,28 @@
       intervalSeconds: 60
       minimumEntitiesSpawned: 1
       maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, Machinegun
+  id: BF14TimedSpawnerWeaponMachinegun
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _WorldAblaze1968/Objects/Weapons/Smallarms/Machineguns/mg3.rsi
+          state: icon
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongUSM249Para
+        - BF14WeaponCaseLongUSM240B
+        - BF14WeaponCaseLongUSM60
+        - BF14WeaponCaseLongDEMG3
+        - BF14WeaponCaseLongRUPKM
+        - BF14WeaponCaseLongRURP46
+        - BF14WeaponCaseLongBrigadorBonesaw
+        - BF14WeaponCaseLongCMBOSIPRLMG
+      chance: 1
+      intervalSeconds: 180 # 3 minutes
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1

@@ -2,6 +2,7 @@ using System;
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.Spawners.Components;
+using Content.Shared._KS14.Weapons.LaserPointer;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Light.EntitySystems;
 using Content.Shared.Storage;
@@ -73,6 +74,19 @@ public sealed class BF14TimedWeaponSpawnerTest : GameTest
             Assert.That(chambers.FillPrototype?.Id, Is.EqualTo("BF14CartridgeShotgun12GaugeBuckshot"));
             var shotgunMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponShotgun", map.GridCoords);
             Assert.That(SComp<TimedSpawnerComponent>(shotgunMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongRUMP43C1"), Is.True);
+
+            var bonesawCase = SEntMan.SpawnEntity("BF14WeaponCaseLongBrigadorBonesaw", map.GridCoords);
+            var bonesawContents = SComp<StorageComponent>(bonesawCase).Container.ContainedEntities;
+            Assert.That(bonesawContents, Has.Count.EqualTo(3));
+            Assert.That(bonesawContents.Count(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14MagazineBeltBoxBonesaw"), Is.EqualTo(2));
+            var bonesaw = bonesawContents.Single(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14WeaponMachineGunBrigadorBonesaw");
+            Assert.That(SEntMan.HasComponent<LaserPointerComponent>(bonesaw), Is.True);
+            Assert.That(SComp<GunComponent>(bonesaw).ShotsPerBurst, Is.EqualTo(3));
+            Assert.That(SEntMan.GetComponent<MetaDataComponent>(slots.GetItemOrNull(bonesaw, "gun_magazine")!.Value).EntityPrototype?.ID, Is.EqualTo("BF14MagazineBeltBoxBonesaw"));
+            Assert.That(SEntMan.GetComponent<MetaDataComponent>(slots.GetItemOrNull(bonesaw, "gun_chamber")!.Value).EntityPrototype?.ID, Is.EqualTo("BF14CartridgeRifle792x57TracerRed"));
+            var machinegunMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponMachinegun", map.GridCoords);
+            Assert.That(SComp<TimedSpawnerComponent>(machinegunMarker).IntervalSeconds, Is.EqualTo(TimeSpan.FromMinutes(3)));
+            Assert.That(SComp<TimedSpawnerComponent>(machinegunMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongBrigadorBonesaw"), Is.True);
 
             var marker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponSubmachinegun", map.GridCoords);
             var timer = SComp<TimedSpawnerComponent>(marker);

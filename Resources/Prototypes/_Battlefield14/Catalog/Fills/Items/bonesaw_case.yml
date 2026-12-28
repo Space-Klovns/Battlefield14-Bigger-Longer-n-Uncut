@@ -1,0 +1,14 @@
+- type: entity
+  id: BF14WeaponCaseLongBrigadorBonesaw
+  parent: BF14WeaponCaseLong
+  suffix: Bonesaw
+  components:
+  - type: Storage
+    # The local MG3 and drum shapes need a wider grid for the source loadout.
+    grid:
+    - 0,0,9,3
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponMachineGunBrigadorBonesaw
+    - id: BF14MagazineBeltBoxBonesaw
+      amount: 2
