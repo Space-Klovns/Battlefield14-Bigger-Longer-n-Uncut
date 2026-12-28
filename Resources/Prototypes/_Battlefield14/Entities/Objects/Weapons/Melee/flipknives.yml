@@ -1,0 +1,99 @@
+- type: entity
+  id: BF14KnifeSwitchblade
+  parent: BaseItem
+  name: switchblade
+  description: An automatic folding knife known for use amongst mobsters.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Melee/Knives/flip.rsi
+    layers:
+    - state: switchblade_off
+      map: ["enum.ToggleVisuals.Layer"]
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Melee/Knives/flip.rsi
+    heldPrefix: off
+    size: Small
+  - type: ItemToggle
+    soundActivate:
+      path: /Audio/Weapons/telescopicon.ogg
+      params:
+        variation: 0.25
+    soundDeactivate:
+      path: /Audio/Weapons/telescopicoff.ogg
+      params:
+        variation: 0.25
+    soundFailToActivate:
+      path: /Audio/Machines/button.ogg
+      params:
+        variation: 0.25
+  - type: ItemTogglePrefix
+    prefixOff: off
+  - type: ItemToggleMeleeWeapon
+    activatedDamage:
+      types:
+        Slash: 28
+    activatedSoundOnHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: MeleeWeapon
+    wideAnimationRotation: 135
+    damage:
+      types:
+        Blunt: 2
+    animation: WeaponArcThrust
+  - type: ComponentToggler
+    components:
+    - type: DisarmMalus
+      malus: 0.6
+    - type: Sharp
+    - type: Execution
+  - type: ItemToggleSize
+    activatedSize: Normal
+  - type: LandAtCursor
+  - type: UseDelay
+  - type: DisarmMalus
+    malus: 0.225
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.ToggleVisuals.Toggled:
+        enum.ToggleVisuals.Layer:
+          True: {state: switchblade_on}
+          False: {state: switchblade_off}
+  - type: StaticPrice
+    price: 100
+  - type: Tool
+    qualities:
+    - Slicing
+    useSound:
+      path: /Audio/Items/Culinary/chop.ogg
+  - type: Tag
+    tags:
+    - Knife
+
+- type: entity
+  id: BF14KnifeFlipTacticool
+  parent: BF14KnifeSwitchblade
+  name: tactical folding knife
+  description: A manual folding knife for enthusiasts and practical application.
+  components:
+  - type: Sprite
+    layers:
+    - state: tacticool-hardware-closed
+      map: ["enum.ToggleVisuals.Layer"]
+    - state: tacticool-handle
+      map: ["overlay"]
+  - type: MeleeWeapon
+    wideAnimationRotation: 180
+    damage:
+      types:
+        Blunt: 2
+  - type: GenericVisualizer
+    visuals:
+      enum.ToggleVisuals.Toggled:
+        enum.ToggleVisuals.Layer:
+          True: {state: tacticool-hardware}
+          False: {state: tacticool-hardware-closed}
+  - type: RandomSprite
+    available:
+    - overlay:
+        tacticool-handle: Sixteen

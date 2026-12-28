@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from bay12; taken from Battlefield14 (https://github.com/PunishedJoe/Battlefield14) at 12cc6629d25b9a067df2d8b5bdc45aa08f1819dc; closed in-hand sprites from utility_knife.rsi by TiniestShark",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "switchblade_on"
+    },
+    {
+      "name": "switchblade_off"
+    },
+    {
+      "name": "tacticool-hardware"
+    },
+    {
+      "name": "tacticool-hardware-closed"
+    },
+    {
+      "name": "tacticool-handle"
+    },
+    {
+      "name": "on-inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "on-inhand-right",
+      "directions": 4
+    },
+    {
+      "name": "off-inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "off-inhand-right",
+      "directions": 4
+    }
+  ]
+}
