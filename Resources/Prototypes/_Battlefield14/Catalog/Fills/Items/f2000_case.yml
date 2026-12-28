@@ -1,0 +1,10 @@
+- type: entity
+  id: BF14WeaponCaseLongBEF2000
+  parent: BF14WeaponCaseLong
+  suffix: F2000
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleBEF2000
+    - id: BF14MagazineRifleSTANAG
+      amount: 5

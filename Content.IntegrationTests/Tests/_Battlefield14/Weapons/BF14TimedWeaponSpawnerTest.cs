@@ -63,6 +63,15 @@ public sealed class BF14TimedWeaponSpawnerTest : GameTest
             var usMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponRifleUS", map.GridCoords);
             Assert.That(SComp<TimedSpawnerComponent>(usMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongUSM27RWK"), Is.True);
 
+            var f2000Case = SEntMan.SpawnEntity("BF14WeaponCaseLongBEF2000", map.GridCoords);
+            var f2000Contents = SComp<StorageComponent>(f2000Case).Container.ContainedEntities;
+            Assert.That(f2000Contents, Has.Count.EqualTo(6));
+            Assert.That(f2000Contents.Count(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14MagazineRifleSTANAG"), Is.EqualTo(5));
+            var f2000 = f2000Contents.Single(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14WeaponRifleBEF2000");
+            Assert.That(SEntMan.HasComponent<LaserPointerComponent>(f2000), Is.True);
+            Assert.That(SComp<ChamberMagazineAmmoProviderComponent>(f2000).AutoOpenBoltOnEmpty, Is.False);
+            Assert.That(SEntMan.GetComponent<MetaDataComponent>(slots.GetItemOrNull(f2000, "gun_magazine")!.Value).EntityPrototype?.ID, Is.EqualTo("BF14MagazineRifleSTANAG"));
+
             var vzCase = SEntMan.SpawnEntity("BF14WeaponCaseLongCZVZ58", map.GridCoords);
             var vzContents = SComp<StorageComponent>(vzCase).Container.ContainedEntities;
             Assert.That(vzContents, Has.Count.EqualTo(6));
