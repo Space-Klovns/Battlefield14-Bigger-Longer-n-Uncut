@@ -26,6 +26,32 @@ public sealed class BF14MapStructuresTest : GameTest
     public override PoolSettings PoolSettings => PsDisconnected;
 
     [Test]
+    public async Task GracePeriodSpawnerAdvancesAndCleansUp()
+    {
+        var map = await Pair.CreateTestMap();
+        EntityUid initial = default;
+        await Server.WaitPost(() => initial = SEntMan.SpawnEntity("GracePeriodAnnouncerSpawnerTDM30Sec", map.GridCoords));
+
+        await Pair.RunTicksSync((int) (2 * Server.Timing.TickRate));
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(SEntMan.EntityExists(initial), Is.False);
+            Assert.That(SEntMan.EntityQuery<MetaDataComponent>().Any(meta => meta.EntityPrototype?.ID == "GracePeriodAnnouncerSpawnerTDMActive"), Is.True);
+        });
+
+        await Pair.RunTicksSync((int) (29 * Server.Timing.TickRate));
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(SEntMan.EntityQuery<MetaDataComponent>().Any(meta => meta.EntityPrototype?.ID == "GracePeriodAnnouncerSpawnerTDMActive"), Is.False);
+            Assert.That(SEntMan.EntityQuery<MetaDataComponent>().Any(meta => meta.EntityPrototype?.ID == "BaseGracePeriodAnnouncerTDM"), Is.True);
+        });
+
+        await Pair.RunTicksSync((int) (7 * Server.Timing.TickRate));
+        await Server.WaitAssertion(() =>
+            Assert.That(SEntMan.EntityQuery<MetaDataComponent>().Any(meta => meta.EntityPrototype?.ID == "BaseGracePeriodAnnouncerTDM"), Is.False));
+    }
+
+    [Test]
     public async Task MapStructuresSpawnWithSourceSettings()
     {
         var map = await Pair.CreateTestMap();

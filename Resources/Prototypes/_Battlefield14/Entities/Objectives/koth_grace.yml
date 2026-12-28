@@ -1,0 +1,69 @@
+- type: entity
+  id: BF14GracePeriodAnnouncerBase
+  abstract: true
+  name: grace period announcer
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Sprite
+    sprite: Structures/Machines/computers.rsi
+    layers:
+    - state: computer
+    - state: generic_keyboard
+    - state: generic
+    - state: generic_keys
+  - type: Transform
+    anchored: true
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        density: 190
+        mask: [ MachineMask ]
+        layer: [ TableLayer ]
+  - type: TriggerOnSpawn
+    keyOut: spawn
+  - type: TimerTrigger
+    keysIn: [ spawn ]
+    keyOut: null
+  - type: DeleteOnTrigger
+
+- type: entity
+  id: GracePeriodAnnouncerSpawnerTDM30Sec
+  parent: BF14GracePeriodAnnouncerBase
+  name: grace period announcer spawner
+  suffix: TDM, 30 seconds
+  components:
+  - type: TimerTrigger
+    delay: 1
+  - type: SpawnOnTrigger
+    proto: GracePeriodAnnouncerSpawnerTDMActive
+
+- type: entity
+  id: GracePeriodAnnouncerSpawnerTDMActive
+  parent: BF14GracePeriodAnnouncerBase
+  name: TDM announcer spawner
+  suffix: DO NOT MAP
+  components:
+  - type: TimerTrigger
+    delay: 29
+  - type: SpawnOnTrigger
+    proto: BaseGracePeriodAnnouncerTDM
+  - type: BF14GraceAnnouncement
+    message: bf14-grace-announcement-start
+
+- type: entity
+  id: BaseGracePeriodAnnouncerTDM
+  parent: BF14GracePeriodAnnouncerBase
+  name: TDM grace period announcer
+  suffix: DO NOT MAP
+  components:
+  - type: TimerTrigger
+    delay: 6
+  - type: BF14GraceAnnouncement
+    message: bf14-grace-announcement-end
