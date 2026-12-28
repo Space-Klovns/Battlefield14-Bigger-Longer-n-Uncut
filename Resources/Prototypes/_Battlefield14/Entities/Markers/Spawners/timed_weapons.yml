@@ -225,3 +225,29 @@
       intervalSeconds: 60
       minimumEntitiesSpawned: 1
       maximumEntitiesSpawned: 1
+
+- type: entity
+  name: TDM Timed spawner, Shotgun
+  id: BF14TimedSpawnerWeaponShotgun
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _Battlefield14/Objects/Weapons/Guns/Shotguns/Benelli.rsi
+          state: icon
+    - type: TimedSpawner
+      prototypes:
+        - BF14WeaponCaseLongUSM870
+        - BF14WeaponCaseLongUSSPAS12
+        - BF14WeaponCaseLongUSUSAS12
+        - BF14WeaponCaseLongUS1887Short
+        - BF14WeaponCaseLongRUKSK
+        - BF14WeaponCaseLongRUKS23M
+        - BF14WeaponCaseLongRURMB93
+        - BF14WeaponCaseLongRUMP133
+        - BF14WeaponCaseLongRUMP43C1
+      chance: 1
+      intervalSeconds: 60
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 1

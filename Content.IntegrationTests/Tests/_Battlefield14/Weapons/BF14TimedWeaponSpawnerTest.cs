@@ -62,6 +62,18 @@ public sealed class BF14TimedWeaponSpawnerTest : GameTest
             var usMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponRifleUS", map.GridCoords);
             Assert.That(SComp<TimedSpawnerComponent>(usMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongUSM27RWK"), Is.True);
 
+            var shotgunCase = SEntMan.SpawnEntity("BF14WeaponCaseLongRUMP43C1", map.GridCoords);
+            var shotgunContents = SComp<StorageComponent>(shotgunCase).Container.ContainedEntities;
+            Assert.That(shotgunContents, Has.Count.EqualTo(3));
+            Assert.That(shotgunContents.Count(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14ShellBox12GaugeBuckshot"), Is.EqualTo(2));
+            var shotgun = shotgunContents.Single(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14WeaponShotgunRUMP43C1");
+            var chambers = SComp<RevolverAmmoProviderComponent>(shotgun);
+            Assert.That(chambers.Capacity, Is.EqualTo(2));
+            Assert.That(chambers.Chambers.Count(loaded => loaded == true), Is.EqualTo(2));
+            Assert.That(chambers.FillPrototype?.Id, Is.EqualTo("BF14CartridgeShotgun12GaugeBuckshot"));
+            var shotgunMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponShotgun", map.GridCoords);
+            Assert.That(SComp<TimedSpawnerComponent>(shotgunMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongRUMP43C1"), Is.True);
+
             var marker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponSubmachinegun", map.GridCoords);
             var timer = SComp<TimedSpawnerComponent>(marker);
             Assert.That(timer.IntervalSeconds, Is.EqualTo(TimeSpan.FromSeconds(60)));

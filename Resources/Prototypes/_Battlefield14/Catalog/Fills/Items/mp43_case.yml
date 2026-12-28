@@ -1,0 +1,10 @@
+- type: entity
+  id: BF14WeaponCaseLongRUMP43C1
+  parent: BF14WeaponCaseLong
+  suffix: MP-43-C1
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponShotgunRUMP43C1
+    - id: BF14ShellBox12GaugeBuckshot
+      amount: 2

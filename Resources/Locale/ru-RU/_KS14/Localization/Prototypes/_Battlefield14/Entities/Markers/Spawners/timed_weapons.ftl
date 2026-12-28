@@ -2,6 +2,7 @@ ent-BF14TimedSpawnerWeaponPistol = спавнер пистолетов TDM по 
 ent-BF14TimedSpawnerWeaponSubmachinegun = спавнер пистолетов-пулемётов TDM по времени
 ent-BF14TimedSpawnerWeaponSubmachinegunDE = спавнер немецких пистолетов-пулемётов TDM по времени
 ent-BF14TimedSpawnerWeaponSubmachinegunRU = спавнер российских пистолетов-пулемётов TDM по времени
+ent-BF14TimedSpawnerWeaponShotgun = спавнер дробовиков TDM по времени
 ent-BF14TimedSpawnerWeaponRifleDE = спавнер немецких винтовок TDM по времени
 ent-BF14TimedSpawnerWeaponRifleUS = спавнер американских винтовок TDM по времени
 ent-BF14TimedSpawnerWeaponRifleRU = спавнер российских винтовок TDM по времени
