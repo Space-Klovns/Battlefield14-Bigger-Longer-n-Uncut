@@ -1,0 +1,31 @@
+- type: entity
+  id: BF14WeaponMachineGunBrigadorBonesaw
+  parent: BF14WeaponMachineGunDEMG3
+  name: bonesaw
+  description: A burst-fire machine gun chambered in 7.92x57mm, fitted with a laser pointer.
+  components:
+  - type: Gun
+    availableModes: [ Burst ]
+    selectedMode: Burst
+    shotsPerBurst: 3
+    burstFireRate: 20
+    burstCooldown: 0
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineBeltBoxBonesaw
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/M249/uc_m249_boxinsert.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/M249/uc_m249_boxremove.ogg
+        swap: false
+        priority: 2
+        whitelist:
+          tags: [ BF14MagazineBeltBoxMG42 ]
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgeRifle792x57TracerRed
+        priority: 1
+        whitelist:
+          tags: [ BF14CartridgeRifle792x57 ]
+  - type: LaserPointer
