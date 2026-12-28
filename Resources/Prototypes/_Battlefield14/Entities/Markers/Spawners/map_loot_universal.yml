@@ -1,0 +1,59 @@
+# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+
+- type: entity
+  id: RandomGearMapMidTierUNI
+  parent: MarkerBase
+  name: mid tier universal gear
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - ArmorPlateLight
+    - BF14ClothingOuterArmorSurplusVestEmpty
+    - BF14ClothingOuterArmorBasicPlateCarrierEmpty
+    - BF14ClothingBeltMilitaryWebbingRU
+    - BF14ClothingBeltMilitaryWebbingSmallPouchesOlive
+    - BF14ClothingBeltMilitaryWebbingIkea
+    - BF14ClothingBeltMilitaryWebbingMP40
+    - BF14ClothingOuterArmorKevlarVest
+    - BF14ClothingOuterArmorSurplusVestUNEmpty
+    - BF14ClothingHeadHatHelmetUN
+    - BF14ClothingHeadHatHelmetSurplus
+    - BF14ClothingBackpackButtpack
+    - BF14ClothingBackpackButtpackSurplus
+    chance: 1
+
+- type: entity
+  id: RandomGearMapHighTierUNI
+  parent: MarkerBase
+  name: high tier universal gear
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ClothingOuterArmorSurplusVestUNKevlar
+    - ArmorPlateMedium
+    - ArmorPlateLight
+    - BF14ClothingOuterArmorPlateCarrierBlack
+    - BF14ClothingOuterArmorPlateCarrierTan
+    - BF14ClothingOuterArmorBasicPlateCarrierKevlar
+    - BF14ClothingOuterArmorSurplusVestEmpty
+    - BF14ClothingOuterArmorBasicPlateCarrierKevlar
+    - BF14ClothingBeltMilitaryWebbingRU
+    - BF14ClothingBackpackRucksackBlack
+    - BF14ClothingBackpackRucksackTan
+    - BF14ClothingHeadHatHelmetUN
+    - BF14ClothingHeadHatHelmetSurplus
+    chance: 1
