@@ -1,0 +1,30 @@
+- type: entity
+  id: BF14WeaponRifleUSM27RWK
+  parent: BF14WeaponRifleUSM16A3
+  name: M27 RWK
+  description: A shorter-barreled M27 for reconnaissance marines. Takes STANAG magazines.
+  components:
+  # The source in-hand artwork prohibits reuse; use the existing M4 artwork until permission is available.
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AR15/M4A1.rsi
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AR15/iconstates.rsi
+    state: icon-full-M27RWK
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AR15/iconstates.rsi
+    layers:
+    - state: base
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: grip-HK
+    - state: holosight
+    - state: stock-adjustable
+    - state: carbine-length-barrel-M27
+    - state: foregrip-short
+    - state: mag-30-0
+      map: [ "enum.GunVisualLayers.Mag" ]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AR15/M4A1.rsi
+  - type: KsWieldedCrosshair
+    crosshair:
+      sprite: _Battlefield14/Interface/MousePointer/optics.rsi
+      state: eotech
