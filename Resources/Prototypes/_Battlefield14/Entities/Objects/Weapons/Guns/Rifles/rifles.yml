@@ -133,6 +133,32 @@
       state: eotech
 
 - type: entity
+  name: F2000
+  parent: BF14WeaponRifleBESCARL
+  id: BF14WeaponRifleBEF2000
+  description: A bullpup rifle often compared to fish because of its strange shape. Takes STANAG magazines.
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: holosight
+    - state: mag-l-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: GunWieldBonus
+    minAngle: -48
+    maxAngle: -30
+  - type: Gun
+    minAngle: 50
+    maxAngle: 50
+    angleIncrease: 2
+    angleDecay: 110
+    projectileSpeed: 50
+  - type: ChamberMagazineAmmoProvider
+    autoOpenBoltOnEmpty: false
+  - type: LaserPointer
+
+- type: entity
   name: SCAR-H
   parent: BaseWeaponRifle
   id: BF14WeaponRifleBESCARH
