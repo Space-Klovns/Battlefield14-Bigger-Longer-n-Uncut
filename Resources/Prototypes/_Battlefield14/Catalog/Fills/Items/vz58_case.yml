@@ -1,0 +1,10 @@
+- type: entity
+  id: BF14WeaponCaseLongCZVZ58
+  parent: BF14WeaponCaseLong
+  suffix: vz. 58
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14WeaponRifleCZVZ58
+    - id: BF14MagazineRifleVZ58
+      amount: 5

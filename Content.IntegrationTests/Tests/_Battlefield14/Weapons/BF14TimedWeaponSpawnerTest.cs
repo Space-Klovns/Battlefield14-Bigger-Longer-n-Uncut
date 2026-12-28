@@ -63,6 +63,20 @@ public sealed class BF14TimedWeaponSpawnerTest : GameTest
             var usMarker = SEntMan.SpawnEntity("BF14TimedSpawnerWeaponRifleUS", map.GridCoords);
             Assert.That(SComp<TimedSpawnerComponent>(usMarker).Prototypes.Any(id => id.Id == "BF14WeaponCaseLongUSM27RWK"), Is.True);
 
+            var vzCase = SEntMan.SpawnEntity("BF14WeaponCaseLongCZVZ58", map.GridCoords);
+            var vzContents = SComp<StorageComponent>(vzCase).Container.ContainedEntities;
+            Assert.That(vzContents, Has.Count.EqualTo(6));
+            Assert.That(vzContents.Count(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14MagazineRifleVZ58"), Is.EqualTo(5));
+            var vz = vzContents.Single(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == "BF14WeaponRifleCZVZ58");
+            var loadedVzMagazine = slots.GetItemOrNull(vz, "gun_magazine");
+            Assert.That(loadedVzMagazine, Is.Not.Null);
+            Assert.That(SEntMan.GetComponent<MetaDataComponent>(loadedVzMagazine!.Value).EntityPrototype?.ID, Is.EqualTo("BF14MagazineRifleVZ58"));
+            SEntMan.DeleteEntity(loadedVzMagazine.Value);
+            var akMagazine = SEntMan.SpawnEntity("BF14MagazineRifleAKM", map.GridCoords);
+            Assert.That(slots.TryInsert(vz, "gun_magazine", akMagazine, user: null), Is.False, "vz. 58 should reject AKM magazines");
+            var vzMagazine = SEntMan.SpawnEntity("BF14MagazineRifleVZ58", map.GridCoords);
+            Assert.That(slots.TryInsert(vz, "gun_magazine", vzMagazine, user: null), Is.True, "vz. 58 should accept its own magazines");
+
             var shotgunCase = SEntMan.SpawnEntity("BF14WeaponCaseLongRUMP43C1", map.GridCoords);
             var shotgunContents = SComp<StorageComponent>(shotgunCase).Container.ContainedEntities;
             Assert.That(shotgunContents, Has.Count.EqualTo(3));
