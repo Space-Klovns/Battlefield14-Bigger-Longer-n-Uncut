@@ -1,13 +1,13 @@
 using Content.Shared._KS14.Weapons.Ranged;
+using Content.Shared._KS14.Weapons.ShotDamage;
 using Content.Shared.Examine;
-using Content.Shared.Projectiles;
 using Content.Shared.Weapons.Ranged.Components;
 
 namespace Content.Shared._KS14.GunDamageMultiplier;
 
 public sealed partial class KsGunDamageMultiplierSystem : EntitySystem
 {
-    [Dependency] private EntityQuery<ProjectileComponent> _projectileQuery = default!;
+    [Dependency] private KsShotDamageSystem _shotDamageSystem = default!;
     [Dependency] private EntityQuery<GunComponent> _gunQuery = default!;
 
     private const string ExamineColor = "yellow";
@@ -17,12 +17,7 @@ public sealed partial class KsGunDamageMultiplierSystem : EntitySystem
     private void OnFiredProjectiles(Entity<KsGunDamageMultiplierComponent> entity, ref KsGunFiredProjectilesEvent args)
     {
         foreach (var projectileUid in args.ProjectileUids)
-        {
-            if (!_projectileQuery.TryComp(projectileUid, out var projectileComponent))
-                continue;
-
-            projectileComponent.Damage *= entity.Comp.Multiplier;
-        }
+            _shotDamageSystem.Multiply(projectileUid, entity.Comp.Multiplier);
     }
 
     [SubscribeLocalEvent]

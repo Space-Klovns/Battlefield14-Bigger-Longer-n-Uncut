@@ -4140,3 +4140,141 @@ Entries:
         reach.
   id: 344
   time: '2026-12-27T12:52:52.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Operatives fight an enemy they can hit rather than stare at one behind
+        glass.
+    - type: Tweak
+      message: Operatives give up on cover that turns out to be a long way round.
+    - type: Fix
+      message: Operatives no longer walk to a melee weapon in a locker they can't open.
+  id: 345
+  time: '2026-12-27T20:35:32.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Tweak
+      message: >-
+        Programs on packet executors have limits on time, memory and size. The
+        guidebook lists them.
+    - type: Tweak
+      message: >-
+        Packet executors can no longer use BigInt numbers, Proxy or code made
+        from text, and data_send only sends plain data.
+    - type: Fix
+      message: >-
+        An error in one packet script no longer stops the others, and the log
+        says what went wrong.
+  id: 346
+  time: '2026-12-28T00:47:12.0000000+00:00'
+- author: TheRealSlimRedwoods
+  changes:
+    - type: Tweak
+      message: changed the medHUD icons.
+  id: 347
+  time: '2026-12-28T02:32:18.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        On weapons with several guns, clicks go to the gun you selected, and it
+        gets its accuracy bonus from being wielded.
+    - type: Fix
+      message: Doors that turn round halfway no longer play both animations at once.
+    - type: Fix
+      message: An open guidebook now follows a change of language.
+  id: 348
+  time: '2026-12-28T04:13:59.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        NPCs in a gunfight no longer back or sidestep off the edge of the
+        station into space.
+  id: 349
+  time: '2026-12-28T04:30:25.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Emoji no longer make chat messages, papers, faxes and labels vanish, and
+        relayed Discord messages with emoji show up again.
+    - type: Fix
+      message: >-
+        Characters with an emoji in their description no longer get their player
+        kicked while connecting.
+  id: 350
+  time: '2026-12-28T06:20:53.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Someone lifted in a fireman carry lets go of what they were pulling, and
+        an explosion knocks them off the carrier's back.
+    - type: Fix
+      message: Gun dodgers can no longer dodge shots fired by other gun dodgers.
+    - type: Fix
+      message: >-
+        The gorilla gauntlet only shoves anomalies into disposal units that are
+        anchored.
+    - type: Fix
+      message: >-
+        Firefighting foam no longer gets hotter than its boiling point, and
+        survives the ship it is on breaking apart.
+    - type: Fix
+      message: The field commander's strikes no longer land on other maps.
+    - type: Fix
+      message: >-
+        Admins ending the field commander rule after its uplink fell no longer
+        leaves the round unable to end.
+  id: 351
+  time: '2026-12-28T06:39:05.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Interrupting a later step of a construction no longer loses the
+        materials already put in.
+    - type: Fix
+      message: Laser and other beam guns can be used for executions.
+    - type: Fix
+      message: >-
+        Everyone nearby sees and hears shots being reflected, and reflected
+        beams are visible to whoever reflected them.
+    - type: Fix
+      message: >-
+        Reused arrows and syringes no longer keep the damage bonuses of earlier
+        shots.
+    - type: Fix
+      message: Dropping or putting away a gun ends the burst it was firing.
+    - type: Fix
+      message: >-
+        Bodies converted by the Flood drop what was inside them instead of
+        destroying it.
+    - type: Fix
+      message: Garbled radio messages can no longer break the chat window.
+    - type: Fix
+      message: The ChemMaster keeps the temperature of what it transfers.
+  id: 352
+  time: '2026-12-28T09:11:58.0000000+00:00'
+- author: LaCumbiaDelCoronavirus
+  changes:
+    - type: Fix
+      message: >-
+        Radio speakers near a garbling jammer no longer say the clear message,
+        or who sent it.
+    - type: Fix
+      message: Clones keep the languages the original had from traits.
+    - type: Fix
+      message: Chat lines with highlighted words are translated too.
+    - type: Fix
+      message: Emoji no longer break in rainbow popups.
+    - type: Fix
+      message: >-
+        NPCs stop looking for people they no longer have a reason to fight, and
+        fight properly across the edge of a planet that wraps around.
+    - type: Fix
+      message: The research console shows its points and tiers as soon as it opens.
+  id: 353
+  time: '2026-12-28T10:12:46.0000000+00:00'
