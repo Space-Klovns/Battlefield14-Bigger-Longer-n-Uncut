@@ -9,7 +9,9 @@ using Content.Server.Station.Systems;
 using Content.Shared.Maps;
 using Content.Shared.Station.Components;
 using Robust.Shared.EntitySerialization;
+using Robust.Shared.EntitySerialization.Systems;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Utility;
 
 namespace Content.IntegrationTests.Tests._Battlefield14.Conquest;
 
@@ -17,6 +19,19 @@ namespace Content.IntegrationTests.Tests._Battlefield14.Conquest;
 public sealed class BF14TurbineMapTest : GameTest
 {
     public override PoolSettings PoolSettings => PsDisconnected;
+
+    [Test]
+    public async Task TurbineCavesLoadWithRock()
+    {
+        await Server.WaitAssertion(() =>
+        {
+            var loader = SEntMan.System<MapLoaderSystem>();
+            var options = DeserializationOptions.Default with { InitializeMaps = true };
+            Assert.That(loader.TryLoadMap(new ResPath("/Maps/_Battlefield14/Planets/caves.yml"), out var map, out _, options), Is.True);
+            Assert.That(SEntMan.EntityQuery<MetaDataComponent>().Any(meta => meta.EntityPrototype?.ID.StartsWith("WallRock") == true), Is.True);
+            SEntMan.DeleteEntity(map!.Value.Owner);
+        });
+    }
 
     [Test]
     public async Task TurbineMapLoadsWithHillAndTeamSpawns()

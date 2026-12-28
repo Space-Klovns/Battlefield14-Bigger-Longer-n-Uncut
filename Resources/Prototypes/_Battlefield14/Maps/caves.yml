@@ -1,0 +1,47 @@
+- type: entityTable
+  id: BF14PlanetmapOreBase
+  table: !type:GroupSelector
+    children:
+    - id: WallRock
+      weight: 0.67
+    - id: WallRockCoal
+      weight: 0.0025
+    - id: WallRockTin
+      weight: 0.006
+    - id: WallRockQuartz
+      weight: 0.0042
+    - id: WallRockSilver
+      weight: 0.0025
+    - id: WallRockGold
+      weight: 0.0025
+    - id: WallRockPlasma
+      weight: 0.00075
+    - id: WallRockUranium
+      weight: 0.001
+
+- type: entity
+  id: BF14PlanetmapOreBase
+  parent: MarkerBase
+  name: planet mineral spawner
+  suffix: Soft
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: Objects/Weapons/Melee/pickaxe.rsi
+      state: pickaxe
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: BF14PlanetmapOreBase
+
+- type: parallax
+  id: BF14Bedrock
+  layers:
+  - texture: !type:ImageParallaxTextureSource
+      path: /Textures/Tiles/cave.png
+    slowness: 0
+    tiled: true
+    scale: 1, 1
+    shader: ""
