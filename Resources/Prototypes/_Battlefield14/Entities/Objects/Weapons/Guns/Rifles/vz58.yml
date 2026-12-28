@@ -1,0 +1,61 @@
+- type: Tag
+  id: BF14MagazineRifleVZ58
+
+- type: Tag
+  id: BF14Bayonetvz58
+
+- type: entity
+  id: BF14MagazineRifleVZ58
+  parent: BF14MagazineRifleAKM
+  name: vz. 58 magazine
+  description: A vz. 58 pattern magazine for 7.62x39mm ammunition.
+  components:
+  - type: Tag
+    tags: [ BF14MagazineRifleVZ58, BF14Magazine ]
+
+- type: entity
+  id: BF14WeaponRifleCZVZ58
+  parent: BF14WeaponRifleRUAKM
+  name: vz. 58
+  description: When you're told to make an AK but you don't want to make an AK. Takes vz. 58 magazines.
+  components:
+  # The source rifle art prohibits reuse; its magazine sprite is missing from the source snapshot.
+  - type: Gun
+    fireRate: 13.3
+    projectileSpeed: 45
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineRifleVZ58
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags: [ BF14MagazineRifleVZ58 ]
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgeRifle762x39
+        priority: 1
+        whitelist:
+          tags: [ BF14CartridgeRifle762x39 ]
+      attachment_barrel:
+        insertSound: /Audio/Items/screwdriver.ogg
+        ejectSound: /Audio/Items/screwdriver.ogg
+        priority: 0
+        whitelist:
+          tags: [ BF14Bayonetvz58 ]
+  - type: ESAttachableGun
+    slots:
+    - name: es-gun-attachments-slot-name-barrel
+      containerId: attachment_barrel
+      whitelist:
+        tags: [ BF14Bayonetvz58 ]
+  - type: ESItemMapper
+    mappings:
+      barrelAttachment:
+      - containerId: attachment_barrel
+        state: bayonet-6h3
+        whitelist:
+          tags: [ BF14Bayonetvz58 ]
