@@ -1,0 +1,336 @@
+# Tabletop variants from the BF14 source circuit boards.
+- type: !PartialOnly entity
+  id: AlertsComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopAlert
+
+- type: !PartialOnly entity
+  id: PowerComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopPowerMonitoring
+
+- type: !PartialOnly entity
+  id: MedicalRecordsComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopMedicalRecords
+
+- type: !PartialOnly entity
+  id: CriminalRecordsComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopCriminalRecords
+
+- type: !PartialOnly entity
+  id: StationRecordsComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopStationRecords
+
+- type: !PartialOnly entity
+  id: CargoRequestComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopCargoOrders
+
+- type: !PartialOnly entity
+  id: CargoBountyComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopCargoBounty
+
+- type: !PartialOnly entity
+  id: SalvageExpeditionsComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopSalvageExpedition
+
+- type: !PartialOnly entity
+  id: SurveillanceCameraMonitorCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopSurveillanceCameraMonitor
+
+- type: !PartialOnly entity
+  id: SurveillanceWirelessCameraMonitorCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopSurveillanceWirelessCameraMonitor
+
+- type: !PartialOnly entity
+  id: ResearchComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopResearchAndDevelopment
+
+- type: !PartialOnly entity
+  id: AnalysisComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopAnalysisConsole
+
+- type: !PartialOnly entity
+  id: CrewMonitoringComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopCrewMonitoring
+
+- type: !PartialOnly entity
+  id: IDComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopId
+
+- type: !PartialOnly entity
+  id: BodyScannerComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopBodyScanner
+
+- type: !PartialOnly entity
+  id: CommsComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopComms
+
+- type: !PartialOnly entity
+  id: SyndicateCommsComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: SyndicateComputerTabletopComms
+
+- type: !PartialOnly entity
+  id: RadarConsoleCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopRadar
+
+- type: !PartialOnly entity
+  id: SolarControlComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopSolarControl
+
+- type: !PartialOnly entity
+  id: ShuttleConsoleCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopShuttle
+
+- type: !PartialOnly entity
+  id: CloningConsoleComputerCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopCloningConsole
+
+- type: !PartialOnly entity
+  id: ComputerIFFCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopIFF
+
+- type: !PartialOnly entity
+  id: ComputerIFFSyndicateCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopIFFSyndicate
+
+- type: !PartialOnly entity
+  id: ComputerMassMediaCircuitboard
+  components:
+  - type: BF14TabletopBoard
+    prototype: ComputerTabletopMassMedia
+
+- type: !PartialOnly entity
+  id: ComputerTabletopAlert
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopPowerMonitoring
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopMedicalRecords
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopCriminalRecords
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopStationRecords
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopCargoOrders
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopCargoBounty
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopSalvageExpedition
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopSurveillanceCameraMonitor
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopSurveillanceWirelessCameraMonitor
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopResearchAndDevelopment
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopAnalysisConsole
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopCrewMonitoring
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopId
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopBodyScanner
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopComms
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: SyndicateComputerTabletopComms
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopRadar
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopSolarControl
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopShuttle
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopCloningConsole
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopIFF
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopIFFSyndicate
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
+
+- type: !PartialOnly entity
+  id: ComputerTabletopMassMedia
+  components:
+  - type: Construction
+    graph: ComputerTabletop
+    node: tabletop computer
+    containers: [ board ]
