@@ -1,4 +1,4 @@
-# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+# BF14 map loot. Source marker art requires permission; use the existing generic marker.
 
 - type: entity
   id: RandomWeaponMapMidTierRU
@@ -135,4 +135,29 @@
     - BF14SmokeGrenadeRURDG
     - BF14OffensiveGrenadeRURGD5
     - BF14DefensiveGrenadeRUF1
+    chance: 1
+
+- type: entity
+  id: RandomWeaponMapLowTierRU
+  parent: MarkerBase
+  name: low tier russian weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponPistolRUTT33
+    - BF14WeaponPistolRUPM
+    - BF14WeaponPistolRUAPS
+    - BF14WeaponRifleRUMP18
+    - BF14WeaponSubmachinegunRUSaiga9
+    - BF14WeaponShotgunRUMP133
+    - BF14WeaponShotgunRUMP43C1
+    - BF14KnifeSwitchblade
+    - BF14KnifeFlipTacticool
     chance: 1

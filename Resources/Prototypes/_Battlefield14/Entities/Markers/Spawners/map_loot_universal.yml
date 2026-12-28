@@ -1,4 +1,4 @@
-# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+# BF14 map loot. Source marker art requires permission; use the existing generic marker.
 
 - type: entity
   id: RandomGearMapMidTierUNI

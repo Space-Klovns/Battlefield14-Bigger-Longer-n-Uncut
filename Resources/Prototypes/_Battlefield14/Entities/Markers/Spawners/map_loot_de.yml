@@ -1,4 +1,4 @@
-# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+# BF14 map loot. Source marker art requires permission; use the existing generic marker.
 
 - type: entity
   id: RandomWeaponMapMidTieDE
@@ -118,4 +118,24 @@
     - BF14SmokeGrenadeDEDM45
     - BF14FlashbangGrenadeUSM84
     - BF14DefensiveGrenadeDEDM51
+    chance: 1
+
+- type: entity
+  id: RandomWeaponMapLowTierDE
+  parent: MarkerBase
+  name: low tier german weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponPistolDEUSP45
+    - BF14WeaponPistolDEUSP9
+    - BF14KnifeSwitchblade
+    - BF14KnifeFlipTacticool
     chance: 1

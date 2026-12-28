@@ -1,4 +1,4 @@
-# BF14 map loot. Source marker art is unavailable; use the existing generic marker.
+# BF14 map loot. Source marker art requires permission; use the existing generic marker.
 
 - type: entity
   id: RandomWeaponMapMidTierUS
@@ -131,4 +131,29 @@
     - BF14FlashbangGrenadeUSM84
     - BF14OffensiveGrenadeUSMK3A2
     - BF14DefensiveGrenadeUSM67
+    chance: 1
+
+- type: entity
+  id: RandomWeaponMapLowTierUS
+  parent: MarkerBase
+  name: low tier american weapon
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14WeaponPistolUSM1911
+    - BF14WeaponPistolM9
+    - BF14WeaponPistolATGlock17
+    - BF14WeaponPistolATGlock19
+    - BF14WeaponSubmachinegunUSSP5
+    - BF14WeaponShotgunUSM590Buckshot
+    - BF14WeaponPistolRevolverBRJudge
+    - BF14KnifeSwitchblade
+    - BF14KnifeFlipTacticool
     chance: 1
