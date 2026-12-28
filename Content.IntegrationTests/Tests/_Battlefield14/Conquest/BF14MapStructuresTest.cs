@@ -6,12 +6,16 @@ using Content.Shared.Climbing.Components;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Prototypes;
 using Content.Shared.Damage.Systems;
+using Content.Shared.Doors.Components;
+using Content.Shared.Doors.Systems;
 using Content.Shared.FixedPoint;
 using Content.Shared.Movement.Components;
 using Content.Shared.Physics;
 using Content.Shared.Power.EntitySystems;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Map;
 using Robust.Shared.Physics;
+using Robust.Shared.Physics.Components;
 using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests.Tests._Battlefield14.Conquest;
@@ -62,6 +66,37 @@ public sealed class BF14MapStructuresTest : GameTest
             {
                 var furniture = SEntMan.SpawnEntity(id, map.GridCoords);
                 Assert.That(SEntMan.HasComponent<FixturesComponent>(furniture), Is.True, id);
+            }
+        });
+    }
+
+    [Test]
+    public async Task DoubleAirlocksOpenAcrossTheirTwoTileFixtures()
+    {
+        var map = await Pair.CreateTestMap();
+        EntityUid solid = default, glass = default;
+        await Server.WaitAssertion(() =>
+        {
+            solid = SEntMan.SpawnEntity("AirlockDouble", new EntityCoordinates(map.Grid, 0, 0));
+            glass = SEntMan.SpawnEntity("AirlockDoubleGlass", new EntityCoordinates(map.Grid, 4, 0));
+            foreach (var door in new[] { solid, glass })
+            {
+                var shape = SComp<FixturesComponent>(door).Fixtures["fix1"].Shape;
+                var bounds = shape.ComputeAABB(Robust.Shared.Physics.Transform.Empty, 0);
+                Assert.That(bounds.Width, Is.EqualTo(1.98f).Within(0.05f));
+                SEntMan.System<SharedDoorSystem>().StartOpening(door, playSounds: false);
+            }
+            Assert.That(SComp<OccluderComponent>(solid).LocalBounds.Width, Is.EqualTo(2f).Within(0.001f));
+            Assert.That(SComp<OccluderComponent>(glass).Enabled, Is.False);
+        });
+
+        await Pair.RunTicksSync(120);
+        await Server.WaitAssertion(() =>
+        {
+            foreach (var door in new[] { solid, glass })
+            {
+                Assert.That(SComp<DoorComponent>(door).State, Is.EqualTo(DoorState.Open));
+                Assert.That(SComp<PhysicsComponent>(door).CanCollide, Is.False);
             }
         });
     }
