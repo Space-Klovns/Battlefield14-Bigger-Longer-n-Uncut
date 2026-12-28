@@ -26,7 +26,7 @@ public enum SlotFlags
     LEGS = 1 << 13,
     FEET = 1 << 14,
     SUITSTORAGE = 1 << 15,
-    // BF14-BLU start: Mono and BF14 slots. BF14 had Frontier's WALLET at 1 << 16, which is not ported
+    // BF14-BLU start: Mono and BF14 slots. WALLET uses a different bit from Frontier because BALACLAVA occupies its original bit.
     BALACLAVA = 1 << 16,
     ARMBANDRIGHT = 1 << 17,
     ARMBANDLEFT = 1 << 18,
@@ -34,6 +34,7 @@ public enum SlotFlags
     HELMETATTACHMENT = 1 << 20,
     SUITSTORAGE2 = 1 << 21,
     WEBBING = 1 << 22,
+    WALLET = 1 << 23,
     // BF14-BLU end
     All = ~NONE,
 

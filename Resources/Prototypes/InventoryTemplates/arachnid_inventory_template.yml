@@ -197,4 +197,12 @@
       strippingWindowPos: 3,6
       dependsOn: jumpsuit # BF14-BLU: match Battlefield14 webbing dependency
       displayName: Webbing
+    - name: wallet # BF14-BLU: Frontier wallet slot
+      slotTexture: pocket
+      slotFlags: WALLET
+      stripTime: 6
+      uiWindowPos: 0,5
+      strippingWindowPos: 3,7
+      dependsOn: jumpsuit
+      displayName: Wallet
     # BF14-BLU end
