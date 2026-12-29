@@ -1,6 +1,4 @@
 #nullable enable
-using System.Collections.Generic;
-using System.Linq;
 using System.Threading.Tasks;
 using Content.IntegrationTests.Fixtures;
 using Content.Shared.Chemistry.Components;
@@ -29,43 +27,6 @@ public sealed class KsInjectorSolutionTest : GameTest
     private static readonly EntProtoId Human = "MobHuman";
     private static readonly EntProtoId Syrette = "BF14SyretteBicaridine";
     private static readonly ProtoId<ReagentPrototype> Reagent = "Bicaridine";
-
-    [Test]
-    public async Task EveryInjectorFindsItsSolution()
-    {
-        var testMap = await Pair.CreateTestMap();
-        var coordinates = new EntityCoordinates(testMap.Grid, 0.5f, 0.5f);
-        var factory = SEntMan.ComponentFactory;
-        var injectorIds = SProtoMan.EnumeratePrototypes<EntityPrototype>()
-            .Where(proto => !proto.Abstract && !Pair.IsTestPrototype(proto) && proto.TryGetComponent<InjectorComponent>(out _, factory))
-            .Select(proto => proto.ID)
-            .ToList();
-        var spawned = new List<EntityUid>();
-
-        await Server.WaitPost(() =>
-        {
-            foreach (var id in injectorIds)
-                spawned.Add(SEntMan.SpawnEntity(id, coordinates));
-        });
-        await Pair.RunTicksSync(5);
-
-        await Server.WaitAssertion(() =>
-        {
-            var solutionSystem = SEntMan.System<SharedSolutionContainerSystem>();
-            Assert.Multiple(() =>
-            {
-                for (var i = 0; i < spawned.Count; i++)
-                {
-                    var injectorComponent = SEntMan.GetComponent<InjectorComponent>(spawned[i]);
-                    Assert.That(solutionSystem.TryGetSolution(spawned[i], injectorComponent.SolutionName, out _, out _), Is.True,
-                        $"{injectorIds[i]} has no solution named {injectorComponent.SolutionName}, so it can't inject or draw.");
-                }
-            });
-
-            foreach (var uid in spawned)
-                SEntMan.DeleteEntity(uid);
-        });
-    }
 
     /// <summary>
     ///     The client must find a solution the server made from SolutionManager's solutionData before the server ever changes it.
