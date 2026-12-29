@@ -1,4 +1,4 @@
-# Source SWAT longarm choices. The SWAT jobs and their other loadout groups still need porting.
+# Source SWAT longarm choices. Additional source accessory groups still need porting.
 - type: loadout
   id: BF14SWATLongarmAR15Police
   dummyEntity: BF14WeaponRifleUSAR15Police
@@ -33,3 +33,49 @@
   - BF14SWATLongarmMP5
   - BF14SWATLongarmUMP45
   - BF14SWATLongarmM870
+
+- type: loadout
+  id: BF14SWATBackpackRucksack
+  equipment:
+    back: BF14ClothingBackpackRucksackBlack
+
+- type: loadout
+  id: BF14SWATBackpackSecurity
+  equipment:
+    back: ClothingBackpackSecurity
+
+- type: loadoutGroup
+  id: BF14SWATBackpacks
+  name: bf14-loadout-group-backpack
+  minLimit: 1
+  maxLimit: 1
+  loadouts: [ BF14SWATBackpackRucksack, BF14SWATBackpackSecurity ]
+
+- type: loadout
+  id: BF14SWATGlovesBlack
+  equipment:
+    gloves: ClothingHandsGlovesColorBlack
+
+- type: loadout
+  id: BF14SWATGlovesFingerless
+  equipment:
+    gloves: ClothingHandsGlovesFingerless
+
+- type: loadoutGroup
+  id: BF14SWATGloves
+  name: bf14-loadout-group-gloves
+  minLimit: 0
+  maxLimit: 1
+  loadouts: [ BF14SWATGlovesBlack, BF14SWATGlovesFingerless ]
+
+- type: roleLoadout
+  id: JobUSPDSWATOfficer
+  groups: [ BF14SWATLongarms, BF14SWATGloves, BF14TDMWebbingBlue, BF14SWATBackpacks, BF14TDMWallet ]
+
+- type: roleLoadout
+  id: JobUSPDSWATSquadLeader
+  groups: [ BF14SWATLongarms, BF14SWATGloves, BF14TDMWebbingBlue, BF14SWATBackpacks, BF14TDMWallet ]
+
+- type: roleLoadout
+  id: JobUSPDSWATLieutenant
+  groups: [ BF14SWATLongarms, BF14SWATGloves, BF14TDMWebbingBlue, BF14SWATBackpacks, BF14TDMWallet ]

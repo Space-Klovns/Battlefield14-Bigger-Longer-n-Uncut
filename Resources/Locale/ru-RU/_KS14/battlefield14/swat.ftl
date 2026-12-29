@@ -1,0 +1,11 @@
+bf14-department-uspd = Департамент полиции США
+bf14-department-uspd-description = Сотрудники полиции и подразделений тактического реагирования.
+bf14-job-swat-officer = Офицер SWAT
+bf14-job-swat-officer-description = Служите в полицейском подразделении тактического реагирования.
+bf14-job-swat-squad-leader = Командир отделения SWAT
+bf14-job-swat-squad-leader-description = Руководите отделением тактического реагирования.
+bf14-job-swat-lieutenant = Лейтенант SWAT
+bf14-job-swat-lieutenant-description = Координируйте операции тактического реагирования.
+bf14-job-supervisors-usgov = правительству США
+bf14-access-nato-common = Общий доступ НАТО
+bf14-access-mercenary = Наёмники

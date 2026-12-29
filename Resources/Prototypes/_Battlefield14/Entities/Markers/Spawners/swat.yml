@@ -1,0 +1,38 @@
+- type: entity
+  id: SpawnPointUSPDSWATOfficer
+  parent: SpawnPointJobBase
+  name: USPD SWAT officer spawn
+  components:
+  - type: SpawnPoint
+    job_id: USPDSWATOfficer
+  - type: Sprite
+    sprite: _Battlefield14/Interface/Misc/class_icons.rsi
+    layers:
+    - state: indinfantry
+    scale: 1.5, 1.5
+
+- type: entity
+  id: SpawnPointUSPDSWATSquadLeader
+  parent: SpawnPointJobBase
+  name: USPD SWAT squad leader spawn
+  components:
+  - type: SpawnPoint
+    job_id: USPDSWATSquadLeader
+  - type: Sprite
+    sprite: _Battlefield14/Interface/Misc/class_icons.rsi
+    layers:
+    - state: indsquadleader
+    scale: 1.5, 1.5
+
+- type: entity
+  id: SpawnPointUSPDSWATLieutenant
+  parent: SpawnPointJobBase
+  name: USPD SWAT lieutenant spawn
+  components:
+  - type: SpawnPoint
+    job_id: USPDSWATLieutenant
+  - type: Sprite
+    sprite: _Battlefield14/Interface/Misc/class_icons.rsi
+    layers:
+    - state: indcaptain
+    scale: 1.5, 1.5

@@ -1,0 +1,11 @@
+bf14-department-uspd = US Police Department
+bf14-department-uspd-description = Police and tactical response personnel.
+bf14-job-swat-officer = SWAT Officer
+bf14-job-swat-officer-description = Serve on the police tactical response team.
+bf14-job-swat-squad-leader = SWAT Squad Leader
+bf14-job-swat-squad-leader-description = Lead a police tactical response squad.
+bf14-job-swat-lieutenant = SWAT Lieutenant
+bf14-job-swat-lieutenant-description = Coordinate police tactical response operations.
+bf14-job-supervisors-usgov = the US government
+bf14-access-nato-common = NATO common
+bf14-access-mercenary = Mercenary

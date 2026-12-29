@@ -1,0 +1,12 @@
+ent-BF14USPDSWATOfficerIDCard = ID-карта SWAT
+    .desc = { ent-IDCardStandard.desc }
+ent-BF14USPDSWATSquadLeaderIDCard = { ent-BF14USPDSWATOfficerIDCard }
+    .desc = { ent-BF14USPDSWATOfficerIDCard.desc }
+ent-BF14USPDSWATLieutenantIDCard = { ent-BF14USPDSWATOfficerIDCard }
+    .desc = { ent-BF14USPDSWATOfficerIDCard.desc }
+ent-BF14USPDSWATOfficerPDA = КПК SWAT
+    .desc = Заполнен записями с нагрудных камер.
+ent-BF14USPDSWATSquadLeaderPDA = { ent-BF14USPDSWATOfficerPDA }
+    .desc = { ent-BF14USPDSWATOfficerPDA.desc }
+ent-BF14USPDSWATLieutenantPDA = { ent-BF14USPDSWATOfficerPDA }
+    .desc = { ent-BF14USPDSWATOfficerPDA.desc }

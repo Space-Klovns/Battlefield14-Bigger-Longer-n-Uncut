@@ -1,0 +1,12 @@
+ent-BF14USPDSWATOfficerIDCard = SWAT ID card
+    .desc = { ent-IDCardStandard.desc }
+ent-BF14USPDSWATSquadLeaderIDCard = { ent-BF14USPDSWATOfficerIDCard }
+    .desc = { ent-BF14USPDSWATOfficerIDCard.desc }
+ent-BF14USPDSWATLieutenantIDCard = { ent-BF14USPDSWATOfficerIDCard }
+    .desc = { ent-BF14USPDSWATOfficerIDCard.desc }
+ent-BF14USPDSWATOfficerPDA = SWAT PDA
+    .desc = Filled with bodycam footage.
+ent-BF14USPDSWATSquadLeaderPDA = { ent-BF14USPDSWATOfficerPDA }
+    .desc = { ent-BF14USPDSWATOfficerPDA.desc }
+ent-BF14USPDSWATLieutenantPDA = { ent-BF14USPDSWATOfficerPDA }
+    .desc = { ent-BF14USPDSWATOfficerPDA.desc }

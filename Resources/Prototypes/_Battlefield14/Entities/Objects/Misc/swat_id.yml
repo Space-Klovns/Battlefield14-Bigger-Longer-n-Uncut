@@ -1,0 +1,55 @@
+- type: entity
+  id: BF14USPDSWATOfficerIDCard
+  parent: IDCardStandard
+  name: SWAT ID card
+  suffix: SWAT officer
+  components:
+  - type: Sprite
+    layers:
+    - state: silver
+  - type: Item
+    heldPrefix: silver
+  - type: PresetIdCard
+    job: USPDSWATOfficer
+
+- type: entity
+  id: BF14USPDSWATSquadLeaderIDCard
+  parent: BF14USPDSWATOfficerIDCard
+  suffix: SWAT squad leader
+  components:
+  - type: PresetIdCard
+    job: USPDSWATSquadLeader
+
+- type: entity
+  id: BF14USPDSWATLieutenantIDCard
+  parent: BF14USPDSWATOfficerIDCard
+  suffix: SWAT lieutenant
+  components:
+  - type: PresetIdCard
+    job: USPDSWATLieutenant
+
+- type: entity
+  id: BF14USPDSWATOfficerPDA
+  parent: BasePDA
+  name: SWAT PDA
+  description: Filled with bodycam footage.
+  suffix: SWAT officer
+  components:
+  - type: Pda
+    id: BF14USPDSWATOfficerIDCard
+
+- type: entity
+  id: BF14USPDSWATSquadLeaderPDA
+  parent: BF14USPDSWATOfficerPDA
+  suffix: SWAT squad leader
+  components:
+  - type: Pda
+    id: BF14USPDSWATSquadLeaderIDCard
+
+- type: entity
+  id: BF14USPDSWATLieutenantPDA
+  parent: BF14USPDSWATOfficerPDA
+  suffix: SWAT lieutenant
+  components:
+  - type: Pda
+    id: BF14USPDSWATLieutenantIDCard

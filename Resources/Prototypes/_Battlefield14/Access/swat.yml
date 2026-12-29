@@ -1,0 +1,7 @@
+- type: accessLevel
+  id: BF14NATOCommon
+  name: bf14-access-nato-common
+
+- type: accessLevel
+  id: BF14Mercenary
+  name: bf14-access-mercenary

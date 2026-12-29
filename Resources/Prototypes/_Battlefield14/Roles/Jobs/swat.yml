@@ -1,0 +1,126 @@
+- type: department
+  id: BF14USPD
+  name: bf14-department-uspd
+  description: bf14-department-uspd-description
+  color: "#203564"
+  roles: [ USPDSWATOfficer, USPDSWATSquadLeader, USPDSWATLieutenant ]
+
+- type: playTimeTracker
+  id: JobUSPDSWATOfficer
+- type: playTimeTracker
+  id: JobUSPDSWATSquadLeader
+- type: playTimeTracker
+  id: JobUSPDSWATLieutenant
+
+- type: job
+  id: USPDSWATOfficer
+  name: bf14-job-swat-officer
+  description: bf14-job-swat-officer-description
+  supervisors: bf14-job-supervisors-usgov
+  playTimeTracker: JobUSPDSWATOfficer
+  displayWeight: 68
+  startingGear: BF14USPDSWATOfficerGear
+  alwaysUseSpawner: true
+  icon: JobIconSecurityOfficer
+  access: [ Maintenance, Service, External, BF14Mercenary, BF14NATOCommon, Security, Brig, Command, Medical, Cargo, Engineering, Research ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangBlue ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14USPD ]
+
+- type: job
+  id: USPDSWATSquadLeader
+  name: bf14-job-swat-squad-leader
+  description: bf14-job-swat-squad-leader-description
+  supervisors: bf14-job-supervisors-usgov
+  playTimeTracker: JobUSPDSWATSquadLeader
+  displayWeight: 69
+  startingGear: BF14USPDSWATSquadLeaderGear
+  alwaysUseSpawner: true
+  icon: JobIconWarden
+  access: [ Maintenance, Service, External, BF14Mercenary, BF14NATOCommon, Security, Brig, Armory, Command, Medical, Cargo, Engineering, Research ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangBlue ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14USPD ]
+
+- type: job
+  id: USPDSWATLieutenant
+  name: bf14-job-swat-lieutenant
+  description: bf14-job-swat-lieutenant-description
+  supervisors: bf14-job-supervisors-usgov
+  playTimeTracker: JobUSPDSWATLieutenant
+  displayWeight: 70
+  startingGear: BF14USPDSWATLieutenantGear
+  alwaysUseSpawner: true
+  icon: JobIconHeadOfSecurity
+  access: [ Maintenance, Service, External, BF14Mercenary, BF14NATOCommon, Security, Brig, Armory, HeadOfSecurity, Command, Medical, Cargo, Engineering, Research ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangBlue ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14USPD ]
+    - type: CMVendorUser
+      id: USPDSWATLieutenant
+      points: 4
+
+- type: startingGear
+  id: BF14USPDSWATOfficerGear
+  equipment:
+    id: BF14USPDSWATOfficerPDA
+    head: BF14ClothingHeadHatHelmetSurplus
+    ears: BF14ClothingHeadsetAltWPS
+    belt: BF14ClothingBeltStationSecurityFilledSWAT
+    jumpsuit: BF14ClothingUniformJumpsuitUSPD
+    outerClothing: BF14ClothingOuterArmorSurplusVestKevlar
+    shoes: ClothingShoesBootsJackFilled
+    pocket1: BF14FlashbangGrenadeUSM84
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - KsClothingMaskGasM40
+    - BF14Tourniquet
+
+- type: startingGear
+  id: BF14USPDSWATSquadLeaderGear
+  equipment:
+    id: BF14USPDSWATSquadLeaderPDA
+    head: BF14ClothingHeadHatHelmetSurplus
+    ears: BF14ClothingHeadsetAltWPS
+    belt: BF14ClothingBeltStationSecurityFilledSWAT
+    jumpsuit: BF14ClothingUniformJumpsuitUSPD
+    outerClothing: BF14ClothingOuterArmorSurplusVestKevlar
+    shoes: ClothingShoesBootsJackFilled
+    pocket1: BF14FlashbangGrenadeUSM84
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - KsClothingMaskGasM40
+    - BF14Tourniquet
+
+- type: startingGear
+  id: BF14USPDSWATLieutenantGear
+  equipment:
+    id: BF14USPDSWATLieutenantPDA
+    head: BF14ClothingHeadHatHelmetSurplus
+    ears: BF14ClothingHeadsetAltWPS
+    belt: BF14ClothingBeltStationSecurityFilledSWAT
+    jumpsuit: BF14ClothingUniformJumpsuitUSPD
+    outerClothing: BF14ClothingOuterArmorSurplusVestKevlar
+    shoes: ClothingShoesBootsJackFilled
+    pocket1: BF14FlashbangGrenadeUSM84
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - KsClothingMaskGasM40
+    - BF14Tourniquet
+    - BF14EncryptionKeyAlpha
+    - BF14EncryptionKeyCharlie
