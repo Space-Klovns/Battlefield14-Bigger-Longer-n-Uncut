@@ -57,3 +57,131 @@
     - BF14ClothingHeadHatHelmetUN
     - BF14ClothingHeadHatHelmetSurplus
     chance: 1
+
+- type: entity
+  id: RandomGearMapLowTierUNI
+  parent: MarkerBase
+  name: low tier universal gear
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ClothingHeadHatHelmetHardhat
+    - BF14ClothingBeltMilitaryWebbingIkea
+    - BF14ClothingBeltMilitaryWebbingMP40
+    - BF14ClothingOuterArmorCivilian
+    - ArmorPlateLight
+    chance: 1
+
+- type: entity
+  id: RandomClothingMapLowTierUNI
+  parent: MarkerBase
+  name: low tier universal clothing
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ClothingHeadHatCruelSoft
+    - BF14ClothingUniformJumpsuitPlain
+    - BF14ClothingUniformJumpsuitWorker
+    - BF14ClothingUniformJumpsuitClerk
+    - BF14ClothingUniformJumpsuitDealer
+    - BF14ClothingUniformJumpsuitHunter
+    - ClothingUniformJumpsuitHawaiBlack
+    - ClothingUniformJumpsuitHawaiBlue
+    - BF14ClothingUniformJumpsuitPatrioticUSA1
+    - BF14ClothingUniformJumpsuitGorka
+    - BF14ClothingHeadHatBeanieBlack
+    - BF14ClothingHeadHatPompon
+    - ClothingMaskNeckGaiter
+    - BF14ClothingOuterCoatCivGreen
+    - BF14ClothingOuterCoatCivBlack
+    - BF14ClothingOuterCoatCivRed
+    - BF14ClothingOuterCoatCivUkr
+    - ClothingOuterCoatBomber
+    - BF14ClothingOuterCoatJacketLettermanBrown
+    - BF14ClothingOuterBlackTrenchcoat
+    - ClothingHandsGlovesColorBlack
+    - ClothingHandsGlovesFingerless
+    - ClothingShoesColorBlack
+    - ClothingShoesColorBrown
+    - ClothingShoesBootsJack
+    - ClothingShoesBootsLaceup
+    - ClothingShoesBootsWork
+    chance: 1
+
+- type: entity
+  id: RandomClothingMapMidTierUNI
+  parent: MarkerBase
+  name: mid tier universal clothing
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ClothingHeadHatCruelSoft
+    - BF14ClothingUniformJumpsuitPlain
+    - BF14ClothingUniformJumpsuitWorker
+    - BF14ClothingUniformJumpsuitDealer
+    - BF14ClothingUniformJumpsuitHunter
+    - BF14ClothingUniformJumpsuitPatrioticUSA1
+    - BF14ClothingUniformJumpsuitGorka
+    - BF14ClothingHeadHatBeanieBlack
+    - ClothingMaskNeckGaiter
+    - BF14ClothingBalaclavaMilitary
+    - BF14ClothingBalaclavaMilitarySkull
+    - BF14ClothingOuterArmorCivilian
+    - BF14ClothingOuterArmorKevlarVest
+    - ClothingHandsGlovesColorBlack
+    - BF14ClothingBackpackButtpack
+    - BF14ClothingBackpackButtpackSurplus
+    - BF14ClothingBeltMilitaryWebbingIkea
+    - BF14ClothingBeltMilitaryWebbingSmallPouchesOlive
+    - BF14ClothingBeltMilitaryWebbingMP40
+    - ClothingShoesColorBlack
+    - ClothingShoesBootsJack
+    - ClothingShoesBootsWork
+    chance: 1
+
+- type: entity
+  id: RandomClothingMapLowTierIndustrial
+  parent: MarkerBase
+  name: low tier industrial clothing
+  components:
+  - type: Sprite
+    layers:
+    - state: blue
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: full
+    - state: ai
+  - type: RandomSpawner
+    offset: 0.3
+    prototypes:
+    - BF14ClothingUniformJumpsuitWorker
+    - BF14ClothingUniformJumpsuitEngineer
+    - BF14ClothingUniformJumpsuitMechanic
+    - BF14ClothingHeadHatBeanieBlack
+    - BF14ClothingHeadHatHelmetHardhat
+    - BF14ClothingEyesGlassesSafetyGoggles
+    - BF14ClothingOuterWorkJacket
+    - BF14ClothingOuterWorkerHighViz
+    - ClothingHandsGlovesColorBlack
+    - ClothingShoesBootsWork
+    chance: 1

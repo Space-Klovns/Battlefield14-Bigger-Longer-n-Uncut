@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.Spawners.Components;
+using Content.Shared.Damage.Events;
 using Content.Shared.FixedPoint;
 using Content.Shared.Item;
 using Content.Shared.Item.ItemToggle;
@@ -32,7 +33,8 @@ public sealed class BF14MapLootTest : GameTest
                          "RandomAmmoMapLowTierDE", "RandomAmmoMapMidTierDE", "RandomAmmoMapHighTierDE",
                          "RandomWeaponMapLowTierRU", "RandomWeaponMapMidTierRU", "RandomWeaponMapHighTierRU",
                          "RandomAmmoMapLowTierRU", "RandomAmmoMapMidTierRU", "RandomAmmoMapHighTierRU",
-                         "RandomGearMapMidTierUNI", "RandomGearMapHighTierUNI",
+                         "RandomGearMapLowTierUNI", "RandomGearMapMidTierUNI", "RandomGearMapHighTierUNI",
+                         "RandomClothingMapLowTierUNI", "RandomClothingMapMidTierUNI", "RandomClothingMapLowTierIndustrial",
                      })
             {
                 var before = SEntMan.EntityQuery<MetaDataComponent>()
@@ -48,6 +50,31 @@ public sealed class BF14MapLootTest : GameTest
                     .GroupBy(meta => meta.EntityPrototype!.ID)
                     .ToDictionary(group => group.Key, group => group.Count());
                 Assert.That(spawner.Prototypes.Any(id => after.GetValueOrDefault(id.Id) > before.GetValueOrDefault(id.Id)), Is.True, markerId);
+            }
+        });
+    }
+
+    [Test]
+    public async Task ArmorAppliesConfiguredStaminaResistance()
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            foreach (var (id, expected) in new[]
+                     {
+                         ("BF14ClothingOuterArmorPlateCarrierBlack", 80f),
+                         ("BF14ClothingOuterArmorCivilian", 90f),
+                         ("BF14ClothingOuterArmorPlateCarrierHeavy", 55f),
+                         ("BF14ClothingOuterArmorBasicPlateCarrierEmpty", 90f),
+                         ("BF14ClothingOuterArmorRU6B2Vest", 85f),
+                         ("BF14ClothingOuterVoidsuitUSCombatMarine", 70f),
+                         ("BF14ClothingOuterVoidsuitRussianCombatHeavy", 70f),
+                     })
+            {
+                var armor = SEntMan.SpawnEntity(id, map.GridCoords);
+                var damage = new BeforeStaminaDamageEvent(100f);
+                SEntMan.EventBus.RaiseLocalEvent(armor, ref damage);
+                Assert.That(damage.Value, Is.EqualTo(expected).Within(0.001f), id);
             }
         });
     }
