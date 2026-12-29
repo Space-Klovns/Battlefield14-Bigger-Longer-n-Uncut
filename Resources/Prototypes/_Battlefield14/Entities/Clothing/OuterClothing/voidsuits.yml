@@ -23,7 +23,7 @@
         Caustic: 0.5
         Radiation: 0.5
   - type: StaminaResistance
-    coefficient: 0.8
+    damageCoefficient: 0.8
   - type: ClothingSpeedModifier
     walkModifier: 0.9
     sprintModifier: 0.85
@@ -66,7 +66,7 @@
         Caustic: 0.5
         Radiation: 0.3
   - type: StaminaResistance
-    coefficient: 0.7
+    damageCoefficient: 0.7
   - type: Jetpack
     moleUsage: 0.00085
 
@@ -138,7 +138,7 @@
   - type: ExplosionResistance
     damageCoefficient: 0.3
   - type: StaminaResistance
-    coefficient: 0.7
+    damageCoefficient: 0.7
   - type: ClothingSpeedModifier
     walkModifier: 0.7
     sprintModifier: 0.7
