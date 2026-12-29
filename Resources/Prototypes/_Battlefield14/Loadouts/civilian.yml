@@ -1,0 +1,61 @@
+# Civilian paramedic and suspect clothing choices from Battlefield14.
+- type: loadout
+  id: BF14CivilianUniformPlain
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitPlain
+
+- type: loadout
+  id: BF14CivilianUniformWorker
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitWorker
+
+- type: loadoutGroup
+  id: BF14CivilianEMTUniform
+  name: bf14-loadout-group-civilian-uniform
+  minLimit: 1
+  maxLimit: 1
+  loadouts: [ BF14CivilianUniformPlain, BF14CivilianUniformWorker ]
+
+- type: loadout
+  id: BF14CivilianCoatEMS
+  equipment:
+    outerClothing: BF14ClothingOuterCoatEMS
+
+- type: loadout
+  id: BF14CivilianCoatFirstResponder
+  equipment:
+    outerClothing: BF14ClothingOuterCoatFirstResponder
+
+- type: loadout
+  id: BF14CivilianCoatUkrainian
+  equipment:
+    outerClothing: BF14ClothingOuterCoatCivUkr
+
+- type: loadoutGroup
+  id: BF14CivilianEMTOuter
+  name: bf14-loadout-group-civilian-outer
+  minLimit: 0
+  maxLimit: 1
+  loadouts: [ BF14CivilianCoatEMS, BF14CivilianCoatFirstResponder, BF14CivilianCoatUkrainian ]
+
+- type: loadout
+  id: BF14CivilianShoesBlack
+  equipment:
+    shoes: ClothingShoesColorBlack
+
+- type: loadout
+  id: BF14CivilianShoesBrown
+  equipment:
+    shoes: ClothingShoesColorBrown
+
+- type: loadout
+  id: BF14CivilianShoesWorkboots
+  equipment:
+    shoes: ClothingShoesBootsWork
+
+- type: loadoutGroup
+  id: BF14CivilianShoes
+  name: bf14-loadout-group-civilian-shoes
+  minLimit: 1
+  maxLimit: 1
+  loadouts: [ BF14CivilianShoesBlack, BF14CivilianShoesBrown, BF14CivilianShoesWorkboots ]
