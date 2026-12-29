@@ -1,0 +1,103 @@
+- type: loadout
+  id: BF14SuspectBeanie
+  equipment:
+    head: BF14ClothingHeadHatBeanieBlack
+
+- type: loadoutGroup
+  id: BF14SuspectHeadwear
+  name: bf14-loadout-group-civilian-headwear
+  minLimit: 0
+  maxLimit: 1
+  loadouts: [ BF14SuspectBeanie ]
+
+- type: loadout
+  id: BF14SuspectGlassesBlack
+  equipment:
+    eyes: BF14GlassesTriMaxBlackNoHud
+
+- type: loadout
+  id: BF14SuspectGlassesBronze
+  equipment:
+    eyes: BF14GlassesTriMaxBronzeNoHud
+
+- type: loadout
+  id: BF14SuspectGlassesYellow
+  equipment:
+    eyes: BF14GlassesTriMaxYellowNoHud
+
+- type: loadoutGroup
+  id: BF14SuspectEyewear
+  name: bf14-loadout-group-eyewear
+  minLimit: 0
+  maxLimit: 1
+  loadouts: [ BF14SuspectGlassesBlack, BF14SuspectGlassesBronze, BF14SuspectGlassesYellow ]
+
+- type: loadoutEffectGroup
+  id: BF14CivilianVeteran
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement: !type:DepartmentTimeRequirement
+      department: BF14Civilian
+      time: 3600
+
+- type: loadout
+  id: BF14SuspectUniformDealer
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitDealer
+
+- type: loadout
+  id: BF14SuspectUniformChud
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitPlainGraphicChud
+
+- type: loadout
+  id: BF14SuspectUniformHate
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitPlainGraphicHate
+
+- type: loadout
+  id: BF14SuspectUniformPatriotic1
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitPatrioticUSA1
+
+- type: loadout
+  id: BF14SuspectUniformPatriotic2
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitPatrioticUSA2
+
+- type: loadout
+  id: BF14SuspectUniformPatriotic3
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitPatrioticUSA3
+
+- type: loadout
+  id: BF14SuspectUniformSmiley
+  equipment:
+    jumpsuit: BF14ClothingUniformJumpsuitSmiley
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: BF14CivilianVeteran
+
+- type: loadoutGroup
+  id: BF14SuspectUniform
+  name: bf14-loadout-group-civilian-uniform
+  minLimit: 1
+  maxLimit: 1
+  loadouts: [ BF14SuspectUniformDealer, BF14CivilianUniformPlain, BF14CivilianUniformWorker, BF14SuspectUniformChud, BF14SuspectUniformHate, BF14SuspectUniformPatriotic1, BF14SuspectUniformPatriotic2, BF14SuspectUniformPatriotic3, BF14SuspectUniformSmiley ]
+
+- type: loadout
+  id: BF14SuspectDumpPouchUSP45
+  equipment:
+    webbing: BF14ClothingWebbingDumpPouchBlackFilledUSP45
+
+- type: loadout
+  id: BF14SuspectWebbingGreenGlowsticks
+  equipment:
+    webbing: BF14ClothingWebbingVestBlackFilledGlowsticksGreen
+
+- type: loadoutGroup
+  id: BF14SuspectWebbing
+  name: bf14-loadout-group-webbing
+  minLimit: 0
+  maxLimit: 1
+  loadouts: [ BF14TDMWebbingDumpPouch, BF14SuspectDumpPouchUSP45, BF14TDMWebbingBlack, BF14SuspectWebbingGreenGlowsticks ]

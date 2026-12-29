@@ -67,3 +67,33 @@
     sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_yellow_glasses.rsi
   - type: Clothing
     sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_yellow_glasses.rsi
+
+- type: entity
+  id: BF14GlassesTriMaxBlackNoHud
+  parent: [ClothingEyesBase, BF14BallisticEyewear]
+  name: tactical shades
+  description: Angular tactical shades designed for the modern operator.
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_black_glasses.rsi
+  - type: Clothing
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_black_glasses.rsi
+
+- type: entity
+  id: BF14GlassesTriMaxBronzeNoHud
+  parent: BF14GlassesTriMaxBlackNoHud
+  name: ballistic glasses
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_bronze_glasses.rsi
+  - type: Clothing
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_bronze_glasses.rsi
+
+- type: entity
+  id: BF14GlassesTriMaxYellowNoHud
+  parent: BF14GlassesTriMaxBronzeNoHud
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_yellow_glasses.rsi
+  - type: Clothing
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_yellow_glasses.rsi
