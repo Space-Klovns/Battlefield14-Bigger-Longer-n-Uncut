@@ -1,0 +1,123 @@
+- type: entity
+  id: BF14SandbagEmpty
+  parent: BaseItem
+  name: empty sandbag
+  description: A burlap bag for sand or dirt.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Structures/Sandbags/items.rsi
+    size: Small
+    inhandVisuals:
+      left:
+      - state: stack-inhand-left
+      right:
+      - state: stack-inhand-right
+  - type: Sprite
+    sprite: _Battlefield14/Structures/Sandbags/items.rsi
+    state: sandbag_stack
+  - type: Construction
+    graph: BF14FillSandbag
+    node: start
+    deconstructionTarget: start
+
+- type: entity
+  id: BF14SandbagFull
+  parent: BaseItem
+  name: full sandbags
+  description: Full sandbags for constructing bullet-resistant barricades.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Structures/Sandbags/items.rsi
+    size: Large
+    inhandVisuals:
+      left:
+      - state: pile-inhand-left
+      right:
+      - state: pile-inhand-right
+  - type: Sprite
+    sprite: _Battlefield14/Structures/Sandbags/items.rsi
+    state: sandbag_pile
+  - type: Stack
+    stackType: BF14SandbagFull
+    count: 1
+
+- type: entity
+  id: BF14SandbagFull5
+  parent: BF14SandbagFull
+  suffix: "5"
+  components:
+  - type: Stack
+    count: 5
+
+- type: entity
+  id: BF14SandbagFull10
+  parent: BF14SandbagFull
+  suffix: "10"
+  components:
+  - type: Stack
+    count: 10
+
+- type: stack
+  parent: BaseMediumStack
+  id: BF14SandbagFull
+  name: bf14-stack-sandbags
+  icon:
+    sprite: _Battlefield14/Structures/Sandbags/items.rsi
+    state: sandbag_pile
+  spawn: BF14SandbagFull
+  maxCount: 10
+
+- type: damageModifierSet
+  id: BF14BarricadeSandbag
+  coefficients:
+    Blunt: 0.8
+    Slash: 1
+    Piercing: 0.5
+  flatReductions:
+    Blunt: 5
+    Piercing: 5
+    Heat: 5
+    Structural: 5
+
+- type: entity
+  id: BF14BarricadeSandbags
+  parent: BaseStructure
+  name: sandbag barricade
+  description: A tough barricade built to keep the bad out.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Structures/Sandbags/barricade.rsi
+    drawdepth: WallTops
+    layers:
+    - state: sandbag
+  - type: Fixtures
+    fixtures:
+      cade:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.49,-0.45,0.49,-0.25"
+        density: 500
+        mask: [ FullTileMask ]
+        layer: [ TableLayer, LowImpassable, BulletImpassable ]
+  - type: Anchorable
+  - type: Rotatable
+  - type: Climbable
+  - type: InteractionOutline
+  - type: Damageable
+    damageModifierSet: BF14BarricadeSandbag
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+  - type: BF14SandbagCover
+  - type: Construction
+    graph: BF14BarricadeSandbag
+    node: barricade
+    deconstructionTarget: start

@@ -1,0 +1,10 @@
+ent-BF14SandbagEmpty = empty sandbag
+    .desc = A burlap bag for sand or dirt.
+ent-BF14SandbagFull = full sandbags
+    .desc = Full sandbags for constructing bullet-resistant barricades.
+ent-BF14SandbagFull5 = { ent-BF14SandbagFull }
+    .desc = { ent-BF14SandbagFull.desc }
+ent-BF14SandbagFull10 = { ent-BF14SandbagFull }
+    .desc = { ent-BF14SandbagFull.desc }
+ent-BF14BarricadeSandbags = sandbag barricade
+    .desc = A tough barricade built to keep the bad out.

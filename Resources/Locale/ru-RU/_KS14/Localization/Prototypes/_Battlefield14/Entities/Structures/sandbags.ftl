@@ -1,0 +1,10 @@
+ent-BF14SandbagEmpty = пустой мешок для песка
+    .desc = Мешок для песка или земли.
+ent-BF14SandbagFull = мешки с песком
+    .desc = Наполненные мешки для строительства пулестойких баррикад.
+ent-BF14SandbagFull5 = { ent-BF14SandbagFull }
+    .desc = { ent-BF14SandbagFull.desc }
+ent-BF14SandbagFull10 = { ent-BF14SandbagFull }
+    .desc = { ent-BF14SandbagFull.desc }
+ent-BF14BarricadeSandbags = баррикада из мешков с песком
+    .desc = Прочная баррикада для защиты от врагов.

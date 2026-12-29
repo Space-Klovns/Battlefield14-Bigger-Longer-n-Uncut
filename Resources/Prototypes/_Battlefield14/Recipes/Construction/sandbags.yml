@@ -1,0 +1,47 @@
+- type: constructionGraph
+  id: BF14FillSandbag
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: filled
+      completed:
+      - !type:SpawnPrototype
+        prototype: BF14SandbagFull
+        amount: 1
+      - !type:DeleteEntity
+      steps:
+      - tag: BF14SandbagFillable
+        doAfter: 1
+  - node: filled
+
+- type: constructionGraph
+  id: BF14BarricadeSandbag
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: barricade
+      completed:
+      - !type:SnapToGrid
+      steps:
+      - material: BF14SandbagFull
+        amount: 1
+        doAfter: 2
+  - node: barricade
+    entity: BF14BarricadeSandbags
+
+- type: construction
+  id: BF14BarricadeSandbag
+  name: bf14-construction-sandbag-barricade
+  graph: BF14BarricadeSandbag
+  startNode: start
+  targetNode: barricade
+  category: construction-category-structures
+  icon:
+    sprite: _Battlefield14/Structures/Sandbags/barricade.rsi
+    state: sandbag
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: true
+  canRotate: true
