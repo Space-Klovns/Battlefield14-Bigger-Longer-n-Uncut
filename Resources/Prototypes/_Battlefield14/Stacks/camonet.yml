@@ -1,0 +1,72 @@
+- type: stack
+  id: BF14Camonet
+  name: bf14-stack-camonet
+  icon: { sprite: _Civ14/Clothing/Masks/headscarfolive.rsi, state: headscarfolive }
+  spawn: BF14Camonet1
+  maxCount: 15
+
+- type: entity
+  id: BF14CamonetBase
+  parent: BaseItem
+  abstract: true
+  name: camouflage netting
+  description: Netting designed to break up silhouettes and hide personnel or equipment.
+  components:
+  - type: Tag
+    tags: [ Metal ]
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+  - type: Stack
+    stackType: BF14Camonet
+  - type: Sprite
+    sprite: _Civ14/Clothing/Masks/headscarfolive.rsi
+    state: headscarfolive
+    layers:
+    - state: headscarfolive
+      map: [ base ]
+  - type: Item
+    size: Small
+  - type: Appearance
+  - type: SpawnAfterInteract
+    prototype: BF14CamonetFloor
+    doAfter: 2
+    removeOnInteract: true
+
+- type: entity
+  id: BF14Camonet15
+  parent: BF14CamonetBase
+  suffix: "15"
+  components:
+  - type: Stack
+    count: 15
+
+- type: entity
+  id: BF14Camonet10
+  parent: BF14CamonetBase
+  suffix: "10"
+  components:
+  - type: Stack
+    count: 10
+
+- type: entity
+  id: BF14Camonet5
+  parent: BF14CamonetBase
+  suffix: "5"
+  components:
+  - type: Stack
+    count: 5
+
+- type: entity
+  id: BF14Camonet1
+  parent: BF14CamonetBase
+  suffix: Single
+  components:
+  - type: Stack
+    count: 1

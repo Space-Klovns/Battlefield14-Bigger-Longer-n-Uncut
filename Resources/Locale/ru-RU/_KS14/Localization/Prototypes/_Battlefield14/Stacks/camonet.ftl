@@ -1,0 +1,13 @@
+ent-BF14CamonetBase = маскировочная сеть
+    .desc = Сеть, скрывающая очертания людей и техники.
+ent-BF14Camonet15 = { ent-BF14CamonetBase }
+    .desc = { ent-BF14CamonetBase.desc }
+ent-BF14Camonet10 = { ent-BF14CamonetBase }
+    .desc = { ent-BF14CamonetBase.desc }
+ent-BF14Camonet5 = { ent-BF14CamonetBase }
+    .desc = { ent-BF14CamonetBase.desc }
+ent-BF14Camonet1 = { ent-BF14CamonetBase }
+    .desc = { ent-BF14CamonetBase.desc }
+ent-BF14CamonetFloor = маскировочная сеть
+    .desc = Маскировочная сеть, расстеленная на полу.
+bf14-stack-camonet = маскировочная сеть

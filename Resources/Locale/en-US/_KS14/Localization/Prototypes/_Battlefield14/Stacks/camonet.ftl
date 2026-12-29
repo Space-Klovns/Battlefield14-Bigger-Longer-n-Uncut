@@ -1,0 +1,13 @@
+ent-BF14CamonetBase = camouflage netting
+    .desc = Netting designed to break up silhouettes and hide personnel or equipment.
+ent-BF14Camonet15 = { ent-BF14CamonetBase }
+    .desc = { ent-BF14CamonetBase.desc }
+ent-BF14Camonet10 = { ent-BF14CamonetBase }
+    .desc = { ent-BF14CamonetBase.desc }
+ent-BF14Camonet5 = { ent-BF14CamonetBase }
+    .desc = { ent-BF14CamonetBase.desc }
+ent-BF14Camonet1 = { ent-BF14CamonetBase }
+    .desc = { ent-BF14CamonetBase.desc }
+ent-BF14CamonetFloor = camouflage netting
+    .desc = A blanket of camouflage netting unrolled on the floor.
+bf14-stack-camonet = camouflage netting
