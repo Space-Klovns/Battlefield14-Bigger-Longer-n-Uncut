@@ -9,3 +9,16 @@
     layers:
     - state: green
     - state: paramedic
+
+- type: entity
+  id: SpawnPointSuspectUS
+  parent: SpawnPointJobBase
+  name: suspect spawn
+  components:
+  - type: SpawnPoint
+    job_id: SuspectUS
+  - type: Sprite
+    sprite: _Battlefield14/Interface/Misc/class_icons.rsi
+    layers:
+    - state: indinfantry
+    scale: 1.5, 1.5

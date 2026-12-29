@@ -6,3 +6,7 @@ bf14-department-civilian = Civilians
 bf14-department-civilian-description = Civilian residents and emergency responders.
 bf14-job-civilian-paramedic = Paramedic
 bf14-job-civilian-paramedic-description = Practice your Hippocratic oath.
+bf14-department-partisan-nato = Anti-NATO partisans
+bf14-department-partisan-nato-description = Partisans fighting NATO forces.
+bf14-job-suspect = Suspect
+bf14-job-suspect-description = Fight the forces threatening your community.

@@ -28,3 +28,50 @@
   equipment:
     id: ParamedicIDCard
     belt: BF14ClothingBeltMedicalEMTFilledBasic
+
+- type: department
+  id: BF14PartisanNATO
+  name: bf14-department-partisan-nato
+  description: bf14-department-partisan-nato-description
+  color: "#9FED58"
+  weight: 2
+  roles: [ SuspectUS ]
+
+- type: playTimeTracker
+  id: JobSuspectUS
+
+- type: job
+  id: SuspectUS
+  name: bf14-job-suspect
+  description: bf14-job-suspect-description
+  playTimeTracker: JobSuspectUS
+  displayWeight: 10
+  startingGear: BF14SuspectUSGear
+  alwaysUseSpawner: true
+  icon: JobIconPassenger
+  access: [ Maintenance ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangBlue ]
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions: [ BF14VDV ]
+
+- type: startingGear
+  id: BF14SuspectUSGear
+  equipment:
+    neck: BF14ClothingNeckIFFtapeRed
+    ears: BF14ClothingHeadsetAltScav
+    belt: BF14WeaponPistolDEUSP45
+    outerClothing: BF14ClothingOuterArmorCivilian
+    leftarmband: BF14Tourniquet
+    rightarmband: BF14FlashlightMilitaryUS
+    pocket1: BF14PouchMagsPistolFilledUSP45
+    pocket2: BF14PouchFirstAidFilled
+  storage:
+    back:
+    - MaterialWoodPlank
+    - BF14SandbagFull5
+    - BF14MagazineBox45ACP
+    - BF14KnifeFlipTacticool

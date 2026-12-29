@@ -6,3 +6,7 @@ bf14-department-civilian = Гражданские
 bf14-department-civilian-description = Местные жители и сотрудники экстренных служб.
 bf14-job-civilian-paramedic = Парамедик
 bf14-job-civilian-paramedic-description = Следуйте клятве Гиппократа.
+bf14-department-partisan-nato = Антинатовские партизаны
+bf14-department-partisan-nato-description = Партизаны, сражающиеся против сил НАТО.
+bf14-job-suspect = Подозреваемый
+bf14-job-suspect-description = Сражайтесь с силами, угрожающими вашей общине.

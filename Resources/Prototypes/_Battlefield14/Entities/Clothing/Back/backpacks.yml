@@ -31,6 +31,16 @@
     - 8,0,9,1
 
 - type: entity
+  parent: BF14ClothingBackpackButtpack
+  id: BF14ClothingBackpackButtpackSuspect
+  components:
+  - type: Storage
+    grid:
+    - 0,0,1,3
+    - 3,0,10,3
+    - 12,0,13,3
+
+- type: entity
   parent: ClothingBackpackSatchel
   id: BF14ClothingBackpackButtpackSurplus
   name: surplus buttpack

@@ -101,3 +101,20 @@
   minLimit: 0
   maxLimit: 1
   loadouts: [ BF14TDMWebbingDumpPouch, BF14SuspectDumpPouchUSP45, BF14TDMWebbingBlack, BF14SuspectWebbingGreenGlowsticks ]
+
+# The pack is equipped before loadout storage, which happens before starting gear in Klovnstation.
+- type: loadout
+  id: BF14SuspectButtpack
+  equipment:
+    back: BF14ClothingBackpackButtpackSuspect
+
+- type: loadoutGroup
+  id: BF14SuspectBackpack
+  name: bf14-loadout-group-backpack
+  minLimit: 1
+  maxLimit: 1
+  loadouts: [ BF14SuspectButtpack ]
+
+- type: roleLoadout
+  id: JobSuspectUS
+  groups: [ BF14SuspectBackpack, BF14SuspectHeadwear, BF14SWATMasks, BF14SuspectEyewear, BF14SuspectUniform, BF14SuspectWebbing, BF14SWATGloves, BF14CivilianShoes, BF14CivilianMiscItems, BF14TDMWallet ]
