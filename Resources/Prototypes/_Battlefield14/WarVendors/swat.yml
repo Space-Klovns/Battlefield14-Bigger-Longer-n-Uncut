@@ -1,0 +1,67 @@
+- type: entity
+  id: BF14SWATLieutenantVendorTablet
+  parent: BaseItem
+  name: SWAT lieutenant vendor tablet
+  description: A requisition tablet for the SWAT lieutenant.
+  suffix: SWAT, Do not map
+  components:
+  - type: Sprite
+    sprite: Objects/Devices/tablets.rsi
+    layers:
+    - state: tablet
+    - state: generic
+      shader: unshaded
+  - type: UserInterface
+    interfaces:
+      enum.CMAutomatedVendorUI.Key:
+        type: CMAutomatedVendorBui
+  - type: ActivatableUI
+    key: enum.CMAutomatedVendorUI.Key
+  - type: ActivatableUIRequiresAccess
+  - type: AccessReader
+    access: [[ BF14NATOCommon ]]
+  - type: CMAutomatedVendor
+    jobs: [ USPDSWATLieutenant ]
+    sections:
+    - name: bf14-vendor-section-weaponry
+      entries:
+      - id: BF14CrateSecgearNATOFilledM320SWAT
+        points: 3
+      - id: BF14WeaponCaseLongUSXM8
+        name: bf14-swat-vendor-xm8
+        points: 2
+      - id: BF14WeaponCaseLongBEP90
+        name: bf14-swat-vendor-p90
+        points: 2
+      - id: BF14WeaponCaseLongUSM1014
+        name: bf14-swat-vendor-m1014
+        points: 2
+      - id: BF14WeaponCaseLongGBAWP
+        name: bf14-swat-vendor-awp
+        points: 1
+      - id: RiotBulletShield
+        points: 1
+        amount: 1
+    - name: bf14-vendor-section-throwables
+      entries:
+      - id: BF14BoxGrenadesM58
+        points: 2
+      - id: BF14BoxGrenadesM84
+        points: 1
+      - id: BF14BoxGrenadesM18
+        points: 1
+    - name: bf14-vendor-section-utility
+      entries:
+      - id: BF14BoxBreachingCharges
+        points: 2
+      - id: BF14ClothingOuterArmorPlateCarrierHeavy
+        points: 2
+      - id: BF14WeaponCaseLongBreaching
+        name: bf14-swat-vendor-breaching-kit
+        points: 1
+    - name: bf14-vendor-section-organisation
+      entries:
+      - id: BF14BoxIFFNATOBlue
+        amount: 2
+      - id: BF14BoxIFFNATOGreen
+        amount: 2

@@ -1,0 +1,9 @@
+bf14-vendor-section-weaponry = Вооружение
+bf14-vendor-section-throwables = Гранаты
+bf14-vendor-section-utility = Снаряжение
+bf14-vendor-section-organisation = Идентификация
+bf14-swat-vendor-xm8 = Штурмовая винтовка XM8
+bf14-swat-vendor-p90 = Пистолет-пулемёт P90
+bf14-swat-vendor-m1014 = Боевой дробовик M1014
+bf14-swat-vendor-awp = Снайперская винтовка AWP
+bf14-swat-vendor-breaching-kit = FUBAR, болторез и заряд для перекрытий

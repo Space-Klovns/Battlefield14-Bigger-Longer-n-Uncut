@@ -1,0 +1,9 @@
+bf14-vendor-section-weaponry = Weaponry
+bf14-vendor-section-throwables = Throwables
+bf14-vendor-section-utility = Utility
+bf14-vendor-section-organisation = Organisation
+bf14-swat-vendor-xm8 = XM8 assault rifle
+bf14-swat-vendor-p90 = P90 PDW
+bf14-swat-vendor-m1014 = M1014 combat shotgun
+bf14-swat-vendor-awp = AWP sniper rifle
+bf14-swat-vendor-breaching-kit = FUBAR, boltcutters and floor charge
