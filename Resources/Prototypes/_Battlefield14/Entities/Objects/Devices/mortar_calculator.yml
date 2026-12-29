@@ -1,0 +1,21 @@
+- type: entity
+  id: BF14MortarCalculatorGreen
+  parent: BaseItem
+  name: calculator
+  description: A field calculator for quick arithmetic.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Devices/calc.rsi
+    state: green
+  - type: Item
+    size: Small
+  - type: BF14BasicCalculator
+
+- type: entity
+  id: BF14MortarBallisticCalculator
+  parent: BF14MortarCalculatorGreen
+  name: mortar ballistic calculator
+  description: A field calculator for mortar fire correction.
+  components:
+  - type: Sprite
+    state: red

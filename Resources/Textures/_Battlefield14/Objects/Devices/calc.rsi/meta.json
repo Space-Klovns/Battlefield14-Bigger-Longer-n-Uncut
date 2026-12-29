@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-4.0",
+  "copyright": "Made by huntdownthefreemanfan21 for Battlefield 14 project.; taken from Battlefield14 at 12cc6629d25b9a067df2d8b5bdc45aa08f1819dc",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "red"
+    },
+    {
+      "name": "green"
+    }
+  ]
+}
