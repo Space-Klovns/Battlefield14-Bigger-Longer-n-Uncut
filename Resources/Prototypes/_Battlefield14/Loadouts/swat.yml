@@ -1,0 +1,35 @@
+# Source SWAT longarm choices. The SWAT jobs and their other loadout groups still need porting.
+- type: loadout
+  id: BF14SWATLongarmAR15Police
+  dummyEntity: BF14WeaponRifleUSAR15Police
+  inhand:
+  - BF14WeaponCaseLongUSAR15Police
+
+- type: loadout
+  id: BF14SWATLongarmMP5
+  dummyEntity: BF14WeaponSubmachinegunDEMP5A4
+  inhand:
+  - BF14WeaponCaseLongDEMP5A4
+
+- type: loadout
+  id: BF14SWATLongarmUMP45
+  dummyEntity: BF14WeaponSubmachinegunDEUMP45
+  inhand:
+  - BF14WeaponCaseLongDEUMP45
+
+- type: loadout
+  id: BF14SWATLongarmM870
+  dummyEntity: BF14WeaponShotgunUSM870
+  inhand:
+  - BF14WeaponCaseLongUSM870
+
+- type: loadoutGroup
+  id: BF14SWATLongarms
+  name: bf14-loadout-group-longarm
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - BF14SWATLongarmAR15Police
+  - BF14SWATLongarmMP5
+  - BF14SWATLongarmUMP45
+  - BF14SWATLongarmM870

@@ -5,6 +5,7 @@ using Content.Server.Spawners.Components;
 using Content.Shared._KS14.Weapons.LaserPointer;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Light.EntitySystems;
+using Content.Shared.Preferences.Loadouts;
 using Content.Shared.Storage;
 using Content.Shared.Weapons.Ranged.Components;
 using Content.Shared.Weapons.Ranged.Events;
@@ -16,6 +17,35 @@ namespace Content.IntegrationTests.Tests._Battlefield14.Weapons;
 public sealed class BF14TimedWeaponSpawnerTest : GameTest
 {
     public override PoolSettings PoolSettings => PsDisconnected;
+
+    [Test]
+    public async Task SwatLongarmChoicesSupplyFilledCases()
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var group = SProtoMan.Index<LoadoutGroupPrototype>("BF14SWATLongarms");
+            Assert.That(group.MinLimit, Is.EqualTo(1));
+            Assert.That(group.MaxLimit, Is.EqualTo(1));
+            Assert.That(group.Loadouts, Has.Count.EqualTo(4));
+            foreach (var (loadoutId, caseId, gunId, ammoId, ammoCount) in new[]
+                     {
+                         ("BF14SWATLongarmAR15Police", "BF14WeaponCaseLongUSAR15Police", "BF14WeaponRifleUSAR15Police", "BF14MagazineRifleSTANAG", 5),
+                         ("BF14SWATLongarmMP5", "BF14WeaponCaseLongDEMP5A4", "BF14WeaponSubmachinegunDEMP5A4", "BF14MagazineSubmachinegunMP5", 5),
+                         ("BF14SWATLongarmUMP45", "BF14WeaponCaseLongDEUMP45", "BF14WeaponSubmachinegunDEUMP45", "BF14MagazineSubmachinegunUMP45", 5),
+                         ("BF14SWATLongarmM870", "BF14WeaponCaseLongUSM870", "BF14WeaponShotgunUSM870", "BF14ShellBox12GaugeBuckshot", 2),
+                     })
+            {
+                Assert.That(group.Loadouts.Any(id => id.Id == loadoutId), Is.True, loadoutId);
+                var loadout = SProtoMan.Index<LoadoutPrototype>(loadoutId);
+                Assert.That(loadout.Inhand.Select(id => id.Id), Is.EqualTo(new[] { caseId }), loadoutId);
+                var weaponCase = SEntMan.SpawnEntity(caseId, map.GridCoords);
+                var contents = SComp<StorageComponent>(weaponCase).Container.ContainedEntities;
+                Assert.That(contents.Count(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == gunId), Is.EqualTo(1), caseId);
+                Assert.That(contents.Count(uid => SEntMan.GetComponent<MetaDataComponent>(uid).EntityPrototype?.ID == ammoId), Is.EqualTo(ammoCount), caseId);
+            }
+        });
+    }
 
     [Test]
     public async Task CasesAreFilledAndTimedSpawnerProducesItsSelection()
