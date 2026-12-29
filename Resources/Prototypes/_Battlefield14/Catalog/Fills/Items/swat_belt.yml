@@ -1,0 +1,16 @@
+- type: entity
+  id: BF14ClothingBeltStationSecurityFilledSWAT
+  parent: BF14ClothingBeltStationSecurity
+  suffix: Filled, SWAT
+  components:
+  - type: ContainerFill
+    containers:
+      item:
+      - BF14WeaponPistolDEUSP9
+  - type: StorageFill
+    contents:
+    - id: Handcuffs
+      amount: 2
+    - id: FlashlightSeclite
+    - id: BF14MagazinePistolUSP9
+      amount: 2
