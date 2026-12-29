@@ -72,3 +72,26 @@
     slots:
     - Snout
     - Hair
+
+- type: entity
+  id: BF14ClothingBalaclavaMilitaryOpen
+  parent: BF14ClothingBalaclavaBase
+  name: open balaclava
+  description: A rolled-up balaclava that keeps the head warm without hiding the face.
+  components:
+  - type: Sprite
+    sprite: _Cataclysm14/Clothing/Head/Hats/hat_beanie_any.rsi
+    color: "#3B3B3B"
+  - type: Clothing
+    sprite: _Cataclysm14/Clothing/Head/Hats/hat_beanie_any.rsi
+    clothingVisuals:
+      balaclava:
+      - state: equipped-HELMET
+        color: "#3B3B3B"
+  - type: Item
+    size: Normal
+    shape:
+    - 0,0,0,1
+  - type: HideLayerClothing
+    slots:
+    - Hair
