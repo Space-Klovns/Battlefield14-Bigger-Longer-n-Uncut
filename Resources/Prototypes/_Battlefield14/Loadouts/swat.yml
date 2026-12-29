@@ -143,9 +143,19 @@
     back: [ Binoculars ]
 
 - type: loadout
+  id: BF14SWATMonsterWhite
+  storage:
+    back: [ BF14DrinkMonsterCanWhite ]
+
+- type: loadout
   id: BF14SWATBible
   storage:
     back: [ Bible ]
+
+- type: loadout
+  id: BF14SWATCamonet
+  storage:
+    back: [ BF14Camonet15 ]
 
 - type: loadout
   id: BF14SWATMREFlask
@@ -162,13 +172,13 @@
   equipment:
     leftarmband: BF14Wristwatch
 
-# Source energy drink, mortar calculator and camouflage net remain to be ported.
+# The source mortar calculator remains to be ported.
 - type: loadoutGroup
   id: BF14SWATMiscItems
   name: bf14-loadout-group-misc
   minLimit: 0
   maxLimit: 2
-  loadouts: [ BF14SWATIFFFlashcard, BF14SWATEntrenchingTool, BF14SWATBinoculars, BF14SWATBible, BF14SWATMREFlask, BF14SWATCasioWatch, BF14SWATWristwatch ]
+  loadouts: [ BF14SWATIFFFlashcard, BF14SWATEntrenchingTool, BF14SWATBinoculars, BF14SWATMonsterWhite, BF14SWATBible, BF14SWATCamonet, BF14SWATMREFlask, BF14SWATCasioWatch, BF14SWATWristwatch ]
 
 - type: loadout
   id: BF14SWATMapSelector
