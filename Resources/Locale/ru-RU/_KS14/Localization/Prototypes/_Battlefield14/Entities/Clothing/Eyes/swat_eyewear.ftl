@@ -1,0 +1,10 @@
+ent-BF14ClothingEyesGogglesGreen = баллистические очки
+    .desc = Баллистические очки с идентификационным дисплеем и защитными линзами.
+ent-BF14ClothingEyesGogglesClear = { ent-BF14ClothingEyesGogglesGreen }
+    .desc = { ent-BF14ClothingEyesGogglesGreen.desc }
+ent-BF14GlassesTriMaxBlack = тактические очки
+    .desc = Угловатые тактические очки с идентификационным дисплеем.
+ent-BF14GlassesTriMaxBronze = баллистические очки
+    .desc = { ent-BF14GlassesTriMaxBlack.desc }
+ent-BF14GlassesTriMaxYellow = { ent-BF14GlassesTriMaxBronze }
+    .desc = { ent-BF14GlassesTriMaxBronze.desc }

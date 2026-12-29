@@ -1,0 +1,69 @@
+- type: entity
+  id: BF14BallisticEyewear
+  abstract: true
+  components:
+  - type: Reflect
+    reflectProb: 0.01
+    spread: 270
+    reflects:
+    - Energy
+    - NonEnergy
+
+- type: entity
+  id: BF14ClothingEyesGogglesGreen
+  parent: [ClothingEyesHudSecurity, BF14BallisticEyewear]
+  name: ballistic goggles
+  description: Ballistic goggles with identification display and protective lenses.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Eyes/Goggles/ballisticgogglesgreen.rsi
+  - type: Clothing
+    slots: [ EYES, HELMETATTACHMENT ]
+    sprite: _Battlefield14/Clothing/Eyes/Goggles/ballisticgogglesgreen.rsi
+    clothingVisuals:
+      helmetattachment:
+      - state: equipped-HELMETATTACHMENT
+      eyes:
+      - state: equipped-EYES
+  - type: EyeProtection
+  - type: IdentityBlocker
+    coverage: EYES
+
+- type: entity
+  id: BF14ClothingEyesGogglesClear
+  parent: BF14ClothingEyesGogglesGreen
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Eyes/Goggles/ballisticgogglesclear.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Eyes/Goggles/ballisticgogglesclear.rsi
+
+- type: entity
+  id: BF14GlassesTriMaxBlack
+  parent: [ClothingEyesHudSecurity, BF14BallisticEyewear]
+  name: tactical shades
+  description: Angular tactical shades with an identification display.
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_black_glasses.rsi
+  - type: Clothing
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_black_glasses.rsi
+
+- type: entity
+  id: BF14GlassesTriMaxBronze
+  parent: BF14GlassesTriMaxBlack
+  name: ballistic glasses
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_bronze_glasses.rsi
+  - type: Clothing
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_bronze_glasses.rsi
+
+- type: entity
+  id: BF14GlassesTriMaxYellow
+  parent: BF14GlassesTriMaxBronze
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_yellow_glasses.rsi
+  - type: Clothing
+    sprite: _RMC14/Objects/Clothing/Eyes/Glasses/trimax_yellow_glasses.rsi

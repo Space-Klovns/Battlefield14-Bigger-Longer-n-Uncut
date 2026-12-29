@@ -1,0 +1,10 @@
+ent-BF14ClothingEyesGogglesGreen = ballistic goggles
+    .desc = Ballistic goggles with identification display and protective lenses.
+ent-BF14ClothingEyesGogglesClear = { ent-BF14ClothingEyesGogglesGreen }
+    .desc = { ent-BF14ClothingEyesGogglesGreen.desc }
+ent-BF14GlassesTriMaxBlack = tactical shades
+    .desc = Angular tactical shades with an identification display.
+ent-BF14GlassesTriMaxBronze = ballistic glasses
+    .desc = { ent-BF14GlassesTriMaxBlack.desc }
+ent-BF14GlassesTriMaxYellow = { ent-BF14GlassesTriMaxBronze }
+    .desc = { ent-BF14GlassesTriMaxBronze.desc }
