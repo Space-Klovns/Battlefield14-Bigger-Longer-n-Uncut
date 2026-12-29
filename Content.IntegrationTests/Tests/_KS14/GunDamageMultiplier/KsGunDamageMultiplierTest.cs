@@ -65,11 +65,11 @@ public sealed class KsGunDamageMultiplierTest : InteractionTest
     ///     Control: a gun without the component shows no multiplier line.
     /// </summary>
     [Test]
-    public async Task DesertEagleExamineHasNoMultiplier()
+    public async Task ExamineHasNoMultiplierWithoutTheComponent()
     {
-        var (examineText, multiplierLine) = await ExamineAndExpect(DesertEagle);
+        var (examineText, multiplierLine) = await ExamineAndExpect(RegalCondor, removeMultiplier: true);
 
-        Assert.That(multiplierLine, Is.Null, "the Desert Eagle is the control and must have no damage multiplier");
+        Assert.That(multiplierLine, Is.Null, "the control still has a damage multiplier");
 
         // The words before the number, so the check holds whatever multiplier the line would have shown.
         var linePrefix = PlainMultiplierLine("|").Split('|')[0];
@@ -80,7 +80,7 @@ public sealed class KsGunDamageMultiplierTest : InteractionTest
     ///     Examines a gun spawned beside the player. Returns the plain examine text, and the multiplier line it
     ///         should contain if the gun has a multiplier.
     /// </summary>
-    private async Task<(string ExamineText, string? MultiplierLine)> ExamineAndExpect(string gunPrototype)
+    private async Task<(string ExamineText, string? MultiplierLine)> ExamineAndExpect(string gunPrototype, bool removeMultiplier = false)
     {
         var examineText = string.Empty;
         string? multiplierLine = null;
@@ -88,6 +88,9 @@ public sealed class KsGunDamageMultiplierTest : InteractionTest
         await Server.WaitAssertion(() =>
         {
             var gun = SEntMan.SpawnEntity(gunPrototype, SEntMan.GetComponent<TransformComponent>(SPlayer).Coordinates);
+
+            if (removeMultiplier)
+                SEntMan.RemoveComponent<KsGunDamageMultiplierComponent>(gun);
 
             if (SEntMan.TryGetComponent<KsGunDamageMultiplierComponent>(gun, out var multiplierComponent))
                 multiplierLine = PlainMultiplierLine($"{multiplierComponent.Multiplier:0.##}");

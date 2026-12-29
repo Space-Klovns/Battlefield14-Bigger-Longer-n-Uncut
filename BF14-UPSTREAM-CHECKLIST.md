@@ -6,6 +6,8 @@ Since the preceding snapshot, the KOTH grace announcer, tabletop computer constr
 
 The subsequent upstream merge `c57de1c4b7` incorporates Klovnstation master `bb63f8dcfbefb7dec091acf0d8b477bf0d20b407`. Conflicting AR2 belt-box art was retained as separate BF14 and Klovnstation variants; the shared projectile manifest keeps the BF14 states and the upstream pulse state. The DebugOpt solution built with zero errors and 4,278 warnings, and five focused BF14 weapon-case, loadout, loot and armor checks passed.
 
+Merge `5ac235aab9` incorporates Klovnstation master `db62434f8819936d44e8b9ac49b62cc4160ec250`. An automatically merged gun-damage test retained a reference removed upstream; the follow-up adapts its examine control to remove the multiplier from the same gun. The DebugOpt solution then built with zero errors.
+
 ## Existing local work
 
 - [x] Inventory slots and chamber-magazine auto-open bolt: PR #1, `1c996249d1`, `a69ba57d5d`.
@@ -68,7 +70,7 @@ Source commit `d24a6e8c2f5d995e6bdd0a2571e406923e53f883` (PR #661) is cited by t
 - [ ] After a successful build, run only tests needed for changed code or explicitly requested by the user. Do not write or run tests for YAML-only changes.
 - [ ] Do not create log files. Review submodule pins when the merge changes them.
 
-The last full DebugOpt build succeeded with zero errors and 4,186 warnings after restoring the SWAT veteran sidearm choices. Earlier test results are historical; they are not a list of tests to rerun.
+The DebugOpt build after the latest upstream merge succeeded with zero errors. Earlier test results are historical; they are not a list of tests to rerun.
 
 Direct comparison of source #671 with the newly ported AK-12 prototype confirms the same three-round burst, 10.8 burst fire rate, 0.3 burst cooldown and sprite, with local BF14-prefixed parent and magazine IDs. Compare attachment behavior and inherited gun mechanics before marking the PR fully equivalent.
 
