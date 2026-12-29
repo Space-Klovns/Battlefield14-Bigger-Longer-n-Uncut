@@ -1,0 +1,78 @@
+- type: entity
+  id: BF14ClothingEyesGlassesSafetyGoggles
+  parent: ClothingEyesBase
+  name: safety goggles
+  description: Might stop an angle grinder blade.
+  components:
+  - type: Sprite
+    sprite: _NF/Clothing/Eyes/Glasses/pilot.rsi
+  - type: Clothing
+    sprite: _NF/Clothing/Eyes/Glasses/pilot.rsi
+  - type: VisionCorrection
+  - type: Reflect
+    reflectProb: 0.01
+    spread: 270
+    reflects:
+    - Energy
+    - NonEnergy
+
+- type: entity
+  id: BF14ClothingHeadHatCruelSoft
+  parent: ClothingHeadBase
+  name: smiley face cap
+  description: A baseball cap with a smiley face in red crosshairs.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Head/Soft/cruelsoft.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Head/Soft/cruelsoft.rsi
+
+- type: entity
+  id: BF14ClothingHeadHatBeanieBlack
+  parent: ClothingHeadBase
+  name: black beanie
+  description: A small cap for warmth or fashion.
+  components:
+  - type: Sprite
+    sprite: _Cataclysm14/Clothing/Head/Hats/hat_beanie_any.rsi
+    color: "#3B3B3B"
+  - type: Clothing
+    sprite: _Cataclysm14/Clothing/Head/Hats/hat_beanie_any.rsi
+    clothingVisuals:
+      head:
+      - state: equipped-HELMET
+        color: "#3B3B3B"
+  - type: Item
+    shape:
+    - 0,0,0,1
+    storedScale: 2
+    storedOffset: 0,3
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#3B3B3B"
+      right:
+      - state: inhand-right
+        color: "#3B3B3B"
+
+- type: entity
+  id: BF14ClothingOuterCoatJacketLettermanBrown
+  parent: ClothingOuterStorageBase
+  name: brown letterman jacket
+  description: Where is your lacrosse stick?
+  components:
+  - type: Sprite
+    sprite: _NF/Clothing/OuterClothing/Coats/jacket_letterman_brown.rsi
+  - type: Clothing
+    sprite: _NF/Clothing/OuterClothing/Coats/jacket_letterman_brown.rsi
+  - type: PhysicalComposition
+    materialComposition:
+      Cloth: 200
+      Durathread: 100
+  - type: Butcherable
+    butcheringType: Knife
+    spawned:
+    - id: MaterialCloth1
+      amount: 3
+    - id: MaterialDurathread1
+      amount: 1
