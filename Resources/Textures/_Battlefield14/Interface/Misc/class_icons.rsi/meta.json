@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-NC-SA-4.0",
-  "copyright": "Made by JoeHammad; reduced to the six team role icons",
+  "copyright": "Made by JoeHammad; team and SWAT role icons from Battlefield14 at 12cc6629d25b9a067df2d8b5bdc45aa08f1819dc",
   "size": {
     "x": 8,
     "y": 8
@@ -24,6 +24,15 @@
     },
     {
       "name": "pactspecialforces"
+    },
+    {
+      "name": "indcaptain"
+    },
+    {
+      "name": "indsquadleader"
+    },
+    {
+      "name": "indinfantry"
     }
   ]
 }
