@@ -1,8 +1,10 @@
 # Battlefield14 integration and source comparison
 
-Snapshot: Klovnstation master `3a5f79555da0cf9ea588b64703b184ce1a7e4fad`; Battlefield14 source main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`; local repository origin master `24ca46ad5d`. Merge `b183ca08a4c99a5706ecb455ab57663eabcef2a6` incorporates Klovnstation PR #744 and its generated changelog. The post-merge DebugOpt build succeeded with zero errors and the two focused Turbine map tests passed; these checks do not establish full merge or feature parity.
+Baseline snapshot: Klovnstation master `3a5f79555da0cf9ea588b64703b184ce1a7e4fad`; Battlefield14 source main `12cc6629d25b9a067df2d8b5bdc45aa08f1819dc`; local repository origin master `24ca46ad5d`. Merge `b183ca08a4c99a5706ecb455ab57663eabcef2a6` incorporates Klovnstation PR #744 and its generated changelog. The post-merge DebugOpt build succeeded with zero errors and the two focused Turbine map tests passed; these checks do not establish full merge or feature parity.
 
 Since the preceding snapshot, the KOTH grace announcer, tabletop computer construction, Turbine map, objective round configuration and linked caves were added in `fe8dd68054`, `6dba6c6021`, `0fd7a22890`, `ee16134cee`, `354e910661`, `042ff1a548` and `1dec4e8fd9`. The game ticker test verifies station ownership, six jobs, the 300-ticket manager, map pool and lower Z-level. Separate focused checks cover the announcer sequence and a tabletop board conversion. A complete played round, respawn behavior, travel between levels and original announcement audio remain unverified or unrestored; the caves use a local bedrock texture. The Frontier bounty component on the mapped gunnery server is not ported. These ports do not close the source PR or commit audit below.
+
+The subsequent upstream merge `c57de1c4b7` incorporates Klovnstation master `bb63f8dcfbefb7dec091acf0d8b477bf0d20b407`. Conflicting AR2 belt-box art was retained as separate BF14 and Klovnstation variants; the shared projectile manifest keeps the BF14 states and the upstream pulse state. The DebugOpt solution built with zero errors and 4,278 warnings, and five focused BF14 weapon-case, loadout, loot and armor checks passed.
 
 ## Existing local work
 
