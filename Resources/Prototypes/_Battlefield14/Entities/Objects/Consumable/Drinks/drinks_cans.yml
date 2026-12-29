@@ -1,0 +1,18 @@
+- type: entity
+  id: BF14DrinkMonsterCanWhite
+  parent: DrinkCanBaseFull
+  name: white Monster can
+  description: A can of a widely known energy drink.
+  components:
+  - type: Solution
+    solution:
+      maxVol: 35
+      reagents:
+      - ReagentId: BF14MonsterWhite
+        Quantity: 35
+  - type: Tag
+    tags: [ Cola, DrinkCan, Recyclable ]
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Consumable/Drinks/whitemonster.rsi
+  - type: Item
+    sprite: _Battlefield14/Objects/Consumable/Drinks/whitemonster.rsi
