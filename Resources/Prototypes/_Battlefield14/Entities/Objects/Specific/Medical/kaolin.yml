@@ -1,0 +1,39 @@
+- type: entity
+  parent: BaseFoodCondiment
+  id: BF14FoodCondimentPacketKaolin
+  name: hemostatic kaolin powder packet
+  description: Hemostatic powder. Do not eat; sprinkle on a wound.
+  components:
+  - type: Item
+    size: Tiny
+  - type: Openable
+    sound:
+      collection: packetOpenSounds
+  - type: Spillable
+    solution: food
+  - type: Solution
+    solution:
+      maxVol: 30
+      reagents:
+      - ReagentId: BF14Kaolin
+        Quantity: 30
+  - type: SolutionTransfer
+    maxTransferAmount: 20
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Specific/Medical/kaolin.rsi
+    state: caoline
+  - type: Icon
+    sprite: _Battlefield14/Objects/Specific/Medical/kaolin.rsi
+    state: caoline
+  - type: PhysicalComposition
+    materialComposition:
+      Plastic: 50
+  - type: Tag
+    tags: [ Packet ]
+  - type: Appearance
+  - type: MeleeWeapon
+    soundNoDamage:
+      path: /Audio/Effects/packetrip.ogg
+    damage:
+      types:
+        Blunt: 0

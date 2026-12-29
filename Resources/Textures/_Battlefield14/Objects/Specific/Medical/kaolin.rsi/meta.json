@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "caoline state from VXS14 medical.rsi, Battlefield14 revision 12cc6629d25b9a067df2d8b5bdc45aa08f1819dc; original metadata credits LogDog for VXS14, PoorMansDreams, CEV-Eris and tgstation: https://github.com/PunishedJoe/Battlefield14/tree/12cc6629d25b9a067df2d8b5bdc45aa08f1819dc/Resources/Textures/_VXS14/Objects/Medical/medical.rsi",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "caoline"
+    }
+  ]
+}

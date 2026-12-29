@@ -1,0 +1,34 @@
+- type: reagent
+  id: BF14Kaolin
+  name: bf14-reagent-name-kaolin
+  group: Medicine
+  desc: bf14-reagent-desc-kaolin
+  physicalDesc: reagent-physical-desc-powdery
+  flavor: earthy
+  color: "#ffd7a8"
+  metabolisms:
+    Bloodstream: # The source Medicine metabolism maps to Klovnstation's bloodstream stage.
+      metabolismRate: 0.1
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: -0.5
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 5.5
+        damage:
+          types:
+            Poison: 1
+      - !type:ChemVomit
+        conditions:
+        - !type:ReagentThreshold
+          min: 10
+        probability: 0.02
+  reactiveEffects:
+    Acidic:
+      methods: [ Touch ]
+      effects:
+      - !type:ModifyBleed
+        amount: -4
