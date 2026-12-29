@@ -1,0 +1,59 @@
+#region US
+
+- type: entity
+  parent: ClothingHelmetCoverBase
+  id: BF14ClothingHelmetCoverMarpatWoodland
+  name: MARPAT woodland helmet cover
+  description: A woodland digital camouflage helmet cover for your tactical fashion, designed to fit over a lowcut ACH helmet.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/HelmetCover/marpat_woodland.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/HelmetCover/marpat_woodland.rsi
+    clothingVisuals:
+      helmetcover:
+      - state: equipped-HELMETCOVER
+
+- type: entity
+  parent: BF14ClothingHelmetCoverMarpatWoodland
+  id: BF14ClothingHelmetCoverM81Urban
+  name: M81 urban helmet cover
+  description: An urban camouflage helmet cover for your tactical fashion, designed to fit over a lowcut PASGT helmet.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/HelmetCover/m81_urban.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/HelmetCover/m81_urban.rsi
+    clothingVisuals:
+      helmetcover:
+      - state: equipped-HELMETCOVER
+
+- type: entity
+  parent: BF14ClothingHelmetCoverM81Urban
+  id: BF14ClothingHelmetCoverM81Woodland
+  name: M81 woodland helmet cover
+  description: A woodland camouflage helmet cover for your tactical fashion, designed to fit over a lowcut PASGT helmet.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/HelmetCover/m81_woodland.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/HelmetCover/m81_woodland.rsi
+    clothingVisuals:
+      helmetcover:
+      - state: equipped-HELMETCOVER
+
+#region RU
+
+- type: entity
+  parent: BF14ClothingHelmetCoverMarpatWoodland
+  id: BF14ClothingHelmetCoverRUDigitalRed
+  name: red digital helmet cover
+  description: A red digital camouflage helmet cover for your tactical fashion needs.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/HelmetCover/digital_red.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/HelmetCover/digital_red.rsi
+    clothingVisuals:
+      helmetcover:
+      - state: equipped-HELMETCOVER
