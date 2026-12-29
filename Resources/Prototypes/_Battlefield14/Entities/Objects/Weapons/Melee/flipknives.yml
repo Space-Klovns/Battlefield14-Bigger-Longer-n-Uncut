@@ -8,7 +8,7 @@
     sprite: _Battlefield14/Objects/Weapons/Melee/Knives/flip.rsi
     layers:
     - state: switchblade_off
-      map: ["enum.ToggleVisuals.Layer"]
+      map: ["enum.ToggleableVisuals.Layer"]
   - type: Item
     sprite: _Battlefield14/Objects/Weapons/Melee/Knives/flip.rsi
     heldPrefix: off
@@ -55,8 +55,8 @@
   - type: Appearance
   - type: GenericVisualizer
     visuals:
-      enum.ToggleVisuals.Toggled:
-        enum.ToggleVisuals.Layer:
+      enum.ToggleableVisuals.Enabled:
+        enum.ToggleableVisuals.Layer:
           True: {state: switchblade_on}
           False: {state: switchblade_off}
   - type: StaticPrice
@@ -79,7 +79,7 @@
   - type: Sprite
     layers:
     - state: tacticool-hardware-closed
-      map: ["enum.ToggleVisuals.Layer"]
+      map: ["enum.ToggleableVisuals.Layer"]
     - state: tacticool-handle
       map: ["overlay"]
   - type: MeleeWeapon
@@ -89,8 +89,8 @@
         Blunt: 2
   - type: GenericVisualizer
     visuals:
-      enum.ToggleVisuals.Toggled:
-        enum.ToggleVisuals.Layer:
+      enum.ToggleableVisuals.Enabled:
+        enum.ToggleableVisuals.Layer:
           True: {state: tacticool-hardware}
           False: {state: tacticool-hardware-closed}
   - type: RandomSprite
