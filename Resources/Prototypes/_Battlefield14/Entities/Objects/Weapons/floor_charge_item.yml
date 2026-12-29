@@ -1,0 +1,22 @@
+- type: entity
+  id: BF14FloorChargeItem
+  parent: BaseItem
+  name: floor charge
+  description: A charge for breaching floors and roofs.
+  suffix: Disarmed, Placeable
+  components:
+  - type: Sprite
+    drawdepth: Items
+    sprite: _Civ14/Objects/grenade.rsi
+    state: plastic-explosive0
+  - type: Item
+    size: Small
+    storedSprite:
+      sprite: _Civ14/Objects/grenade.rsi
+      state: plastic-explosive1
+  - type: SpawnAfterInteract
+    prototype: BF14FloorCharge
+    doAfter: 2
+    removeOnInteract: true
+  - type: Tag
+    tags: [ BF14BreachingCharge ]

@@ -1,0 +1,93 @@
+- type: entity
+  id: BF14FUBAR
+  parent: BaseItem
+  name: FUBAR
+  description: A heavy breaching bar for prying doors and unanchoring equipment.
+  components:
+  - type: Sprite
+    sprite: _NF/Objects/Tools/maintenance-jack.rsi
+    state: icon
+  - type: Item
+    size: Huge
+    sprite: _NF/Objects/Tools/maintenance-jack.rsi
+  - type: MeleeWeapon
+    heavyStaminaCost: 20
+    wideAnimationRotation: -90
+    swingLeft: true
+    attackRate: 0.6
+    damage:
+      types:
+        Blunt: 10
+        Structural: 5
+    soundHit:
+      collection: MetalThud
+  - type: Wieldable
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Blunt: 35
+        Structural: 95
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 200
+  - type: Clothing
+    sprite: _NF/Objects/Tools/maintenance-jack.rsi
+    quickEquip: false
+    slots: [ back, suitStorage, SUITSTORAGE2 ]
+    clothingVisuals:
+      suitstorage2:
+      - state: equipped-BACKPACK
+  - type: ToolTileCompatible
+  - type: Tool
+    qualities: [ Prying, Anchoring ]
+    speedModifier: 1.2
+    useSound: /Audio/Items/crowbar.ogg
+  - type: Prying
+    useSound: /Audio/Items/crowbar.ogg
+    pryPowered: true
+  - type: UseDelay
+    delay: 1
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Items/crowbar_drop.ogg
+      params:
+        volume: 2
+
+- type: entity
+  id: BF14Boltcutters
+  parent: Wirecutter
+  name: boltcutters
+  description: Heavy cutters for breaching wire and obstacles.
+  components:
+  - type: Item
+    size: Large
+    shape:
+    - 0,0,0,3
+  - type: Clothing
+    quickEquip: false
+    slots: [ SUITSTORAGE2 ]
+  - type: MeleeWeapon
+    wideAnimationRotation: 180
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: Tool
+    qualities: [ Cutting ]
+    speedModifier: 2
+    useSound:
+      path: /Audio/Items/wirecutter.ogg
+  - type: ToolTileCompatible
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 200
+  - type: Wieldable
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Blunt: 15
+        Structural: 10
+  - type: StaticPrice
+    price: 80
