@@ -1,0 +1,62 @@
+- type: entity
+  id: BF14ClothingArmbandStationMap
+  parent: [BaseItem, ClothingSlotBase]
+  name: wrist-mounted station map
+  description: A portable map mounted on the wrist.
+  components:
+  - type: Item
+    size: Normal
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Accessories/wristmap.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Accessories/wristmap.rsi
+    slots: [ ARMBANDLEFT, ARMBANDRIGHT ]
+    clothingVisuals:
+      leftarmband:
+      - state: equipped-ARMBANDLEFT
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT
+  - type: StationMap
+  - type: ActivatableUI
+    key: enum.StationMapUiKey.Key
+    singleUser: true
+  - type: UserInterface
+    interfaces:
+      enum.StationMapUiKey.Key:
+        type: StationMapBoundUserInterface
+
+- type: entity
+  id: BF14ClothingArmbandCasioF91W
+  parent: [BaseItem, ClothingSlotBase, BaseFoldable]
+  name: Casio F91W
+  description: A reliable classic watch seen in offices and on battlefields.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Accessories/CasioWatch.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Accessories/CasioWatch.rsi
+    slots: [ ARMBANDLEFT, ARMBANDRIGHT ]
+    clothingVisuals:
+      leftarmband:
+      - state: equipped-ARMBAND
+      rightarmband:
+      - state: equipped-ARMBAND
+  - type: Foldable
+    canFoldInsideContainer: true
+    unfoldVerbText: fold-flip-verb
+    foldVerbText: fold-flip-verb
+  - type: FoldableClothing
+    foldedEquippedPrefix: flipped
+    foldedHeldPrefix: flipped
+
+- type: entity
+  id: BF14Wristwatch
+  parent: Wristwatch
+  components:
+  - type: Clothing
+    slots: [ ARMBANDLEFT, ARMBANDRIGHT ]
+    clothingVisuals:
+      leftarmband:
+      - state: equipped-HAND
+      rightarmband:
+      - state: equipped-HAND

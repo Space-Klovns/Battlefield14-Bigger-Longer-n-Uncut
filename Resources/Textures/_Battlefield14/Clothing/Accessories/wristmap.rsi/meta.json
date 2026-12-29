@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Icon taken from baystation 12 edited by AveriV2, equipped sprites by JoeHammad edited by AveriV2; taken from Battlefield14 at 12cc6629d25b9a067df2d8b5bdc45aa08f1819dc",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "equipped-ARMBANDRIGHT",
+      "directions": 4
+    },
+    {
+      "name": "equipped-ARMBANDLEFT",
+      "directions": 4
+    },
+    {
+      "name": "icon"
+    }
+  ]
+}
