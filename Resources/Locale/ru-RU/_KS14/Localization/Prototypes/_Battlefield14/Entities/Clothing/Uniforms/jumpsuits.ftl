@@ -18,7 +18,3 @@ ent-BF14ClothingUniformJumpsuitUtilityCrewblackSec = чёрная рабочая
 ent-BF14ClothingUniformJumpsuitUSPD = форма американской полиции
     .desc = Её носят стражи закона по всем Соединённым Штатам.
 
-# Resources\Prototypes\_Battlefield14\Entities\Clothing\Uniforms\jumpsuits.yml
-ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM = белая форма бойца
-    .desc = Несъёмный опознавательный костюм.
-    .suffix = Несъёмная

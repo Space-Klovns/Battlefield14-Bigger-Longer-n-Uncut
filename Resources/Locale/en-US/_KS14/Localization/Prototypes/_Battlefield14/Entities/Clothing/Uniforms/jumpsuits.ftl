@@ -18,7 +18,3 @@ ent-BF14ClothingUniformJumpsuitUtilityCrewblackSec = black security utility unif
 ent-BF14ClothingUniformJumpsuitUSPD = american police uniform
     .desc = Used by enforcers of the law across the United States.
 
-# Resources\Prototypes\_Battlefield14\Entities\Clothing\Uniforms\jumpsuits.yml
-ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM = white goon uniform
-    .desc = unremovable identification suit
-    .suffix = Unremoveable

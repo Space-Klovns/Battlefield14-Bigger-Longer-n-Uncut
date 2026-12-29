@@ -1,5 +1,6 @@
 ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM = белая форма бойца
     .desc = Опознавательная форма, которую нельзя снять.
+    .suffix = Несъёмная
 ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM = синяя форма бойца
     .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM.desc }
 ent-BF14ClothingUniformJumpsuitMilitaryColorBlueReconTDM = { ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM }

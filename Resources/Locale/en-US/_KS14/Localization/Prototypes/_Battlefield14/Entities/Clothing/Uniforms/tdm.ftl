@@ -1,5 +1,6 @@
 ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM = white goon uniform
     .desc = An identification uniform that cannot be removed.
+    .suffix = Unremoveable
 ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM = blue goon uniform
     .desc = { ent-BF14ClothingUniformJumpsuitMilitaryColorWhiteTDM.desc }
 ent-BF14ClothingUniformJumpsuitMilitaryColorBlueReconTDM = { ent-BF14ClothingUniformJumpsuitMilitaryColorBlueTDM }
