@@ -1,4 +1,5 @@
 bf14-loadout-group-longarm = Primary weapon
+bf14-loadout-group-sidearm = Sidearm
 bf14-loadout-group-backpack = Backpack
 bf14-loadout-group-gloves = Gloves
 bf14-loadout-group-eyewear = Ballistic eyewear

@@ -11,6 +11,8 @@
   id: JobUSPDSWATSquadLeader
 - type: playTimeTracker
   id: JobUSPDSWATLieutenant
+- type: playTimeTracker
+  id: JobUSMCSquadLeader
 
 - type: job
   id: USPDSWATOfficer
