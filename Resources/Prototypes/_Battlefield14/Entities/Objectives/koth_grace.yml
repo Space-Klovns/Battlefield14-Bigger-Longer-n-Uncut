@@ -67,3 +67,25 @@
     delay: 6
   - type: BF14GraceAnnouncement
     message: bf14-grace-announcement-end
+
+- type: entity
+  id: GracePeriodAnnouncerSpawner5SWAT
+  parent: BF14GracePeriodAnnouncerBase
+  name: grace period announcer spawner
+  suffix: 5 minutes, SWAT
+  components:
+  - type: TimerTrigger
+    delay: 300
+  - type: SpawnOnTrigger
+    proto: BF14GracePeriodAnnouncerSWAT
+
+- type: entity
+  id: BF14GracePeriodAnnouncerSWAT
+  parent: BF14GracePeriodAnnouncerBase
+  name: SWAT grace period announcer
+  suffix: DO NOT MAP
+  components:
+  - type: TimerTrigger
+    delay: 6
+  - type: BF14GraceAnnouncement
+    message: bf14-grace-announcement-swat
