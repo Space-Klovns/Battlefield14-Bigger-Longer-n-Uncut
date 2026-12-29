@@ -66,7 +66,9 @@ public sealed partial class CMAutomatedVendorBui : BoundUserInterface
                             entitySprites.AllLayers.FirstOrDefault() is { } firstLayer) // KS14: prototype sprites have no built layers
                             uiEntry.Texture.Modulate = firstLayer.Color;
 
-                        uiEntry.Panel.Button.Label.Text = entry.Name?.Replace("\\n", "\n") ?? entity.Name;
+                        uiEntry.Panel.Button.Label.Text = entry.Name is { } entryName /* KS14: localize vendor entry overrides */
+                            ? KsResolveName(entryName).Replace("\\n", "\n")
+                            : entity.Name;
 
                         var name = entity.Name;
                         var color = CMAutomatedVendorPanel.DefaultColor;
