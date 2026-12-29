@@ -132,7 +132,8 @@ public sealed partial class GasTileVisibleGasOverlay : Overlay
             overlayQuery,
             xformQuery,
             _xformSys,
-            _entManager.System<GasTileOverlaySystem>() /* KS14: added */);
+            _entManager.System<GasTileOverlaySystem>() /* KS14: added */,
+            args.Viewport.Eye /* KS14: added */);
 
         var mapUid = _mapSystem.GetMapOrInvalid(args.MapId);
 
@@ -156,7 +157,7 @@ public sealed partial class GasTileVisibleGasOverlay : Overlay
                     ShaderInstance shader,
                     EntityQuery<GasTileOverlayComponent> overlayQuery,
                     EntityQuery<TransformComponent> xformQuery,
-                    SharedTransformSystem xformSys, GasTileOverlaySystem ksFadeSystem /* KS14: added */) state) =>
+                    SharedTransformSystem xformSys, GasTileOverlaySystem ksFadeSystem /* KS14: added */, Robust.Shared.Graphics.IEye? ksEye /* KS14: added */) state) =>
             {
                 if (!state.overlayQuery.TryGetComponent(uid, out var comp) ||
                     !state.xformQuery.TryGetComponent(uid, out var gridXform))
@@ -178,6 +179,7 @@ public sealed partial class GasTileVisibleGasOverlay : Overlay
                 // by chunk, even though its currently slower.
 
                 state.drawHandle.UseShader(null);
+                if (state.ksFadeSystem.KsTryDrawAsHaze(state.drawHandle, (uid, comp), floatBounds, state.frames, state.frameCounter, state.ksEye)) return true; // KS14: gas drawn as haze, without edges between tiles
                 foreach (var chunk in comp.Chunks.Values)
                 {
                     // KS14 start: chunks mid-blend are drawn separately
