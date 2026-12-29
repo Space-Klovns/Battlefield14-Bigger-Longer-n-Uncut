@@ -1,0 +1,13 @@
+- type: tool
+  id: Digging
+  name: tool-quality-digging-name
+  toolName: tool-quality-digging-tool-name
+  spawn: BF14EntrenchingTool
+  icon: { sprite: _NF/Objects/Tools/cm-shovel.rsi, state: icon }
+
+- type: tool
+  id: Hammering
+  name: bf14-tool-quality-hammering-name
+  toolName: bf14-tool-quality-hammering-tool-name
+  spawn: BF14EntrenchingTool
+  icon: { sprite: _NF/Objects/Tools/cm-shovel.rsi, state: icon }
