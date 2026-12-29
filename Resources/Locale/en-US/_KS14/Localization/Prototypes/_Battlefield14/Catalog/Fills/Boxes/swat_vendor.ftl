@@ -1,0 +1,12 @@
+ent-BF14BoxGrenadesM58 = box of M58 CS gas grenades
+    .desc = A box of M58 CS gas grenades.
+ent-BF14BoxGrenadesM84 = box of M84 flashbang grenades
+    .desc = A box of M84 flashbang grenades.
+ent-BF14BoxGrenadesM18 = box of M18 smoke grenades
+    .desc = A box of M18 smoke grenades.
+ent-BF14BoxBreachingCharges = box of breaching charges
+    .desc = A box of breaching charges.
+ent-BF14BoxIFFNATOBlue = box of blue IFF identifiers
+    .desc = A box of blue NATO IFF identifiers.
+ent-BF14BoxIFFNATOGreen = box of green IFF identifiers
+    .desc = A box of green NATO IFF identifiers.

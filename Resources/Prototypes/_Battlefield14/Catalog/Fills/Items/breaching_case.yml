@@ -1,0 +1,14 @@
+- type: entity
+  id: BF14WeaponCaseLongBreaching
+  parent: BF14WeaponCaseLong
+  suffix: Breaching
+  components:
+  - type: Storage
+    whitelist:
+      components: [ Gun, BallisticAmmoProvider, Projectile, CartridgeAmmo, PowerCell, MeleeWeapon, Blocking ]
+      tags: [ Cartridge, BF14BreachingCharge ]
+  - type: StorageFill
+    contents:
+    - id: BF14FUBAR
+    - id: BF14Boltcutters
+    - id: BF14FloorChargeItem

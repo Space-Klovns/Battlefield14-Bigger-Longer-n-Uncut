@@ -1,0 +1,85 @@
+- type: entity
+  id: BF14BoxGrenadesM58
+  parent: BoxMagazine
+  name: box of M58 CS gas grenades
+  description: A box of M58 CS gas grenades.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,3,3
+  - type: StorageFill
+    contents:
+    - id: BF14SmokeCSGrenadeUSM58
+      amount: 8
+  - type: Sprite
+    layers:
+    - state: box_security
+    - state: flashbang
+
+- type: entity
+  id: BF14BoxGrenadesM84
+  parent: BF14BoxGrenadesM58
+  name: box of M84 flashbang grenades
+  description: A box of M84 flashbang grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14FlashbangGrenadeUSM84
+      amount: 8
+
+- type: entity
+  id: BF14BoxGrenadesM18
+  parent: BF14BoxGrenadesM58
+  name: box of M18 smoke grenades
+  description: A box of M18 smoke grenades.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14SmokeGrenadeUSM18
+      amount: 8
+
+- type: entity
+  id: BF14BoxBreachingCharges
+  parent: BoxMagazine
+  name: box of breaching charges
+  description: A box of breaching charges.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,3,3
+  - type: StorageFill
+    contents:
+    - id: BF14BreachingCharge
+      amount: 4
+
+- type: entity
+  id: BF14BoxIFFNATOBlue
+  parent: BoxMagazine
+  name: box of blue IFF identifiers
+  description: A box of blue NATO IFF identifiers.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,3,3
+  - type: StorageFill
+    contents:
+    - id: BF14EncryptionKeyAlpha
+      amount: 4
+    - id: BF14ClothingNeckIFFtapeBlue
+      amount: 4
+  - type: Sprite
+    layers:
+    - state: box_security
+
+- type: entity
+  id: BF14BoxIFFNATOGreen
+  parent: BF14BoxIFFNATOBlue
+  name: box of green IFF identifiers
+  description: A box of green NATO IFF identifiers.
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14EncryptionKeyCharlie
+      amount: 4
+    - id: BF14ClothingNeckIFFtapeGreen
+      amount: 4

@@ -1,0 +1,16 @@
+- type: entity
+  id: BF14CrateSecgearNATOFilledM320SWAT
+  parent: CrateSecgear
+  name: M320 crate
+  description: A secure crate with an M320 launcher and specialty ammunition.
+  suffix: Filled, M320, SWAT
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: BF14WeaponGrenadeLauncherUSM320
+        - id: BF14BoxMagazine40x46ChemicalSmoke
+        - id: BF14BoxMagazine40x46mmIllumination
+  - type: AccessReader
+    access: [[ BF14NATOCommon ]]
