@@ -3,5 +3,7 @@ bf14-loadout-group-backpack = Backpack
 bf14-loadout-group-gloves = Gloves
 bf14-loadout-group-eyewear = Ballistic eyewear
 bf14-loadout-group-mask = Face covering
+bf14-loadout-group-misc = Miscellaneous equipment
+bf14-loadout-group-map = Map
 bf14-loadout-group-webbing = Webbing
 bf14-loadout-group-wallet = Wallet
