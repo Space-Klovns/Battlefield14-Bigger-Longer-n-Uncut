@@ -1,0 +1,11 @@
+- type: entity
+  id: SpawnPointCivilianRUEMT
+  parent: SpawnPointJobBase
+  name: civilian paramedic spawn
+  components:
+  - type: SpawnPoint
+    job_id: CivilianRUEMT
+  - type: Sprite
+    layers:
+    - state: green
+    - state: paramedic

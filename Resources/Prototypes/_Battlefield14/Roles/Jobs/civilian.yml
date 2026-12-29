@@ -1,0 +1,30 @@
+- type: department
+  id: BF14Civilian
+  name: bf14-department-civilian
+  description: bf14-department-civilian-description
+  color: "#9FED58"
+  weight: 1
+  roles: [ CivilianRUEMT ]
+
+- type: playTimeTracker
+  id: JobCivilianRUEMT
+
+- type: job
+  id: CivilianRUEMT
+  name: bf14-job-civilian-paramedic
+  description: bf14-job-civilian-paramedic-description
+  playTimeTracker: JobCivilianRUEMT
+  displayWeight: 10
+  startingGear: BF14CivilianRUEMTGear
+  alwaysUseSpawner: true
+  icon: JobIconParamedic
+  access: [ Maintenance, Medical ]
+  special:
+  - !type:KsLanguageAddSpecial
+    speaks: [ BF14LangRed, BF14LangBlue ]
+
+- type: startingGear
+  id: BF14CivilianRUEMTGear
+  equipment:
+    id: ParamedicIDCard
+    belt: BF14ClothingBeltMedicalEMTFilledBasic

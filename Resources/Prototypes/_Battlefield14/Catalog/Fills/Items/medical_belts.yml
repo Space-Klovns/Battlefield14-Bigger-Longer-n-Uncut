@@ -1,0 +1,48 @@
+- type: entity
+  id: BF14ClothingBeltMedicalEMTFilledBasic
+  parent: ClothingBeltMedicalEMT
+  suffix: Filled, BF14, Basic
+  components:
+  - type: Storage
+    grid:
+    - 0,0,9,1
+    whitelist:
+      tags:
+      - Wrench
+      - Bottle
+      - Spray
+      - Brutepack
+      - Bloodpack
+      - Gauze
+      - Ointment
+      - Tourniquet
+      - CigPack
+      - PillCanister
+      - Radio
+      - DiscreteHealthAnalyzer
+      - SurgeryTool
+      - Dropper
+      - GlassBeaker
+      - Packet
+      - BF14Tourniquet
+      - BF14Syrette
+      - BF14MedicationBox
+      - BF14BlisterPack
+      components:
+      - Injector
+      - Pill
+      - HandLabeler
+  - type: StorageFill
+    contents:
+    - id: HandheldHealthAnalyzer
+    - id: BF14GauzePacket
+    - id: BF14DressingPacket
+    - id: BF14Ointment
+    - id: BF14MedicationBoxPillsBicaridine
+    - id: BF14MedicationBoxPillsKelotane
+    - id: BF14MedicationBoxPillsTricordrazine
+    - id: SyringeSaline
+    - id: SyringeInaprovaline
+    - id: BF14FoodCondimentPacketKaolin
+    - id: BF14Tourniquet
+      amount: 2

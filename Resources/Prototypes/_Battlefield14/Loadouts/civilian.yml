@@ -82,3 +82,7 @@
   minLimit: 0
   maxLimit: 2
   loadouts: [ BF14CivilianIFFFlashcard, BF14SWATBinoculars, BF14SWATMonsterWhite, BF14CivilianGreenGlowsticks, BF14SWATBible, BF14SWATCalculator, BF14SWATMREFlask, BF14SWATCasioWatch, BF14CivilianGoldWatch ]
+
+- type: roleLoadout
+  id: JobCivilianRUEMT
+  groups: [ BF14CivilianEMTUniform, BF14CivilianEMTOuter, BF14SWATGloves, BF14CivilianShoes, BF14CivilianMiscItems, BF14TDMWallet ]
