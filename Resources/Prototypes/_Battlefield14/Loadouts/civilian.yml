@@ -59,3 +59,26 @@
   minLimit: 1
   maxLimit: 1
   loadouts: [ BF14CivilianShoesBlack, BF14CivilianShoesBrown, BF14CivilianShoesWorkboots ]
+
+- type: loadout
+  id: BF14CivilianIFFFlashcard
+  storage:
+    back: [ BF14IdentificationFlashcardIND ]
+
+# The source group names this choice but has no corresponding loadout definition.
+- type: loadout
+  id: BF14CivilianGreenGlowsticks
+  storage:
+    back: [ BF14PouchFlaresFilledGlowsticksGreen ]
+
+- type: loadout
+  id: BF14CivilianGoldWatch
+  equipment:
+    leftarmband: BF14WristwatchGold
+
+- type: loadoutGroup
+  id: BF14CivilianMiscItems
+  name: bf14-loadout-group-misc
+  minLimit: 0
+  maxLimit: 2
+  loadouts: [ BF14CivilianIFFFlashcard, BF14SWATBinoculars, BF14SWATMonsterWhite, BF14CivilianGreenGlowsticks, BF14SWATBible, BF14SWATCalculator, BF14SWATMREFlask, BF14SWATCasioWatch, BF14CivilianGoldWatch ]

@@ -60,3 +60,15 @@
       - state: equipped-HAND
       rightarmband:
       - state: equipped-HAND
+
+- type: entity
+  id: BF14WristwatchGold
+  parent: WristwatchGold
+  components:
+  - type: Clothing
+    slots: [ ARMBANDLEFT, ARMBANDRIGHT ]
+    clothingVisuals:
+      leftarmband:
+      - state: equipped-HAND
+      rightarmband:
+      - state: equipped-HAND
