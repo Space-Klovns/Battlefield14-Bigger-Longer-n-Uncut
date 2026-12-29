@@ -1,0 +1,19 @@
+- type: entity
+  id: BF14SignTresspass
+  parent: BaseSign
+  name: no trespassing sign
+  description: A sign indicating that the public is not permitted beyond this point.
+  components:
+  - type: Sprite
+    sprite: _Civ14/Objects/decals.rsi
+    state: trespass
+
+- type: entity
+  id: BF14SignCrossGreen
+  parent: BaseSign
+  name: green cross sign
+  description: A sign indicating a medical presence.
+  components:
+  - type: Sprite
+    sprite: _Civ14/Objects/decals.rsi
+    state: greencross
