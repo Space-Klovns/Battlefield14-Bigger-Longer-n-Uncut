@@ -109,22 +109,33 @@
 #      faction: Nato
 #      factionName: "the United States Space Force"
 #
-#- type: entity
-#  parent: [ ClothingUniformJumpsuitCombatSuitUrbanWhite , BF14ClothingUniformBaseNATO ]
-#  id: BF14ClothingUniformJumpsuitCamoUSM81Urban
-#  name: M81 urban BDU
-#  description: A recolour of M81 woodland to blend in better to urban areas.
-#  components:
-#  - type: Sprite
-#    sprite: _Mono/Clothing/Uniforms/Jumpsuit/combat-suits/white_urban.rsi
-#  - type: Clothing
-#    sprite: _Mono/Clothing/Uniforms/Jumpsuit/combat-suits/white_urban.rsi
+- type: entity
+  parent: BF14ClothingUniformBaseNATO
+  id: BF14ClothingUniformJumpsuitCamoUSM81Urban
+  name: M81 urban BDU
+  description: A recolour of M81 woodland to blend in better to urban areas.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/m81_urban.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/m81_urban.rsi
 #  - type: ClothingGrantComponent
 #    component:
 #    - type: GameFactionMember
 #      faction: Nato
 #      factionName: "the National Guard"
-#
+
+- type: entity
+  parent: BF14ClothingUniformJumpsuitCamoUSM81Urban
+  id: BF14ClothingUniformJumpsuitCamoUSM81Woodland
+  name: M81 woodland BDU
+  description: A recolour of M81 woodland to blend in better to woodland areas.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/m81_woodland.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/m81_woodland.rsi
+
 #- type: entity
 #  parent: BF14ClothingUniformJumpsuitCamoUSM81Urban
 #  id: BF14ClothingUniformJumpsuitCamoUSM81UrbanHECU
@@ -244,23 +255,22 @@
 #      faction: Warpact
 #      factionName: "the Russian Aerospace Forces"
 #
-#- type: entity
-#  parent: [ ClothingUniformJumpsuitCombatSuitUrbanWhite , BF14ClothingUniformBasePACT ]
-#  id: BF14ClothingUniformJumpsuitCamoRUDigitalRed
-#  name: red digital camo BDU
-#  suffix: BF14 USE THIS
-#  description: A modern symbol of Russian irredentism, known for its widespread use during the 3 hour long battle of Warsaw.
-#  components:
-#  - type: Sprite
-#    sprite: _Mono/Clothing/Uniforms/Jumpsuit/combat-suits/Digital/digital_red.rsi
-#  - type: Clothing
-#    sprite: _Mono/Clothing/Uniforms/Jumpsuit/combat-suits/Digital/digital_red.rsi
+- type: entity
+  parent: BF14ClothingUniformBasePACT
+  id: BF14ClothingUniformJumpsuitCamoRUDigitalRed
+  name: red digital camo BDU
+  description: A modern symbol of Russian irredentism, known for its widespread use during the 3 hour long battle of Warsaw.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/digital_red.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Uniforms/Jumpsuit/digital_red.rsi
 #  - type: ClothingGrantComponent
 #    component:
 #    - type: GameFactionMember
 #      faction: Warpact
 #      factionName: "the VDV"
-#
+
 - type: entity
   parent: BF14ClothingUniformBasePACT
   id: BF14ClothingUniformJumpsuitRUOMON
