@@ -11,8 +11,8 @@
         Piercing: 150
         Structural: 30
       percentilePenetration:
-        Piercing: 0.8
-        Structural: 0.8
+        Piercing: 0.3
+        Structural: 0.3
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/TGMC.rsi
     layers:

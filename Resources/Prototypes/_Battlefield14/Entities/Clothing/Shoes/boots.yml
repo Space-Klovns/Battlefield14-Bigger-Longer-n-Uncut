@@ -3,6 +3,7 @@
   id: BF14ClothingShoesBootsCombat
   name: combat boots
   description: Robust combat boots for combat scenarios or combat situations. All combat, all the time.
+  suffix: BF14
   components:
   - type: Sprite
     sprite: _Battlefield14/Clothing/Shoes/Boots/combat.rsi

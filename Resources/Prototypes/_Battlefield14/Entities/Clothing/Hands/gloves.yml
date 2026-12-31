@@ -1,6 +1,7 @@
 - type: entity
   parent: ClothingHandsGlovesCombat
   id: BF14ClothingHandsGlovesCombat
+  suffix: BF14
   components:
   - type: Sprite
     sprite: _Battlefield14/Clothing/Hands/Gloves/combat.rsi
