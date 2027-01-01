@@ -42,11 +42,12 @@
     sprintModifier: 0.5
   - type: HeldSpeedModifier
 
-#region 12.7mm M5 Browning
+#region 12.7x99mm M5 Browning
 - type: entity
   id: BF14Cartridge127x99
   name: cartridge (12.7x99mm)
   parent: BaseCartridge
+  suffix: BF14
   components:
   - type: Tag
     tags:
@@ -56,7 +57,7 @@
     proto: BF14Bullet127x99
     muzzleFlash: BF14MuzzleFlashEffectLargeRifle
   - type: Sprite
-    sprite: Objects/Weapons/Guns/Ammunition/Casings/large_casing.rsi
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/12.7x99.rsi
     layers:
     - state: base
       map: ["enum.AmmoVisualLayers.Base"]
