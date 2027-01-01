@@ -41,7 +41,7 @@
   flatReductions:
     Blunt: 5
     Slash: 5
-    Piercing: 5
+    Piercing: 10
     Heat: 5
     Structural: 5
 
@@ -56,7 +56,7 @@
   flatReductions:
     Blunt: 5
     Slash: 5
-    Piercing: 5
+    Piercing: 10
     Heat: 5
     Structural: 5
 
@@ -69,7 +69,7 @@
   flatReductions:
     Blunt: 5
     Slash: 5
-    Piercing: 5
+    Piercing: 10
     Heat: 3
 
 - type: damageModifierSet
@@ -83,7 +83,7 @@
   flatReductions:
     Blunt: 5
     Slash: 5
-    Piercing: 5
+    Piercing: 10
     Heat: 3
     Structural: 5
 
@@ -98,7 +98,7 @@
   flatReductions:
     Blunt: 5
     Slash: 5
-    Piercing: 5
+    Piercing: 10
     Heat: 3
     Structural: 3
 
@@ -110,7 +110,7 @@
     Piercing: 0.5
   flatReductions:
     Blunt: 5
-    Piercing: 5
+    Piercing: 15
     Heat: 5
     Structural: 5
 
