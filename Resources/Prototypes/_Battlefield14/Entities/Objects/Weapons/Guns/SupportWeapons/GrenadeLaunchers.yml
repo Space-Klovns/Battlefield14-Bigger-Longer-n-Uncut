@@ -142,7 +142,7 @@
         priority: 1
         whitelist:
           tags:
-            - BF14Cartridge120mm
+            - BF14Cartridge120x570
   - type: Wieldable
     unwieldOnUse: false
   - type: Gun

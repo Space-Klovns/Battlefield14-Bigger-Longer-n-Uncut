@@ -1,0 +1,16 @@
+- type: entity
+  parent: KsCrewVehicleInteriorBaseSeat
+  id: BF14CrewVehicleSeatHumveeDriver
+  categories: [ HideSpawnMenu ]
+  name: driver's seat
+  description: The wheel, and the trigger of the roof gun, are both within reach from here.
+  components:
+  - type: Sprite
+    sprite: _KS14/CrewVehicle/Humvee/interior.rsi
+    state: car_seat
+    drawdepth: Objects
+  - type: KsCrewVehicleDriverSeat
+  - type: KsCrewVehicleViewSeat
+    pvsScale: 2
+    zoom: 1.5,1.5
+#    cursorOffset: 3

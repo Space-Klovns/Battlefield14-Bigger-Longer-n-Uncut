@@ -1,3 +1,5 @@
+#region Base handling
+
 - type: entity
   id: BF14WeaponHandlingLauncher
   description: "Has a minimum arming distance of 6 tiles."
@@ -44,7 +46,7 @@
       sprite: _RMC14/Interface/MousePointer/explosive_mouse.rsi
       state: all
 
-# BF14-BLU: ported from Battlefield14
+#region Base
 
 - type: entity
   parent: BaseItem
@@ -141,6 +143,39 @@
     proto: BF14BulletRocket83mmNE
     capacity: 1
 
+#region AT4
+
+- type: entity
+  name: M136 AT4CS
+  parent: BF14BaseWeaponLauncherDisposable
+  id: WeaponLauncherUSAT4
+  description: A single shot 84mm disposable Light Anti-structure Weapon for precisely taking out structures with little collateral damage.
+  suffix: BF14
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Launchers/AT4.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Launchers/AT4.rsi
+  - type: BasicEntityAmmoProvider
+    proto: BF14BulletRocket84mmHEATArmingDistance
+    capacity: 1
+  - type: GunBackblast # reduced backblast due to water counterweight, look it up!
+    directionOffset: 180
+    radius: 1
+    effectField: 75
+    damage:
+      types:
+        Heat: 10
+        Blunt: 15
+    pushForce: 400
+    knockdownTime: 1.5s
+    tilebreakChance: 0.5
+
+#region SMAW-D
+
 - type: entity
   parent: BF14BaseWeaponLauncherDisposableFolded
   id: BF14WeaponLauncherUSSMAWDisposableFolded
@@ -171,6 +206,17 @@
   - type: BasicEntityAmmoProvider
     proto: BF14BulletRocket83mmNEArmingDistance
     capacity: 1
+  - type: GunBackblast
+    directionOffset: 180
+    radius: 2
+    effectField: 100
+    damage:
+      types:
+        Heat: 40
+        Blunt: 35
+    pushForce: 1000
+    knockdownTime: 3s
+    tilebreakChance: 0.8
 
 - type: entity
   parent: BF14BaseWeaponLauncherDisposableFolded
@@ -189,6 +235,8 @@
   - type: SpawnItemsOnUse
     items:
     - id: BF14WeaponLauncherUSM202FLASH
+
+#region M202 FLASH
 
 - type: entity
   name: M202 FLASH
@@ -222,6 +270,63 @@
     fireRate: 1.5
     soundGunshot:
       path: /Audio/_Battlefield14/Weapons/FighterWeapons/rocket3.ogg
+  - type: GunBackblast # reduced backblast just because
+    directionOffset: 180
+    radius: 1.25
+    effectField: 75
+    damage:
+      types:
+        Heat: 10
+        Blunt: 15
+    pushForce: 400
+    knockdownTime: 1.5s
+    tilebreakChance: 0.3
+
+#region M72 LAW
+
+- type: entity
+  parent: BF14BaseWeaponLauncherDisposableFolded
+  id: BF14WeaponLauncherUSM72LAWFolded
+  name: M72A7 LAW
+  description: "A super sensitive 'graze fuse', so much so that it's restricted from training. Cannot be reloaded, drop after use."
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Launchers/m72.rsi
+    layers:
+      - state: folded
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Launchers/m72.rsi
+  - type: SpawnItemsOnUse
+    items:
+    - id: BF14WeaponLauncherUSM72LAW
+
+- type: entity
+  name: M72A7 LAW
+  parent: BF14BaseWeaponLauncherDisposableUnfolded
+  id: BF14WeaponLauncherUSM72LAW
+  description: "A super sensitive 'graze fuse', so much so that it's restricted from training. Cannot be reloaded, drop after use."
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Launchers/m72.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Launchers/m72.rsi
+  - type: BasicEntityAmmoProvider
+    proto: BF14BulletRocketM72HEATTArmingDistance
+    capacity: 1
+  - type: GunBackblast
+    directionOffset: 180
+    radius: 2
+    effectField: 100
+    damage:
+      types:
+        Heat: 40
+        Blunt: 35
+    pushForce: 1000
+    knockdownTime: 3s
+    tilebreakChance: 0.8
 
 - type: entity
   parent: BF14BaseWeaponLauncherDisposableFolded
@@ -255,6 +360,17 @@
   - type: BasicEntityAmmoProvider
     proto: BF14BulletRocketM72ThermobaricArmingDistance
     capacity: 1
+  - type: GunBackblast
+    directionOffset: 180
+    radius: 2
+    effectField: 100
+    damage:
+      types:
+        Heat: 40
+        Blunt: 35
+    pushForce: 1000
+    knockdownTime: 3s
+    tilebreakChance: 0.8
 
 - type: entity
   name: "RPO-A 'Shmel'"
@@ -272,6 +388,17 @@
   - type: BasicEntityAmmoProvider
     proto: BF14BulletRocketRPG26ThermobaricArmingDistance
     capacity: 1
+  - type: GunBackblast
+    directionOffset: 180
+    radius: 2
+    effectField: 100
+    damage:
+      types:
+        Heat: 40
+        Blunt: 35
+    pushForce: 1000
+    knockdownTime: 3s
+    tilebreakChance: 0.8
 
 - type: entity
   parent: BF14WeaponLauncherRURPOAShmel

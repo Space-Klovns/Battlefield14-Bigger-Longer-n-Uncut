@@ -229,6 +229,9 @@
   id: BF14MagazineSniperIntervention
 
 - type: Tag
+  id: BF14MagazineSniperM107
+
+- type: Tag
   id: BF14MagazineRifleAKM
 
 - type: Tag

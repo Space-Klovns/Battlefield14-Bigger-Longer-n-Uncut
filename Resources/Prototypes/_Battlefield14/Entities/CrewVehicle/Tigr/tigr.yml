@@ -1,0 +1,35 @@
+- type: entity
+  parent: BF14CrewVehicleUSHumvee
+  id: BF14CrewVehicleRUTigr
+  name: "Tigr"
+  description: "A modern armoured car, used by Russian forces."
+  suffix: RU
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/Tigr/hull.rsi
+    drawdepth: Mobs
+    layers:
+    - state: base
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.8,-2,0.8,1.8" # in order, left, down, up, right
+        density: 400
+        mask:
+        - MobMask
+        # Not Impassable or HighImpassable, what items collide with: a hull drives over casings and dropped things.
+        layer:
+        - MidImpassable
+        - BulletImpassable
+        - Opaque
+      contact:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1,-2.2,1,2"
+        hard: false
+        mask:
+        - MobMask
+        - MobLayer
+  # Six tiles a second flat out; it gets there in about a second and a half, and stops from it in about as long.
