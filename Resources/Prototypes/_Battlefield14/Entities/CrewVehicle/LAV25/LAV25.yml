@@ -137,10 +137,10 @@
   - type: KsCrewVehicleMounts
     mounts:
       cannon:
-        prototype: BF14CrewVehicleWeaponM242
+        prototype: BF14CrewVehicleWeaponLAV25M242
         offset: 0,-0.2
       coax:
-        prototype: BF14CrewVehicleWeaponM240C
+        prototype: BF14CrewVehicleWeaponLAV25M240C
         parent: cannon
         offset: -0.27,0.08
   - type: Damageable
@@ -209,7 +209,7 @@
 #   seen from above, turns freely with it and is moved onto the turret ring of whichever of the hull's four drawings is
 #   shown. It holds one shell, loaded by hand at the breech inside, and turns slowly.
 - type: entity
-  id: BF14CrewVehicleWeaponM242
+  id: BF14CrewVehicleWeaponLAV25M242
   categories: [ HideSpawnMenu ]
   name: LAV-25 turret
   description: A long-barrelled cannon in a turret, loaded one shell at a time from inside.
@@ -233,16 +233,16 @@
     fireRate: 4
     minAngle: 0
     maxAngle: 3
-    projectileSpeed: 35
+    projectileSpeed: 50
     cameraRecoilScalar: 3
     selectedMode: Burst
     availableModes:
     - Burst
     soundGunshot:
-      path: /Audio/_KS14/Effects/tank_fire.ogg
+      collection: BF14BoforsGunshots
       params:
-        volume: 4
-        pitch: 0.9
+#        volume: -5
+        variation: 0.125
     soundEmpty:
       path: /Audio/Weapons/Guns/Empty/empty.ogg
   - type: ContainerContainer
@@ -251,6 +251,7 @@
   # One shell, put in by hand: it starts empty.
   - type: BallisticAmmoProvider
     capacity: 60
+    proto: BF14Cartridge25x137HEIT
     whitelist:
       tags:
       - BF14Cartridge25x137
@@ -268,7 +269,7 @@
 #   fires once the turret has brought it on target. Drawn as part of the cannon's sprite.
 - type: entity
   parent: KsCrewVehicleWeaponTankCoaxBase
-  id: BF14CrewVehicleWeaponM240C
+  id: BF14CrewVehicleWeaponLAV25M240C
   categories: [ HideSpawnMenu ]
   name: coaxial M240C
   description: A belt-fed machine gun fixed coaxially inside the turret.
@@ -304,11 +305,11 @@
 # The same machine gun turning on its own, for a gunner of its own: a cupola on the hull, or riding the turret. Not on the
 #   tank as it ships. Drawn by itself, riding the turret's sprite when mounted on it.
 - type: entity
-  parent: BF14CrewVehicleWeaponM240C
-  id: BF14CrewVehicleWeaponM240CIndependent
+  parent: BF14CrewVehicleWeaponLAV25M240C
+  id: BF14CrewVehicleWeaponLAV25M240CIndependent
   categories: [ HideSpawnMenu ]
-  name: turret machine gun
-  description: A belt-fed machine gun on its own small mount, aimed by a gunner of its own.
+  name: M240G pintle
+  description: A belt-fed machine gun on its own small mount, aimed by the commander.
   components:
   - type: Sprite
     sprite: _KS14/CrewVehicle/Tank/tank.rsi
@@ -335,16 +336,16 @@
   - type: KsCrewVehicleMounts
     mounts:
       cannon:
-        prototype: BF14CrewVehicleWeaponM242Camo
+        prototype: BF14CrewVehicleWeaponLAV25M242Camo
         offset: 0,-0.2
       coax:
-        prototype: BF14CrewVehicleWeaponM240C
+        prototype: BF14CrewVehicleWeaponLAV25M240C
         parent: cannon
         offset: -0.27,0.08
 
 - type: entity
-  parent: BF14CrewVehicleWeaponM242
-  id: BF14CrewVehicleWeaponM242Camo
+  parent: BF14CrewVehicleWeaponLAV25M242
+  id: BF14CrewVehicleWeaponLAV25M242Camo
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite

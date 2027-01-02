@@ -1,0 +1,47 @@
+- type: entity
+  parent: BaseItem
+  id: BF14MagazineBox25x137HEIT
+  name: bulk ammunition box (25x137mm HEIT)
+  components:
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Tag
+    tags:
+      - BF14AmmunitionBox
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    capacity: 120
+    proto: BF14Cartridge25x137HEIT
+    whitelist:
+      tags:
+        - BF14Cartridge25x137HEIT
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Ammunition/Boxes/caseless_rifle.rsi
+    layers:
+    - state: base-b
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: magb
+    steps: 4
+    zeroVisible: false
+  - type: Item
+    size: Normal
+    shape:
+      - 0,0,2,1
+  - type: Appearance
+
+- type: entity
+  parent: BF14MagazineBox25x137HEIT
+  id: BF14MagazineBox25x137APDS
+  name: bulk ammunition box (25x137mm APDS)
+  components:
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    capacity: 120
+    proto: BF14Cartridge25x137APDS
+    whitelist:
+      tags:
+        - BF14Cartridge25x137APDS

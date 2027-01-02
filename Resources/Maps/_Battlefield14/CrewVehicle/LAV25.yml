@@ -399,7 +399,7 @@ entities:
     - type: Transform
       parent: 1
       pos: -1.5,4.5
-- proto: BF14CrewVehicleInteriorWallLAV25LeftEnd
+- proto: BF14CrewVehicleInteriorWallLAV25LeftEndFilled
   entities:
   - uid: 12
     components:
@@ -413,7 +413,7 @@ entities:
     - type: Transform
       parent: 1
       pos: -1.5,-0.5
-- proto: BF14CrewVehicleInteriorWallLAV25RightEnd
+- proto: BF14CrewVehicleInteriorWallLAV25RightEndFilled
   entities:
   - uid: 11
     components:
