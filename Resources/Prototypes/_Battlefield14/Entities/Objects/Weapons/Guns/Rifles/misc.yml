@@ -1,3 +1,5 @@
+#region M-30 MR-C
+
 - type: entity
   name: M-30 MR-C
   parent: BaseWeaponRifle
@@ -72,6 +74,8 @@
   - type: StaticPrice
     price: 750
 
+#region M42A5
+
 - type: entity
   name: M42A5
   parent: BaseWeaponRifle
@@ -141,6 +145,8 @@
     steps: 3
     zeroVisible: true
   - type: Appearance
+
+#region OSIPR-IAR
 
 - type: entity
   name: OSIPR-IAR
@@ -219,7 +225,7 @@
     zeroVisible: true
   - type: Appearance
 
-# BF14-BLU: ported from Battlefield14
+#region AEK-971
 
 - type: entity
   name: AEK-971
@@ -292,3 +298,73 @@
         whitelist:
           tags:
             - BF14CartridgeRifle762x39
+
+#region MA5B
+
+- type: entity
+  name: MA5B
+  parent: BaseWeaponRifle
+  id: BF14WeaponRifleUNSCMA5B
+  description: Something isn't right here.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/MA5B.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-1
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/MA5B.rsi
+  - type: Wieldable
+    unwieldOnUse: false
+  - type: GunWieldBonus
+    minAngle: -47
+    maxAngle: -30
+  - type: AmmoCounter
+  - type: Gun
+    minAngle: 50 # 3
+    maxAngle: 50 # 20
+    angleIncrease: 4
+    angleDecay: 80
+    projectileSpeed: 50
+    fireRate: 15 # 900 RPM
+    availableModes:
+    - SemiAuto
+    - FullAuto
+    - Burst
+    selectedMode: FullAuto
+    soundGunshot:
+      path: /Audio/_HaloSSE/Weapons/UNSC/Assault_Rifle_Fire_New.ogg
+      params:
+        variation: 0.125
+  - type: ChamberMagazineAmmoProvider
+    autoOpenBoltOnEmpty: false
+    soundBoltClosed:
+      path: /Audio/_Battlefield14/Weapons/Guns/M16/uc_m16_chamber_press.ogg
+      params:
+        volume: -5
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: BF14MagazineRifleMA5B
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/M16/uc_m16_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/M16/uc_m16_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - BF14MagazineRifleMA5B
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF14CartridgeRifle473x33
+        priority: 1
+        whitelist:
+          tags:
+            - BF14CartridgeRifle473x33
+  - type: MagazineVisuals
+    magState: mag
+    steps: 1
+    zeroVisible: true
+  - type: Appearance

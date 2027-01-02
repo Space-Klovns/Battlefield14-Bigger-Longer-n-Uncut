@@ -57,3 +57,25 @@
   - type: BallisticAmmoProvider
     proto: BF14CartridgeRifle473x33HEAP
     capacity: 99
+
+- type: entity
+  id: BF14MagazineRifleMA5B
+  name: "MA5B magazine"
+  description: "Feeds 7.62x51mm, full metal jacket."
+  parent: BF14MagazineRifleM30MRC
+  components:
+  - type: Item
+    size: Normal
+  - type: Tag
+    tags:
+      - BF14MagazineRifleMA5B
+      - BF14Magazine
+  - type: BallisticAmmoProvider
+    proto: BF14CartridgeRifle762x51
+    capacity: 60
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/MA5B.rsi
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
