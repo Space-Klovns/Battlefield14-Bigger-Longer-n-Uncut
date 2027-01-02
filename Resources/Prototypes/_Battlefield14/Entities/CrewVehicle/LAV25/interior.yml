@@ -143,7 +143,7 @@
   parent: KsCrewVehicleInteriorBaseWall
   id: BF14CrewVehicleInteriorWallLAV25
   categories: [ HideSpawnMenu ]
-  name: LAV-25 wall
+  name: LAV-25 hull
   description: Armour plate, from the inside.
   placement:
     mode: PlaceFree
@@ -235,6 +235,7 @@
   id: BF14CrewVehicleInteriorWallLAV25LeftEnd
   suffix: left end
   categories: [ HideSpawnMenu ]
+  description: This part of the hull has a storage box.
   placement:
     mode: PlaceFree
   components:
@@ -327,3 +328,27 @@
     drawdepth: Walls
     layers:
     - state: wall_transition_corner_right
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25
+  id: BF14CrewVehicleInteriorWallLAV25CloseDriver
+  suffix: close, driver
+  description: Viewing port, a radio, and a jukebox, built into the front of the cabin.
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_driver
+  - type: InteractionOutline
+  - type: Jukebox
+  - type: ActivatableUI
+    key: enum.JukeboxUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.JukeboxUiKey.Key:
+        type: JukeboxBoundUserInterface
+#  - type: KsCrewVehicleIntercomPanel

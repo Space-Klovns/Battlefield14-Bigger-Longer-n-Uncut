@@ -51,6 +51,9 @@
     },
     {
       "name": "wall_transition_corner_right"
-    }     
+    },
+    {
+      "name": "wall_driver"
+    }
   ]
 }

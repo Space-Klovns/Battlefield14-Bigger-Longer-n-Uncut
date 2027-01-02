@@ -4,7 +4,7 @@ meta:
   engineVersion: 298.0.1
   forkId: ""
   forkVersion: ""
-  time: 01/02/2027 10:12:18
+  time: 01/02/2027 11:43:02
   entityCount: 33
 maps:
 - 2
@@ -64,7 +64,7 @@ entities:
     - type: ChunkContainer
       chunkEntities: []
     - type: SpreaderGrid
-      updateAccumulator: 0.66799545
+      updateAccumulator: 0.56812716
     - type: GridAtmosphere
       version: 2
       data:
@@ -80,6 +80,11 @@ entities:
           moles:
             Oxygen: 21.824728
             Nitrogen: 82.10254
+        - temperature: 293.14975
+          volume: 2500
+          moles:
+            Oxygen: 21.824787
+            Nitrogen: 82.102776
         - temperature: 293.14975
           volume: 2500
           moles:
@@ -125,6 +130,11 @@ entities:
           moles:
             Oxygen: 21.824724
             Nitrogen: 82.10254
+        - temperature: 293.14975
+          volume: 2500
+          moles:
+            Oxygen: 21.824753
+            Nitrogen: 82.10264
         - temperature: 293.14975
           volume: 2500
           moles:
@@ -178,11 +188,6 @@ entities:
         - temperature: 293.14975
           volume: 2500
           moles:
-            Oxygen: 21.824787
-            Nitrogen: 82.102776
-        - temperature: 293.14975
-          volume: 2500
-          moles:
             Oxygen: 21.824812
             Nitrogen: 82.10287
         - temperature: 293.14975
@@ -210,55 +215,50 @@ entities:
           moles:
             Oxygen: 21.824762
             Nitrogen: 82.102684
-        - temperature: 293.14975
-          volume: 2500
-          moles:
-            Oxygen: 21.824753
-            Nitrogen: 82.10264
         tiles:
           -1,-1:
             0: 11264
             1: 32768
-            21: 16384
+            2: 16384
           -1,0:
-            2: 8
-            3: 128
-            4: 2048
-            5: 32768
+            3: 8
+            4: 128
+            5: 2048
+            6: 32768
             0: 8738
-            6: 4
-            7: 64
-            8: 1024
-            9: 16384
+            7: 4
+            8: 64
+            9: 1024
+            10: 16384
           0,-1:
-            10: 4096
+            11: 4096
             0: 17152
-            28: 8192
+            12: 8192
           0,0:
-            11: 1
-            12: 16
-            13: 256
-            14: 4096
+            13: 1
+            14: 16
+            15: 256
+            16: 4096
             0: 17476
-            8: 2
+            9: 2
             1: 32
-            15: 512
-            16: 8192
+            17: 512
+            18: 8192
           -1,1:
-            17: 8
-            18: 128
+            19: 8
+            20: 128
             0: 49698
-            19: 4
-            20: 64
-            21: 2048
-            22: 1024
+            21: 4
+            22: 64
+            2: 2048
+            23: 1024
           0,1:
-            23: 1
+            24: 1
             0: 4676
-            24: 2
-            25: 16
-            26: 256
-            27: 32
+            25: 2
+            26: 16
+            27: 256
+            28: 32
         chunkSize: 4
     - type: Shuttle
       dampingModifier: 0.25
@@ -344,12 +344,6 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 1.5,3.5
-  - uid: 25
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: -0.5,6.5
   - uid: 28
     components:
     - type: Transform
@@ -392,6 +386,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 0.5,5.5
+- proto: BF14CrewVehicleInteriorWallLAV25CloseDriver
+  entities:
+  - uid: 25
+    components:
+    - type: Transform
+      parent: 1
+      pos: -0.5,6.5
 - proto: BF14CrewVehicleInteriorWallLAV25EmergencyHatch
   entities:
   - uid: 27
