@@ -45,10 +45,10 @@
         mask:
         - MobMask
         - MobLayer
-  # Six tiles a second flat out; it gets there in about a second and a half, and stops from it in about as long.
+  # Seven tiles a second flat out; it gets there in about a second and a half, and stops from it in about as long.
   - type: MovementSpeedModifier
-    baseWalkSpeed: 6
-    baseSprintSpeed: 6
+    baseWalkSpeed: 7
+    baseSprintSpeed: 7
     baseAcceleration: 2
     baseFriction: 2
     baseWeightlessModifier: 0
@@ -184,7 +184,7 @@
 - type: entity
   parent: BF14CrewVehicleUSHumvee
   id: BF14CrewVehicleUSHumveeCamo
-  suffix: camo
+  suffix: US, camo
   components:
   - type: Sprite
     sprite: _Battlefield14/CrewVehicle/Humvee/hull.rsi
