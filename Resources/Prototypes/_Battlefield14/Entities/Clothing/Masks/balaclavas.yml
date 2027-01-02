@@ -34,9 +34,9 @@
   description: A breathable synthetic balaclava for concealing the wearer's face.
   components:
   - type: Sprite
-    sprite: Clothing/Mask/ninja.rsi
+    sprite: _Battlefield14/Clothing/Mask/balaclava.rsi
   - type: Clothing
-    sprite: Clothing/Mask/ninja.rsi
+    sprite: _Battlefield14/Clothing/Mask/balaclava.rsi
     clothingVisuals:
       balaclava:
       - state: equipped-MASK
@@ -80,14 +80,12 @@
   description: A rolled-up balaclava that keeps the head warm without hiding the face.
   components:
   - type: Sprite
-    sprite: _Cataclysm14/Clothing/Head/Hats/hat_beanie_any.rsi
-    color: "#3B3B3B"
+    sprite: _Battlefield14/Clothing/Mask/balaclavaopen.rsi
   - type: Clothing
-    sprite: _Cataclysm14/Clothing/Head/Hats/hat_beanie_any.rsi
+    sprite: _Battlefield14/Clothing/Mask/balaclavaopen.rsi
     clothingVisuals:
       balaclava:
-      - state: equipped-HELMET
-        color: "#3B3B3B"
+      - state: equipped-BALACLAVA
   - type: Item
     size: Normal
     shape:

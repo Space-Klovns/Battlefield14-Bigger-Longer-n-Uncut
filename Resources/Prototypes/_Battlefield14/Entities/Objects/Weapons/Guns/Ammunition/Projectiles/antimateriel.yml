@@ -88,7 +88,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 100
+        Piercing: 150
         Structural: 25
       percentilePenetration:
         Piercing: 0.2
@@ -120,12 +120,12 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 100
+        Piercing: 150
         Structural: 25
         Heat: 5
       percentilePenetration:
-        Piercing: 0.2
-        Structural: 0.2
+        Piercing: 0.3
+        Structural: 0.1
 
 #region .408 CheyTac
 - type: entity
@@ -137,7 +137,7 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 100
+        Piercing: 150
         Structural: 25
       percentilePenetration:
         Piercing: 0.1
@@ -150,16 +150,6 @@
   name: 12.7x108mm projectile
   parent: BF14Bullet127x99
   categories: [ HideSpawnMenu ]
-  components:
-  - type: Projectile
-    damage:
-      types:
-        Piercing: 100
-        Structural: 25
-      percentilePenetration:
-        Piercing: 0.2
-  - type: StaminaDamageOnCollide
-    damage: 40 # ~3 hits to stun
 
 #region 14.5x114mm
 - type: entity
@@ -171,8 +161,8 @@
   - type: Projectile
     damage:
       types:
-        Piercing: 120
-        Structural: 40
+        Piercing: 160
+        Structural: 30
       percentilePenetration:
         Piercing: 0.2
     deleteOnCollide: true

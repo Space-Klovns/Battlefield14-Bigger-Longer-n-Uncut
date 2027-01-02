@@ -1,0 +1,193 @@
+- type: entity
+  parent: KsCrewVehicleHullBase
+  id: BF14CrewVehicleUSHumvee
+  name: HMMWV
+  description: A cold war era light armoured car, little effort has been made to even think about replacing it, just slap another modernisation kit on it.
+  suffix: US
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/Humvee/hull.rsi
+    drawdepth: Mobs
+    layers:
+    - state: base
+      map: [ "enum.KsCrewVehicleVisualLayers.Hull" ]
+  - type: Appearance
+  # Past half health, whatever the damage, the frame is battered (Hull_1) and the wheels wrecked (Wheels_1, drawn over the
+  #   intact ones, still or turning). The art has the two steps only.
+#  - type: DamageVisuals
+#    thresholds: [ 1 ]
+#    damageDivisor: 500
+#    trackAllDamage: true
+#    targetLayers:
+#    - enum.KsCrewVehicleVisualLayers.Hull
+#    - enum.KsCrewVehicleVisualLayers.Wheels
+#    damageOverlay:
+#      sprite: _KS14/CrewVehicle/Humvee/hull.rsi
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.65,-1.5,0.65,1.5" # in order, left, down, up, right
+        density: 400
+        mask:
+        - MobMask
+        # Not Impassable or HighImpassable, what items collide with: a hull drives over casings and dropped things.
+        layer:
+        - MidImpassable
+        - BulletImpassable
+        - Opaque
+      contact:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1,-2,1,2"
+        hard: false
+        mask:
+        - MobMask
+        - MobLayer
+  # Six tiles a second flat out; it gets there in about a second and a half, and stops from it in about as long.
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 6
+    baseSprintSpeed: 6
+    baseAcceleration: 2
+    baseFriction: 2
+    baseWeightlessModifier: 0
+  # Parked, it rolls when shoved: a quarter of the ground friction its brakes give it while driven.
+  - type: KsCrewVehicleDrive
+    parkedFrictionModifier: 0.25
+  # Four more can ride on the roof.
+  - type: KsCrewVehicleRideable
+    maxRiders: 4
+  # Out of control half the time its driver is knocked out.
+  - type: KsCrewVehicleLossOfControl
+  # Started and stopped by the driver; a start takes as long as its sound, 1.6 s.
+  - type: KsCrewVehicleEngine
+    startDelay: 1.6
+  # Towable while the engine is off and nobody drives, at a quarter of the puller's pace.
+  - type: Pullable
+  - type: HeldSpeedModifier
+    walkModifier: 0.25
+    sprintModifier: 0.25
+    mirrorClothingModifier: false
+  # The headlight starts just past the front bumper: it lights the road, not the bonnet.
+  - type: PointLight
+    enabled: false
+    radius: 12
+    energy: 2.5
+    softness: 2
+    lightMask: ConeSingle
+    autoRot: true
+    offset: 0,-1.35
+  # Run over from 3 tiles a second, thrown from 5: at its top speed of 6, a throw force of 36.
+  - type: KsCrewVehicleRunOver
+    minSpeed: 3
+    throwSpeed: 5
+    throwForcePerSpeed: 6
+    damage:
+      types:
+        Blunt: 25
+    hitSound:
+      collection: MetalThud
+    throwSound:
+      path: /Audio/Effects/hit_kick.ogg
+  - type: KsCrewVehicleHorn
+    sound:
+      path: /Audio/_KS14/CrewVehicle/Humvee/horn.ogg
+  # Switched at the dash: what is said and played in the cabin is then broadcast from the hull, 20 tiles round.
+  - type: KsCrewVehicleIntercom
+    toggleSound:
+      path: /Audio/Machines/button.ogg
+  - type: KsCrewVehicleInterior
+    interiorPath: /Maps/_Battlefield14/CrewVehicle/humvee.yml
+    # The cabin is the rear of the hull: the bonnet ahead of it is engine.
+    interiorAnchor: 1,1.5
+    # Half the light on the ground under the hull reaches the cabin, over its dim ambient and dome light.
+    outsideLightBleed: 0.5
+    # The cabin's own dim ambient light; the dome light adds to it.
+    cabinAmbient: '#303036'
+    maxOccupants: 4
+    ejectDamage:
+      types:
+        Blunt: 10
+    ejectStun: 2
+    # Two doors down each side. Left is +X: the hull faces -Y.
+    doorways:
+      frontLeft:
+        offset: 1,-0.1
+        radius: 0.45
+      rearLeft:
+        offset: 1,0.8
+        radius: 0.45
+      frontRight:
+        offset: -1,-0.1
+        radius: 0.45
+      rearRight:
+        offset: -1,0.8
+        radius: 0.45
+  - type: Damageable
+    damageModifierSet: BF14ArmouredCar
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  # Worked out on the examiner's client too, so the line shows at once.
+  - type: KsExaminableDamage
+    messages: ShieldMessages
+  - type: Repairable
+    doAfterDelay: 3
+    fuelCost: 10
+    # A tenth of the hull a pass.
+    damageValue: -100
+  - type: KsParticles
+    prototype: KsSmokeBurning
+    emitting: false
+    rotatingOffset: 0,-1.3 # From the engine, under the bonnet.
+  - type: KsDamagedParticles
+    threshold: 500
+  # Snow, dust and splashes from each wheel (KsGroundEffectSystem).
+  - type: KsGroundEffectEmitter
+    contactPoints:
+    - -0.55,-0.85
+    - 0.55,-0.85
+    - -0.55,0.85
+    - 0.55,0.85
+  # Whoever is inside is thrown against the hit (KsCrewVehicleHitRecoilSystem). Damage is what the hull finally took, past
+  - type: KsCrewVehicleHitRecoil
+    minDamage: 5
+    saturationDamage: 150
+    maxKick: 0.8
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 20
+    intensitySlope: 5
+    maxIntensity: 4
+    canCreateVacuum: false
+  - type: ExplosionResistance
+    damageCoefficient: 0.8
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 1000
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        offset: 0
+        spawn:
+          KsCrewVehicleHumveeWreck:
+            min: 1
+            max: 1
+      - !type:ExplodeBehavior
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BF14CrewVehicleUSHumvee
+  id: BF14CrewVehicleUSHumveeCamo
+  suffix: camo
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/Humvee/hull.rsi
+    drawdepth: Mobs
+    layers:
+    - state: base_camo

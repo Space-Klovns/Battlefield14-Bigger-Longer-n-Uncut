@@ -67,18 +67,6 @@
   spawn: BF14SandbagFull
   maxCount: 10
 
-- type: damageModifierSet
-  id: BF14BarricadeSandbag
-  coefficients:
-    Blunt: 0.8
-    Slash: 1
-    Piercing: 0.5
-  flatReductions:
-    Blunt: 5
-    Piercing: 5
-    Heat: 5
-    Structural: 5
-
 - type: entity
   id: BF14BarricadeSandbags
   parent: BaseStructure
