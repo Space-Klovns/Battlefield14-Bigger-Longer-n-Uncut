@@ -172,6 +172,9 @@
   id: BF14MagazineRifleVPO215
 
 - type: Tag
+  id: BF14MagazineRifleMA5B
+
+- type: Tag
   id: BF14MagazineRifleMagpullMosin
 
 - type: Tag

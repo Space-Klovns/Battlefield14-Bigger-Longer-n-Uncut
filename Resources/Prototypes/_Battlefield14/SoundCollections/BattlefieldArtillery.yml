@@ -1,0 +1,11 @@
+- type: soundCollection
+  id: BF14BoforsGunshots
+  files:
+  - "/Audio/_Battlefield14/Weapons/BattlefieldArtillery/autocannon1.ogg"
+  - "/Audio/_Battlefield14/Weapons/BattlefieldArtillery/autocannon2.ogg"
+
+- type: soundCollection
+  id: BF1420MMGunshots
+  files:
+  - "/Audio/_Battlefield14/Weapons/BattlefieldArtillery/Close_20mm_1.ogg"
+  - "/Audio/_Battlefield14/Weapons/BattlefieldArtillery/Close_20mm_2.ogg"

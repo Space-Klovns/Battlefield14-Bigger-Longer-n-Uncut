@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "license": "All rights reserved",
+  "copyright": "Made by JoeHammad for the Battlefield 14 project, do not relicense, edit, or reuse without permission",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "wall"
+    },
+    {
+      "name": "wall_close"
+    },
+    {
+      "name": "wall_close_corner"
+    },
+    {
+      "name": "wall_close_innercorner"
+    },
+    {
+      "name": "wall_transition"
+    },
+    {
+      "name": "wall_transition_right"
+    },
+    {
+      "name": "wall_hatch"
+    },
+    {
+      "name": "wall_hatch_rear_left"
+    },
+    {
+      "name": "wall_hatch_rear_right"
+    },
+    {
+      "name": "wall_left_end"
+    },
+    {
+      "name": "wall_right_end"
+    },
+    {
+      "name": "wall_left_end_box"
+    },
+    {
+      "name": "wall_right_end_box"
+    },
+    {
+      "name": "wall_transition_corner"
+    },
+    {
+      "name": "wall_transition_corner_right"
+    },
+    {
+      "name": "wall_driver"
+    }
+  ]
+}

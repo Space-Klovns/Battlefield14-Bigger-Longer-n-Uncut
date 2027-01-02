@@ -33,7 +33,7 @@
   parent: BF14BaseMagazineRifle
   id: BF14MagazineRifleM14
   name: "M14 magazine"
-  description: "It's a magazine. Feeds 7.62x51mm."
+  description: "It's a magazine. Feeds 7.62x51mm, full metal jacket."
   components:
   - type: Tag
     tags:

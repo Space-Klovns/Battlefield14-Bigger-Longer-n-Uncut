@@ -24,7 +24,7 @@
     slots:
     - Back
     - suitStorage
-  - type: AmmoCounter
+#BF14  - type: AmmoCounter
   - type: Gun
     minAngle: 180
     maxAngle: 180

@@ -1,0 +1,355 @@
+# The crewed tank: one crew member drives it and fires both its guns from the driver's seat, the cannon loaded one shell at
+#   a time at the breech inside. Its interior is Maps/_KS14/CrewVehicle/tank.yml (tank_empty.yml for the empty-racked
+#   variant); the pieces of it are in interior.yml beside this file. Shells and racks are in
+#   Entities/Objects/Weapons/Guns/Ammunition/TankShells/.
+
+- type: entity
+  parent: KsCrewVehicleHullBase
+  id: BF14CrewVehicleUSLAV25
+  name: LAV-25
+  suffix: US, IFV
+  description: A wheeled infantry fighting vehicle used by the USMC, typically in reconnaisance.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/hull.rsi
+    drawdepth: Mobs
+    layers:
+    - state: base
+      map: [ "enum.KsCrewVehicleVisualLayers.Hull" ]
+  - type: Appearance
+  # The south-facing drawing's hull and treads: 2.8 tiles across, 3.9 long.
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1,-2.3,1,2.3"
+        density: 600
+        mask:
+        - MobMask
+        # Not Impassable or HighImpassable, what items collide with: a hull drives over casings and dropped things.
+        layer:
+        - MidImpassable
+        - BulletImpassable
+        - Opaque
+      contact:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1.3,-2.5,1.3,2.5"
+        hard: false
+        mask:
+        - MobMask
+        - MobLayer
+  # Six tiles a second flat out, slow to get going.
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 6
+    baseSprintSpeed: 6
+    baseAcceleration: 1.2
+    baseFriction: 2
+    baseWeightlessModifier: 0
+  # On tracks: it turns on the spot. Parked, it rolls a little when shoved.
+  - type: KsCrewVehicleDrive
+#    driveTrain: Tracked
+    turnRate: 60
+    parkedFrictionModifier: 0.25
+  # Six more can ride on the hull.
+  - type: KsCrewVehicleRideable
+    maxRiders: 6
+  - type: Climbable
+    range: 2.5
+    delay: 2
+  - type: KsCrewVehicleLossOfControl
+  # A deeper engine; a start takes as long as its sound at that pitch.
+  - type: KsCrewVehicleEngine
+    startDelay: 2
+    pitch: 0.55
+  # Towable while the engine is off and nobody drives, slowly.
+  - type: Pullable
+  - type: HeldSpeedModifier
+    walkModifier: 0.15
+    sprintModifier: 0.15
+    mirrorClothingModifier: false
+  # The headlight starts just past the front of the hull.
+  - type: PointLight
+    enabled: false
+    radius: 12
+    energy: 2.5
+    softness: 2
+    lightMask: ConeSingle
+    autoRot: true
+    offset: 0,-2
+  # Run over from 2 tiles a second, thrown from 3.5.
+  - type: KsCrewVehicleRunOver
+    minSpeed: 2
+    throwSpeed: 3.5
+    throwForcePerSpeed: 8
+    damage:
+      types:
+        Blunt: 40
+    hitSound:
+      collection: MetalThud
+    throwSound:
+      path: /Audio/Effects/hit_kick.ogg
+  # Armoured: crashing hurts it less than the humvee.
+  - type: KsCrewVehicleSmash
+    smashSelfDamage:
+      types:
+        Blunt: 2
+    wallSelfDamage:
+      types:
+        Blunt: 8
+  - type: KsCrewVehicleHorn
+    sound:
+      path: /Audio/_KS14/CrewVehicle/Humvee/horn.ogg
+      params:
+        pitch: 0.6
+  - type: KsCrewVehicleInterior
+    interiorPath: /Maps/_Battlefield14/CrewVehicle/LAV25.yml
+    # The cabin is the crew compartment only: inside the tracks and side armour, from behind the glacis to just aft of the
+    #   turret ring, with the engine and transmission behind it. It is laid out facing east, as its art is drawn; its
+    #   middle sits over the middle of the compartment, 0.6 ahead of the hull's centre.
+    cabinFront: North
+    interiorAnchor: 1.4,1.5
+    # A round through the engine bay or the track guards, clear of the compartment, goes on outside past the one hole.
+    passThroughHullBounds: -0.9,-1.75,0.9,0.55
+    # Sealed: standing inside, the cabin is all anyone sees, and no light gets in. Only the driver's seat looks out.
+    outsideBackdrop: false
+    outsideLightBleed: 0
+    cabinAmbient: '#202024'
+    maxOccupants: 4
+    ejectDamage:
+      types:
+        Blunt: 15
+    ejectStun: 3
+    # The hatch in the cabin's north wall, at its back: the hull's left side (+X, as the hull faces -Y), beside the crew
+    #   compartment rather than behind the engine bay.
+    doorways:
+      left:
+        offset: 1.8,0
+        radius: 0.6
+      rear:
+        offset: 0,3
+        radius: 1.5
+      rear_alt:
+        offset: 0,3
+        radius: 1.5
+  # The turret ring sits a little ahead of the hull's centre; the machine gun is fixed beside the cannon, on its left.
+  - type: KsCrewVehicleMounts
+    mounts:
+      cannon:
+        prototype: BF14CrewVehicleWeaponLAV25M242
+        offset: 0,-0.2
+      coax:
+        prototype: BF14CrewVehicleWeaponLAV25M240C
+        parent: cannon
+        offset: -0.27,0.08
+  - type: Damageable
+    damageModifierSet: BF14APC
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: KsExaminableDamage
+    messages: ShieldMessages
+  - type: Repairable
+    doAfterDelay: 3
+    fuelCost: 10
+    damageValue: -150
+  - type: KsParticles
+    prototype: KsSmokeBurning
+    emitting: false
+    # From the engine deck at the front.
+    rotatingOffset: -0.3,-1
+  - type: KsDamagedParticles
+    threshold: 1000
+  # Snow, dust and splashes from both ends of each track (KsGroundEffectSystem); a pivot on the spot throws them too.
+  - type: KsGroundEffectEmitter
+    amount: 1.5
+    contactPoints:
+    - -1.1,-1.7
+    - 1.1,-1.7
+    - -1.1,1.7
+    - 1.1,1.7
+  # Whoever is inside is thrown against the hit (KsCrewVehicleHitRecoilSystem), but only by shell-level hits. Against its
+  #   Metallic set (see the humvee for the factors): rifle 23 -> 16 and a magnum 28 are under the 60 floor; a tank HE
+  #   shell's direct hit is 53 (also under it), its blast up to 150 per tile of hull (30% of the kick); an AP shell
+  #   from another tank, 120 Piercing + 900 Structural -> 534, gives the full 0.6. Saturates at 500.
+  - type: KsCrewVehicleHitRecoil
+    minDamage: 180
+    saturationDamage: 500
+    maxKick: 0.6
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 40
+    intensitySlope: 5
+    maxIntensity: 6
+    canCreateVacuum: false
+  - type: ExplosionResistance
+    damageCoefficient: 0.5
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 2000
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        offset: 0
+        spawn:
+          KsCrewVehicleTankWreck:
+            min: 1
+            max: 1
+      - !type:ExplodeBehavior
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+#region Turrets/guns
+
+# The main gun and its turret, one entity: they turn together. Its sprite, the turret, barrel and the machine gun beside it
+#   seen from above, turns freely with it and is moved onto the turret ring of whichever of the hull's four drawings is
+#   shown. It holds one shell, loaded by hand at the breech inside, and turns slowly.
+- type: entity
+  id: BF14CrewVehicleWeaponLAV25M242
+  categories: [ HideSpawnMenu ]
+  name: LAV-25 turret
+  description: A long-barrelled cannon in a turret, loaded one shell at a time from inside.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/turret.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: base
+  # The middle of the turret ring in each drawing of _KS14/Vehicles/tank.rsi's tank_base, where that drawing's own
+  #   tank_turret_0 sits (the AI tank draws that): its pixel from the frame's centre, over 32. The ring is about 3.5
+  #   pixels ahead of the hull's centre and the art's view from above and in front lifts it about 6.5 up the screen,
+  #   so it is highest when the hull faces north and lowest facing south.
+  - type: KsCrewVehicleTurretSprite
+    pivotOffsets:
+      South: 0.09375,0.625
+      North: -0.09375,-0.625
+      East: -0.625,0.09375
+      West: 0.625,-0.09375
+  - type: Gun
+    fireRate: 4
+    minAngle: 0
+    maxAngle: 3
+    projectileSpeed: 50
+    cameraRecoilScalar: 3
+    selectedMode: Burst
+    availableModes:
+    - Burst
+    soundGunshot:
+      collection: BF14BoforsGunshots
+      params:
+#        volume: -5
+        variation: 0.125
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/empty.ogg
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  # One shell, put in by hand: it starts empty.
+  - type: BallisticAmmoProvider
+    capacity: 60
+    proto: BF14Cartridge25x137HEIT
+    whitelist:
+      tags:
+      - BF14Cartridge25x137
+    soundInsert:
+      path: /Audio/_KS14/CrewVehicle/Tank/breech_load.ogg
+  # The barrel's tip, from the turret ring.
+  - type: KsCrewVehicleWeapon
+    muzzleOffset: 0,-1.45
+    maxAimRange: 24
+  - type: KsCrewVehicleTurret
+    traverseRate: 40
+    fireTolerance: 3
+
+# The coaxial machine gun: fixed beside the cannon, it points wherever the turret does. Aiming it turns the turret, and it
+#   fires once the turret has brought it on target. Drawn as part of the cannon's sprite.
+- type: entity
+  parent: KsCrewVehicleWeaponTankCoaxBase
+  id: BF14CrewVehicleWeaponLAV25M240C
+  categories: [ HideSpawnMenu ]
+  name: coaxial M240C
+  description: A belt-fed machine gun fixed coaxially inside the turret.
+  components:
+  - type: KsCrewVehicleCoaxial
+    fireTolerance: 5
+  - type: Gun
+    fireRate: 10.8
+    minAngle: 3
+    maxAngle: 10
+    angleIncrease: 0.5
+    angleDecay: 10
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      collection: BF14M60Gunshots
+      params:
+        volume: -5
+        variation: 0.125
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: BallisticAmmoProvider
+    proto: BF14CartridgeRifle762x51
+    capacity: 400
+    whitelist:
+      tags:
+      - BF14CartridgeRifle762x51
+
+# The same machine gun turning on its own, for a gunner of its own: a cupola on the hull, or riding the turret. Not on the
+#   tank as it ships. Drawn by itself, riding the turret's sprite when mounted on it.
+- type: entity
+  parent: BF14CrewVehicleWeaponLAV25M240C
+  id: BF14CrewVehicleWeaponLAV25M240CIndependent
+  categories: [ HideSpawnMenu ]
+  name: M240G pintle
+  description: A belt-fed machine gun on its own small mount, aimed by the commander.
+  components:
+  - type: Sprite
+    sprite: _KS14/CrewVehicle/Tank/tank.rsi
+    drawdepth: OverMobs
+    state: coax
+  - type: KsCrewVehicleTurretSprite
+    pivotOffsets: {}
+  - type: KsCrewVehicleTurret
+    traverseRate: 120
+    fireTolerance: 15
+
+#region Variants
+
+- type: entity
+  parent: BF14CrewVehicleUSLAV25
+  id: BF14CrewVehicleUSLAV25Camo
+  suffix: US, IFV, camo
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/hull.rsi
+    drawdepth: Mobs
+    layers:
+    - state: base_camo
+  - type: KsCrewVehicleMounts
+    mounts:
+      cannon:
+        prototype: BF14CrewVehicleWeaponLAV25M242Camo
+        offset: 0,-0.2
+      coax:
+        prototype: BF14CrewVehicleWeaponLAV25M240C
+        parent: cannon
+        offset: -0.27,0.08
+
+- type: entity
+  parent: BF14CrewVehicleWeaponLAV25M242
+  id: BF14CrewVehicleWeaponLAV25M242Camo
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/turret.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: base_camo

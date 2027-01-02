@@ -1,0 +1,354 @@
+#region Seats
+
+- type: entity
+  parent: KsCrewVehicleInteriorBaseSeat
+  id: BF14CrewVehicleSeatLAV25Driver
+  categories: [ HideSpawnMenu ]
+  name: driver's seat
+  description: You drive the vehicle from here.
+  components:
+  - type: Sprite
+    sprite: _KS14/CrewVehicle/Humvee/interior.rsi
+    state: car_seat
+    drawdepth: Objects
+  - type: KsCrewVehicleDriverSeat
+  - type: KsCrewVehicleViewSeat
+    pvsScale: 2.5
+    zoom: 1.75,1.75
+    cursorOffset: 4
+
+- type: entity
+  parent: KsCrewVehicleInteriorBaseSeat
+  id: BF14CrewVehicleSeatLAV25Gunner
+  categories: [ HideSpawnMenu ]
+  name: gunner's seat
+  description: The main cannon and the coax are available from here.
+  components:
+  - type: Sprite
+    sprite: _KS14/CrewVehicle/Humvee/interior.rsi
+    state: car_seat
+    drawdepth: Objects
+  - type: KsCrewVehicleGunnerSeat
+    mounts:
+    - cannon
+    - coax
+    cycleWeapons: true
+  - type: KsCrewVehicleViewSeat
+    pvsScale: 2.5
+    zoom: 1.75,1.75
+    cursorOffset: 6
+
+- type: entity
+  parent: KsCrewVehicleInteriorBaseSeat
+  id: BF14CrewVehicleSeatLAV25Commander
+  categories: [ HideSpawnMenu ]
+  name: Commander's seat
+  description: For the commander of the vehicle.
+  components:
+  - type: Sprite
+    sprite: _KS14/CrewVehicle/Humvee/interior.rsi
+    state: car_seat
+    drawdepth: Objects
+#  - type: KsCrewVehicleGunnerSeat
+#    mounts:
+#    - pintle
+#    cycleWeapons: true
+  - type: KsCrewVehicleViewSeat
+    pvsScale: 2.5
+    zoom: 1.75,1.75
+    cursorOffset: 10
+
+#region Doors
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25
+  id: BF14CrewVehicleInteriorWallLAV25EmergencyHatch
+  categories: [ HideSpawnMenu ]
+  name: emergency hatch
+  description: A way out, through the left side of the hull. Intended for crewmen.
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_hatch
+  - type: KsCrewVehicleExit
+    doorway: left
+  - type: InteractionOutline
+
+- type: entity
+  parent: KsCrewVehicleInteriorBaseExit
+  id: BF14CrewVehicleExitDoorWideLAV25
+  categories: [ HideSpawnMenu ]
+  name: infantry hatch
+  description: The way out, through the rear of the hull.
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Transform
+    anchored: false
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_hatch_rear_left
+  - type: KsCrewVehicleExit
+    doorway: rear
+
+- type: entity
+  parent: BF14CrewVehicleExitDoorWideLAV25
+  id: BF14CrewVehicleExitDoorWideLAV25Alt
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Transform
+    anchored: false
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_hatch_rear_right
+  - type: KsCrewVehicleExit
+    doorway: rear_alt
+
+#region Loaders
+
+- type: entity
+  parent: KsCrewVehicleAmmoPortHumvee
+  id: BF14CrewVehicleAmmoPortLAV25Coax
+  categories: [ HideSpawnMenu ]
+  name: coax ammo loader
+  description: A feed for coaxial M240C that takes 7.62x51mm rounds, loose or boxed.
+  components:
+  - type: KsCrewVehicleAmmoPort
+    mount: coax
+
+- type: entity
+  parent: KsCrewVehicleAmmoPortHumvee
+  id: BF14CrewVehicleAmmoPortLAV25Cannon
+  categories: [ HideSpawnMenu ]
+  name: M242 autocannon ammo loader
+  description: A feed for the main cannon that takes 25mm rounds, loose or boxed.
+  components:
+  - type: KsCrewVehicleAmmoPort
+    mount: cannon
+    loadDelay: 3
+
+#region walls
+
+- type: entity
+  parent: KsCrewVehicleInteriorBaseWall
+  id: BF14CrewVehicleInteriorWallLAV25
+  categories: [ HideSpawnMenu ]
+  name: LAV-25 hull
+  description: Armour plate, from the inside.
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25
+  id: BF14CrewVehicleInteriorWallLAV25Close
+  suffix: close
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_close
+
+#region Corners
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25Close
+  id: BF14CrewVehicleInteriorWallLAV25CloseCorner
+  suffix: close, corner
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_close_corner
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25Close
+  id: BF14CrewVehicleInteriorWallLAV25CloseCornerInner
+  suffix: close, inner corner
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_close_innercorner
+
+#region Transitions
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25
+  id: BF14CrewVehicleInteriorWallLAV25Transition
+  suffix: transition
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_transition
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25Transition
+  id: BF14CrewVehicleInteriorWallLAV25TransitionRight
+  suffix: transition, right
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_transition_right
+
+#region Ends
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25
+  id: BF14CrewVehicleInteriorWallLAV25LeftEnd
+  suffix: left end
+  categories: [ HideSpawnMenu ]
+  description: This part of the hull has a storage box.
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Transform
+    anchored: false
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_left_end_box
+  - type: Storage
+    grid:
+    - 0,0,2,3
+    maxItemSize: Large
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: InteractionOutline
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25LeftEnd
+  id: BF14CrewVehicleInteriorWallLAV25RightEnd
+  suffix: right end
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_right_end_box
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25LeftEnd
+  id: BF14CrewVehicleInteriorWallLAV25LeftEndFilled
+  suffix: left end, filled
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineBox25x137APDS
+    - id: BF14MagazineBox25x137HEIT
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25RightEnd
+  id: BF14CrewVehicleInteriorWallLAV25RightEndFilled
+  suffix: right end, filled
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: StorageFill
+    contents:
+    - id: BF14MagazineBox762x51Big
+      amount: 2
+
+#region Specific
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25
+  id: BF14CrewVehicleInteriorWallLAV25LeftEndTransition
+  suffix: left end transition
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_transition_corner
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25
+  id: BF14CrewVehicleInteriorWallLAV25RightEndTransition
+  suffix: right end transition
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_transition_corner_right
+
+- type: entity
+  parent: BF14CrewVehicleInteriorWallLAV25
+  id: BF14CrewVehicleInteriorWallLAV25CloseDriver
+  suffix: close, driver
+  description: Viewing port, a radio, and a jukebox, built into the front of the cabin.
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/CrewVehicle/LAV25/interior.rsi
+    drawdepth: Walls
+    layers:
+    - state: wall_driver
+  - type: InteractionOutline
+  - type: Jukebox
+  - type: ActivatableUI
+    key: enum.JukeboxUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.JukeboxUiKey.Key:
+        type: JukeboxBoundUserInterface
+#  - type: KsCrewVehicleIntercomPanel
